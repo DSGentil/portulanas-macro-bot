@@ -669,5 +669,133 @@
     "origem": "ambas",
     "leitura_critica": "A valorização do dólar, influenciada por fatores externos, pode indicar um cenário de maior aversão ao risco global. O avanço do Ibovespa, apesar disso, sugere que o mercado doméstico pode estar reagindo a outros fatores ou que o fluxo de capital para a bolsa permanece positivo.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796076051.6866486,
+    "titulo": "Câmara marca audiência sobre regras do BC para stablecoins para 10 de dezembro",
+    "titulo_original": "Câmara marca audiência sobre regras do BC para stablecoins para 10 de dezembro",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 17:48",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A audiência pública na Câmara sobre as regras do BC para stablecoins pode levar a mudanças regulatórias no setor de criptoativos. Se a assimetria regulatória for abordada, isso pode impactar a competitividade das empresas do setor e a adoção de criptomoedas no Brasil.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796076057.7803102,
+    "titulo": "Boletim Focus: projeção de inflação de 2026 sobe a 5,17%; Selic em 13,75%",
+    "titulo_original": "Boletim Focus: projeção de inflação de 2026 sobe a 5,17%; Selic em 13,75% - Safra",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/11 16:55",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta na projeção de inflação para 2026 indica que as pressões inflacionárias podem persistir por mais tempo. A manutenção da Selic em 13,75% sugere que o Banco Central continuará com uma política monetária restritiva para combater a inflação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796076063.7354808,
+    "titulo": "Eisenkot rompe negociações com Netanyahu a sete dias do fim do prazo para formar governo em Israel",
+    "titulo_original": "Eisenkot rompe negociações com Netanyahu a sete dias do fim do prazo para formar governo em Israel - Folha de S.Paulo",
+    "fonte": "Google News Geopolitica",
+    "publicado": "30/11 17:34",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A ruptura nas negociações em Israel pode gerar incertezas políticas e impactar a região. Se um governo não for formado a tempo, novas eleições podem ser convocadas, prolongando o período de instabilidade.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796076069.5864513,
+    "titulo": "Netanyahu teria cancelado ataque ao Irã por falta de apoio dos EUA, diz agência",
+    "titulo_original": "Netanyahu teria cancelado ataque ao Irã por falta de apoio dos EUA, diz agência - Valor Econômico",
+    "fonte": "Google News Geopolitica",
+    "publicado": "30/11 16:13",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A decisão de Netanyahu de cancelar um ataque ao Irã, por falta de apoio dos EUA, sugere uma tentativa de evitar escalada de conflito. Se as tensões na região aumentarem, isso pode ter repercussões nos mercados globais de energia e commodities.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796076076.6888123,
+    "titulo": "Ibovespa recupera os 178 mil pontos com queda dos juros futuros e alta de bancos e Vale",
+    "titulo_original": "Ibovespa recupera os 178 mil pontos com queda dos juros futuros e alta de bancos e Vale",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 18:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A melhora na percepção sobre a continuidade do ciclo de corte de juros pode sustentar a alta do Ibovespa no curto prazo. Se os próximos dados de inflação vierem mais altos que o esperado, o Banco Central pode sinalizar cautela, levando a uma reversão desse movimento.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796076076.725041,
+    "titulo": "Banco Central vende US$ 1,5 bilhão em dois leilões de linha",
+    "titulo_original": "Banco Central vende US$ 1,5 bilhão em dois leilões de linha",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 13:04",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A intervenção do Banco Central no mercado de câmbio visa estabilizar o dólar. Se a pressão sobre a moeda persistir, novas intervenções podem ocorrer; caso contrário, o BC pode reduzir sua atuação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796076076.72619,
+    "titulo": "Ibovespa B3 sobe e fecha novembro com valorização de 6,21%; dólar vai a R$ 5,56",
+    "titulo_original": "Ibovespa B3 sobe e fecha novembro com valorização de 6,21%; dólar vai a R$ 5,56 - Bora Investir",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/11 18:42",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O desempenho positivo do Ibovespa em novembro sugere um cenário de melhora na confiança do investidor. A cotação do dólar em R$ 5,56 indica uma pressão contínua sobre a moeda brasileira, que pode ser influenciada por fatores internos e externos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796076076.7272837,
+    "titulo": "Após semanas de tensão, mercado brasileiro fecha novembro em modo rali; veja qual ativo rendeu mais no mês",
+    "titulo_original": "Após semanas de tensão, mercado brasileiro fecha novembro em modo rali; veja qual ativo rendeu mais no mês",
+    "fonte": "Money Times",
+    "publicado": "30/11 18:23",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A recuperação do mercado brasileiro em novembro, impulsionada pela nomeação para o Ministério da Fazenda, sugere uma melhora na confiança dos investidores. A continuidade desse movimento dependerá da confirmação e das políticas a serem implementadas a partir de 2027.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796076076.7283266,
+    "titulo": "Wall Street fecha em alta com recuperação do setor de tecnologia",
+    "titulo_original": "Wall Street fecha em alta com recuperação do setor de tecnologia",
+    "fonte": "Money Times",
+    "publicado": "30/11 18:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recuperação do setor de tecnologia pode indicar um otimismo renovado em relação a ativos de maior crescimento. Se os riscos associados ao desenvolvimento da IA se materializarem, o setor pode enfrentar volatilidade.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796076076.7293835,
+    "titulo": "Bolsas de NY sobem impulsionadas por ativos de IA, mas encerram novembro em queda",
+    "titulo_original": "Bolsas de NY sobem impulsionadas por ativos de IA, mas encerram novembro em queda",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 18:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O desempenho misto das bolsas de Nova York em novembro reflete a volatilidade do setor de tecnologia, especialmente em relação à IA. Se os riscos de crédito e desaceleração no desenvolvimento da IA persistirem, o setor pode continuar sob pressão.",
+    "is_stocks": true
   }
 ]
