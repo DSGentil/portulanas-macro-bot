@@ -600,5 +600,74 @@
     "origem": "domestica",
     "leitura_critica": "A notícia indica que a Braskem buscará antecipar recebíveis em um cenário de juros mais altos, o que é uma prática comum de gestão financeira. O impacto direto nos canais macroeconômicos é limitado, pois se trata de uma operação específica de uma empresa.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796070652.3227837,
+    "titulo": "Brasil tem pior outubro para empregos com carteira assinada, e ministro culpa juros",
+    "titulo_original": "Brasil tem pior outubro para empregos com carteira assinada, e ministro culpa juros",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 14:44",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O desempenho fraco do mercado de trabalho em outubro, atribuído pelo ministro à alta dos juros, reforça a preocupação com o impacto da política monetária na atividade econômica. Se os juros permanecerem elevados, a recuperação do emprego pode ser mais lenta e desafiadora.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796070658.2049966,
+    "titulo": "Black Friday online decepciona na semana e vai melhor no mês",
+    "titulo_original": "Black Friday on-line decepciona na semana e vai melhor no mês",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 17:19",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O desempenho da Black Friday online ficou abaixo do esperado e da inflação, indicando uma possível desaceleração no consumo. Se o ritmo de crescimento se mantiver baixo nos próximos meses, pode sinalizar um cenário de demanda mais fraca para o varejo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796070664.0882473,
+    "titulo": "Pressão sobre os preços cai no campo em novembro com ajuda do arroz",
+    "titulo_original": "Pressão sobre os preços cai no campo em novembro com ajuda do arroz",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 16:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda na pressão de preços no campo, impulsionada pelo arroz e pela alta do dólar, pode ter um efeito moderador sobre a inflação geral. Se o dólar continuar em patamares elevados, isso pode sustentar a competitividade das exportações agrícolas, mas também pressionar outros preços.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796070670.2398357,
+    "titulo": "Açaí, energético e acessório para celular: o que muda no cálculo da inflação a partir de 2027, segundo o IBGE",
+    "titulo_original": "Açaí, energético e acessório para celular: o que muda no cálculo da inflação a partir de 2027, segundo o IBGE",
+    "fonte": "Money Times",
+    "publicado": "30/11 17:24",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A atualização da cesta de cálculo da inflação pelo IBGE visa refletir melhor os padrões de consumo atuais. Se os novos itens incluídos tiverem volatilidade de preços significativa, isso poderá impactar a leitura futura do IPCA.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796070676.9614654,
+    "titulo": "Exterior puxa dólar, que sobe no mês apesar do efeito Trabuco; Ibov avança",
+    "titulo_original": "Exterior puxa dólar, que sobe no mês apesar do efeito Trabuco; Ibov avança - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/11 17:16",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A valorização do dólar, influenciada por fatores externos, pode indicar um cenário de maior aversão ao risco global. O avanço do Ibovespa, apesar disso, sugere que o mercado doméstico pode estar reagindo a outros fatores ou que o fluxo de capital para a bolsa permanece positivo.",
+    "is_stocks": true
   }
 ]
