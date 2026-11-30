@@ -104,5 +104,108 @@
     "origem": "domestica",
     "leitura_critica": "A entrada da B3 e de bancos na tecnologia blockchain com uma stablecoin indica uma tendência de digitalização e inovação no sistema financeiro. Se a adoção de stablecoins se expandir, isso pode otimizar transações e reduzir custos, mas também levanta questões sobre regulamentação e segurança.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796038254.9399827,
+    "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)",
+    "titulo_original": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)",
+    "fonte": "Money Times",
+    "publicado": "30/11 06:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "juros",
+      "atividade_emprego",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O Boletim Focus e os dados fiscais são determinantes para a formação de expectativas sobre a economia brasileira. Se as projeções do Focus indicarem inflação persistente ou um cenário fiscal desafiador, isso pode pressionar os juros e afetar negativamente a bolsa e o dólar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796038260.9531083,
+    "titulo": "Manhã no mercado: Ajuste de fim de mês, Focus e exterior guiam ativos locais",
+    "titulo_original": "Manhã no mercado: Ajuste de fim de mês, Focus e exterior guiam ativos locais",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 08:09",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria",
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A expectativa é que o relatório Focus reflita a percepção de menor risco fiscal após a nomeação para a Fazenda. Se as projeções de inflação e crescimento vierem mais favoráveis, isso pode sustentar o otimismo do mercado. Caso contrário, a volatilidade no câmbio pode persistir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796038267.2288063,
+    "titulo": "Agenda do dia: Relatório Focus e Caged são destaques",
+    "titulo_original": "Agenda do dia: Relatório Focus e Caged são destaques",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 07:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "inflacao",
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Os dados do Caged e do relatório Focus fornecerão importantes indicadores sobre o mercado de trabalho e as expectativas de inflação e juros no Brasil. O discurso de Christine Lagarde pode trazer pistas sobre a política monetária do BCE, influenciando o cenário global.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796038273.1678622,
+    "titulo": "Leituras de inflação estaduais alemãs sugerem um índice de preços ao consumidor mais suave em novembro",
+    "titulo_original": "German state inflation readings hint at a softer November CPI print",
+    "fonte": "ForexLive",
+    "publicado": "30/11 06:07",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A moderação da inflação na Alemanha pode influenciar as decisões futuras do Banco Central Europeu (BCE) em relação às taxas de juros. Se a tendência de queda se confirmar nacionalmente, isso pode reforçar argumentos por uma política monetária menos restritiva no médio prazo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796038280.4947453,
+    "titulo": "Ibovespa enfrenta teste de fôlego com novos números das contas públicas - Estadão",
+    "titulo_original": "Ibovespa enfrenta teste de fôlego com novos números das contas públicas - Estadão",
+    "fonte": "Google News Acoes",
+    "publicado": "30/11 04:37",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A divulgação de novos números das contas públicas é crucial para a percepção de risco fiscal e pode impactar diretamente o desempenho do Ibovespa. Se os dados indicarem melhora na trajetória fiscal, o mercado pode reagir positivamente; caso contrário, pode haver pressão vendedora.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796038280.4953735,
+    "titulo": "Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida - InfoMoney",
+    "titulo_original": "Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/11 07:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda do dólar por quatro sessões seguidas pode ser influenciada por fatores externos ou pela percepção de melhora no cenário doméstico. A perda de força do Ibovespa sugere cautela ou realização de lucros por parte dos investidores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796038280.495951,
+    "titulo": "Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda (30)",
+    "titulo_original": "Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda (30)",
+    "fonte": "Money Times",
+    "publicado": "30/11 07:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A nomeação para o Ministério da Fazenda sugere uma postura mais favorável ao mercado, o que pode impulsionar ativos de risco. A recuperação global também contribui para o otimismo, mas a expectativa de correção indica que o movimento pode não ser linear.",
+    "is_stocks": true
   }
 ]
