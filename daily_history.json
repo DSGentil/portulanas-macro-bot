@@ -277,5 +277,132 @@
     "origem": "externa",
     "leitura_critica": "Um aumento de juros pelo Banco do Japão pode influenciar o fluxo de capital global, potencialmente atraindo recursos para o Japão e impactando outras moedas. Se a decisão for confirmada, o mercado asiático pode reagir com volatilidade.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1796051745.933775,
+    "titulo": "Fabricantes de trens e concessionárias de ferrovias entram em choque por tarifas de importação",
+    "titulo_original": "Fabricantes de trens e concessionárias de ferrovias entram em choque por tarifas de importação",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 12:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A disputa por tarifas de importação no setor ferroviário brasileiro pode resultar em uma decisão fiscal que afete os custos de infraestrutura e a competitividade das empresas. Se o aumento de impostos for aprovado, isso pode encarecer a importação de locomotivas e vagões, impactando projetos de expansão e modernização.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796051750.487936,
+    "titulo": "BC vende US$ 1,5 bilhão em leilão de linha",
+    "titulo_original": "BC vende US$ 1,5 bilhão em leilão de linha",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 11:35",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A venda de dólares pelo Banco Central em leilão de linha sugere uma ação para estabilizar a taxa de câmbio e gerenciar a liquidez. As taxas de corte indicam o custo para essa intervenção, e a operação pode influenciar as expectativas sobre a política monetária e o fluxo de capital estrangeiro no país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796051755.0297942,
+    "titulo": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento",
+    "titulo_original": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento - G1",
+    "fonte": "Google News Commodities",
+    "publicado": "30/11 11:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A preferência europeia pelo farelo de soja argentino, mesmo com preços mais altos, pode ser um reflexo das preocupações com a sustentabilidade e a origem do produto brasileiro devido à lei antidesmatamento. Se essa tendência se consolidar, pode impactar as exportações brasileiras de soja e seus derivados, além de influenciar os preços globais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796051759.6099334,
+    "titulo": "Canadá Q3 anualizado PIB 2,2% vs 1,5% esperado",
+    "titulo_original": "Canada Q3 annualized GDP 2.2% vs 1.5% expected",
+    "fonte": "ForexLive",
+    "publicado": "30/11 10:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "Embora o dado trimestral do PIB canadense tenha vindo acima do esperado, a fraqueza observada no mês de setembro, especialmente em setores afetados por tarifas, levanta preocupações sobre a sustentabilidade do crescimento. Se as tarifas continuarem a impactar negativamente as exportações, o Banco do Canadá pode ter que ajustar sua perspectiva de política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796051765.5649266,
+    "titulo": "Bolsas em NY sobem com recuperação em techs",
+    "titulo_original": "Bolsas em NY sobem com recuperação em techs",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 11:41",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recuperação do setor de tecnologia em Nova York, especialmente em empresas ligadas à inteligência artificial, sugere um movimento de busca por ativos de maior potencial após um período de vendas. Se essa tendência se mantiver, pode indicar uma melhora no apetite por risco no mercado americano.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796051765.565772,
+    "titulo": "OpenAI recorre de decisão na Índia sobre violação de direitos autorais",
+    "titulo_original": "OpenAI recorre de decisão na Índia sobre violação de direitos autorais",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 12:01",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A disputa legal da OpenAI na Índia sobre direitos autorais no treinamento de IA pode estabelecer um precedente para a regulamentação global da tecnologia. Se a decisão for desfavorável à OpenAI, empresas de IA podem enfrentar desafios legais adicionais em outras jurisdições, impactando seus modelos de negócio.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796051765.5665975,
+    "titulo": "Wall Street abre em alta com recuperação do setor tech",
+    "titulo_original": "Wall Street abre em alta com recuperação do setor tech",
+    "fonte": "Money Times",
+    "publicado": "30/11 11:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A abertura em alta de Wall Street, com destaque para o setor de tecnologia, reflete um otimismo pontual após um período de liquidação. Se o impulso positivo se mantiver, pode sinalizar uma pausa na tendência de baixa recente, mas a fragilidade do cenário macroeconômico global ainda exige cautela.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796051765.5674257,
+    "titulo": "JPMorgan vê shoppings baratos e eleva Multiplan, Allos e Iguatemi; ações sobem",
+    "titulo_original": "JPMorgan vê shoppings baratos e eleva Multiplan, Allos e Iguatemi; ações sobem - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "30/11 10:22",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A elevação da recomendação do JPMorgan para ações de shoppings indica uma visão positiva do banco sobre o setor, possivelmente antecipando uma melhora no consumo. Se o cenário de consumo se confirmar, outras empresas do varejo físico podem se beneficiar, mas a persistência da inflação pode limitar o poder de compra.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796051765.568171,
+    "titulo": "‘Volatilidade cria oportunidades’: Por que o Itaú BBA decidiu elevar a recomendação para RD Saúde (RADL3)",
+    "titulo_original": "‘Volatilidade cria oportunidades’: Por que o Itaú BBA decidiu elevar a recomendação para RD Saúde (RADL3)",
+    "fonte": "Money Times",
+    "publicado": "30/11 11:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A elevação da recomendação do Itaú BBA para a RD Saúde sugere que o banco vê valor nas ações após uma correção significativa. Se a empresa apresentar resultados sólidos e o cenário de saúde se mantiver favorável, o potencial de alta pode se concretizar, mas a volatilidade do setor ainda é um fator a ser considerado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796051765.5688744,
+    "titulo": "Amazon lança aplicativos de documentos e planilhas para desafiar Microsoft",
+    "titulo_original": "Amazon lança aplicativos de documentos e planilhas para desafiar Microsoft",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 11:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O lançamento de aplicativos de produtividade pela Amazon representa uma nova frente de competição no mercado de software corporativo. Se a IA integrada oferecer vantagens significativas, isso pode forçar a Microsoft a inovar ainda mais, potencialmente beneficiando usuários com melhores ferramentas e preços.",
+    "is_stocks": true
   }
 ]
