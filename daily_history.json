@@ -207,5 +207,75 @@
     "origem": "ambas",
     "leitura_critica": "A nomeação para o Ministério da Fazenda sugere uma postura mais favorável ao mercado, o que pode impulsionar ativos de risco. A recuperação global também contribui para o otimismo, mas a expectativa de correção indica que o movimento pode não ser linear.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796044617.1578887,
+    "titulo": "Economistas preveem PIB abaixo de 1% em 2027 e inflação acima de 5%",
+    "titulo_original": "Economistas preveem PIB abaixo de 1% em 2027 e inflação acima de 5%",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 08:57",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A previsão de PIB baixo e inflação alta para os próximos anos sugere um cenário de estagflação, o que pode levar o Banco Central a manter juros elevados por mais tempo. Se a inflação persistir acima do esperado, o poder de compra da população será afetado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796044623.0112958,
+    "titulo": "Tesouro Direto hoje: prefixados caem, mas IPCA+ sobe com ajuste de expectativa de inflação",
+    "titulo_original": "Tesouro Direto hoje: prefixados caem, mas IPCA+ sobe com ajuste de expectativa de inflação",
+    "fonte": "InvestNews",
+    "publicado": "30/11 09:42",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta dos títulos IPCA+ indica uma expectativa de inflação mais elevada, o que pode levar o Banco Central a manter uma postura mais restritiva em relação aos juros. Se os dados de inflação futuros confirmarem essa tendência, os juros podem permanecer em patamares mais altos por mais tempo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796044628.8503764,
+    "titulo": "Juros futuros iniciam sessão em queda em ajuste de risco e atenção no exterior",
+    "titulo_original": "Juros futuros iniciam sessão em queda em ajuste de risco e atenção no exterior",
+    "fonte": "Valor Economico",
+    "publicado": "30/11 09:51",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A queda nos juros futuros sugere uma precificação de menor risco ou expectativa de juros mais baixos. Se o cenário externo se deteriorar, essa tendência pode se reverter rapidamente, pressionando as taxas para cima.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796044634.896907,
+    "titulo": "Entidades do setor de ouro pedem repressão ao comércio ilícito estimado em R$ 500 bilhões",
+    "titulo_original": "Entidades do setor de ouro pedem repressão ao comércio ilícito estimado em R$ 500 bilhões",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 09:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A notícia trata de um pedido por regulamentação no setor de ouro para combater o comércio ilícito. Se novas regras forem implementadas, isso pode afetar a dinâmica do mercado de ouro e a transparência das transações, mas não há um impacto direto declarado nos canais macroeconômicos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796044640.686471,
+    "titulo": "Presidente do BC do Japão sinaliza que deve aumentar juros em dezembro",
+    "titulo_original": "Presidente do BC do Japão sinaliza que deve aumentar juros em dezembro",
+    "fonte": "Folha Mercado",
+    "publicado": "30/11 09:46",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "Um aumento de juros pelo Banco do Japão pode influenciar o fluxo de capital global, potencialmente atraindo recursos para o Japão e impactando outras moedas. Se a decisão for confirmada, o mercado asiático pode reagir com volatilidade.",
+    "is_stocks": false
   }
 ]
