@@ -1,116 +1,5 @@
 [
   {
-    "_timestamp": 1796057146.3200066,
-    "titulo": "Equipe de Lula quer nova PEC de ajuste fiscal nesta semana, antes do novo Senado",
-    "titulo_original": "Equipe de Lula quer nova PEC de ajuste fiscal nesta semana, antes do novo Senado",
-    "fonte": "InvestNews",
-    "publicado": "30/11 12:12",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A intenção de apresentar uma nova PEC de ajuste fiscal antes da posse do novo Senado indica uma tentativa de avançar com medidas fiscais em um cenário político em transição. Se a proposta for concreta e detalhada, pode gerar expectativas sobre a trajetória da dívida pública e do déficit fiscal.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796057151.8913953,
-    "titulo": "Boletim Cambial (30/11): Euro e Dólar PTAX - TradeMap",
-    "titulo_original": "Boletim Cambial (30/11): Euro e Dólar PTAX - TradeMap",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/11 13:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia se refere a um boletim cambial com dados sobre Euro e Dólar em relação à PTAX. Se o boletim apresentar volatilidade significativa ou tendências claras, pode indicar movimentos influenciados por juros ou expectativas de mercado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796057157.410597,
-    "titulo": "Impactos do El Niño na cultura da soja na Região Sul - A Embrapa",
-    "titulo_original": "Impactos do El Niño na cultura da soja na Região Sul - A Embrapa",
-    "fonte": "Google News Commodities",
-    "publicado": "30/11 13:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Os impactos do El Niño na soja podem afetar a produção agrícola e, consequentemente, os preços dos grãos, com potencial reflexo na inflação de alimentos. Se a notícia detalhar perdas significativas na safra, isso pode ser um indicativo de pressão inflacionária futura.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796057162.883331,
-    "titulo": "Fim da 6x1 acelera busca por máquinas de autoatendimento, e empresas relatam pico de interesse",
-    "titulo_original": "Fim da 6x1 acelera busca por máquinas de autoatendimento, e empresas relatam pico de interesse",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 12:47",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A adaptação do varejo ao fim da escala 6x1, com o aumento da busca por autoatendimento, pode indicar mudanças na dinâmica de contratação e produtividade. Se essa tendência se consolidar, pode afetar a demanda por mão de obra em alguns setores.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796057169.4310646,
-    "titulo": "Ibovespa sobe mais de 1% e juros caem em meio a expectativas de corte da Selic; dólar ganha força",
-    "titulo_original": "Ibovespa sobe mais de 1% e juros caem em meio a expectativas de corte da Selic; dólar ganha força",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 13:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda dos juros futuros em meio a expectativas de corte da Selic sugere que o mercado está precificando uma política monetária mais branda. Se o Banco Central confirmar essa tendência em suas próximas decisões, isso pode impulsionar ainda mais a bolsa e manter o dólar em patamares mais elevados.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796057169.432049,
-    "titulo": "CEO da Anthropic detalha plano para impor \"limite de velocidade\" ao aprimoramento da IA",
-    "titulo_original": "CEO da Anthropic detalha plano para impor \"limite de velocidade\" ao aprimoramento da IA",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 13:03",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A notícia trata de uma iniciativa de uma empresa de IA para controlar o ritmo de aprimoramento de seus modelos. Embora relevante para o setor de tecnologia, não há conexão explícita com canais macroeconômicos que afetem diretamente o mercado financeiro.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796057169.4329262,
-    "titulo": "Sessão europeia de investingLive: Dólar se mantém firme enquanto mercados observam o fechamento de novembro",
-    "titulo_original": "investingLive European session wrap: Dollar stands firm as markets eye the November close",
-    "fonte": "ForexLive",
-    "publicado": "30/11 09:46",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao",
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A firmeza do dólar e os dados de inflação na Alemanha podem influenciar as decisões de política monetária do Banco Central Europeu e do Federal Reserve. Se a inflação alemã continuar moderada, pode reforçar expectativas de cortes de juros na Europa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796057169.433813,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com apoio externo e fiscal em foco - InfoMoney",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe com apoio externo e fiscal em foco - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "30/11 10:52",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta do Ibovespa, influenciada por fatores externos e pelo cenário fiscal, sugere que o mercado está precificando positivamente as perspectivas fiscais. Se houver avanços concretos nas discussões fiscais, isso pode sustentar a valorização da bolsa.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796063453.9683979,
     "titulo": "Plano de saúde se torna subitem com mais peso no IPCA; Transporte por aplicativo e streaming ganham força",
     "titulo_original": "Plano de saúde se torna subitem com mais peso no IPCA; Transporte por aplicativo e streaming ganham força",
@@ -1285,6 +1174,49 @@
     ],
     "origem": "externa",
     "leitura_critica": "A alta das bolsas de NY, liderada por tecnologia, demonstra resiliência do setor mesmo com pressões externas. Se os dados de emprego e atividade econômica dos EUA continuarem fortes, o Federal Reserve pode manter uma postura mais cautelosa em relação a cortes de juros, o que poderia impactar o apetite por risco global.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796167845.3391125,
+    "titulo": "Líder do PT diz que levará a Moretti proposta de ajuste fiscal de R$ 1 tri, sem detalhar medidas",
+    "titulo_original": "Líder do PT diz que levará a Moretti proposta de ajuste fiscal de R$ 1 tri, sem detalhar medidas",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 19:05",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A apresentação de uma proposta de ajuste fiscal de R$ 1 trilhão, mesmo sem detalhes, pode gerar expectativas sobre o futuro da política fiscal brasileira. Se as medidas propostas forem concretas e alinhadas com a necessidade de controle da dívida pública, isso pode trazer mais previsibilidade ao cenário econômico; caso contrário, pode aumentar a incerteza sobre a trajetória fiscal.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796167851.199629,
+    "titulo": "Notícias do mercado americano: USD/JPY salta com a continuação da recuperação da IA",
+    "titulo_original": "investingLive Americas market news wrap: USD/JPY jumps as the AI rebound continues",
+    "fonte": "ForexLive",
+    "publicado": "01/12 18:56",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "Dados de atividade econômica e emprego mais fortes que o esperado nos EUA tendem a reforçar a expectativa de que o Federal Reserve possa manter uma postura mais restritiva em relação aos juros. Se os próximos indicadores continuarem a surpreender positivamente, isso pode adiar ou reduzir a magnitude dos cortes de juros esperados para o futuro.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796167851.2012942,
+    "titulo": "EDP desiste do leilão de baterias por falta de definição de regra do custeio",
+    "titulo_original": "EDP desiste do leilão de baterias por falta de definição de regra do custeio",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 19:57",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A desistência da EDP em participar do leilão de baterias por incerteza regulatória pode sinalizar um risco percebido por investidores em projetos de infraestrutura que dependem de definições fiscais e de custeio. Se o governo não prover maior clareza sobre as regras de remuneração, pode haver menor atratividade para novos investimentos no setor.",
     "is_stocks": true
   }
 ]
