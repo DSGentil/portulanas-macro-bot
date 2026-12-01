@@ -969,5 +969,97 @@
     "origem": "externa",
     "leitura_critica": "A queda nas bolsas chinesas, apesar das promessas de estímulo, sugere que os investidores podem estar cautelosos quanto à eficácia dessas medidas ou focando em outros fatores de risco. Essa divergência com outros mercados asiáticos pode indicar uma seletividade maior no fluxo de capital para a região.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796130945.7154949,
+    "titulo": "Miriam Leitão: queda da Selic pode chegar antes do que se imagina - SINDSEP-PE",
+    "titulo_original": "Miriam Leitão: queda da Selic pode chegar antes do que se imagina - SINDSEP-PE",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "01/12 10:09",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A expectativa de uma queda antecipada da Selic, se confirmada, pode sinalizar uma mudança na postura do Banco Central em relação à política monetária. Se os próximos dados de inflação vierem favoráveis, o BC pode acelerar o ciclo de cortes; caso contrário, a autoridade monetária pode manter o ritmo atual.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796130952.6660335,
+    "titulo": "Como a enxurrada de carros chineses tem causado deflação no mercado de usados",
+    "titulo_original": "Como a enxurrada de carros chineses tem causado deflação no mercado de usados",
+    "fonte": "InvestNews",
+    "publicado": "01/12 05:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A entrada de carros chineses com preços competitivos no mercado brasileiro pode gerar uma pressão deflacionária em segmentos específicos, como o de SUVs usados. Se essa tendência se consolidar, pode beneficiar os consumidores que buscam preços mais baixos, mas também pode impactar as margens de lucro de montadoras tradicionais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796130957.5801067,
+    "titulo": "Juros futuros iniciam sem direção única com ajuste e exterior no radar",
+    "titulo_original": "Juros futuros iniciam sem direção única com ajuste e exterior no radar",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 09:47",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A falta de direção única nos juros futuros, com movimentos divergentes entre curto e longo prazo, reflete a incerteza do mercado em relação à trajetória futura da política monetária. Se os dados econômicos americanos vierem fortes, isso pode pressionar as taxas de juros domésticas para cima; caso contrário, a cautela pode prevalecer.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796130962.5670207,
+    "titulo": "Mercado de petróleo pode ter excedente de 5 milhões de barris por dia em 2027 - InvestNews",
+    "titulo_original": "Mercado de petróleo pode ter excedente de 5 milhões de barris por dia em 2027 - InvestNews",
+    "fonte": "Google News Commodities",
+    "publicado": "01/12 09:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Um potencial excedente de petróleo em 2027 pode levar a uma pressão de baixa nos preços do barril. Se a produção global continuar a superar a demanda, isso pode impactar as receitas de países produtores e as margens de empresas do setor energético.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796130968.4490895,
+    "titulo": "Megaspeed tem US$ 13 bilhões em contratos de equipamentos de IA",
+    "titulo_original": "Megaspeed tem US$ 13 bilhões em contratos de equipamentos de IA",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 08:57",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Os contratos de US$ 13,3 bilhões em equipamentos de IA da Nvidia, envolvendo a Megaspeed e a China, destacam a complexidade das cadeias de suprimentos globais e as restrições de exportação. Se os controles de exportação dos EUA forem rigorosos, isso pode afetar a disponibilidade de chips e os planos de expansão de empresas chinesas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796130968.4512732,
+    "titulo": "Petrobras aumenta preço do querosene de aviação a partir desta terça",
+    "titulo_original": "Petrobras aumenta preço do querosene de aviação a partir desta terça",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 09:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento no preço do querosene de aviação pela Petrobras pode impactar os custos das companhias aéreas. Se as companhias aéreas repassarem esse aumento aos consumidores, isso pode gerar uma pressão inflacionária nos preços das passagens aéreas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796130968.4535248,
+    "titulo": "Nvidia e parceiros planejam construir até US$ 500 bi em infraestrutura de computação nos EUA",
+    "titulo_original": "Nvidia e parceiros planejam construir até US$ 500 bi em infraestrutura de computação nos EUA",
+    "fonte": "Money Times",
+    "publicado": "01/12 08:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O investimento de US$ 500 bilhões em infraestrutura de computação nos EUA pela Nvidia e seus parceiros sinaliza um forte impulso no setor de tecnologia e inteligência artificial. Se esses investimentos se concretizarem, podem impulsionar a inovação e a criação de empregos no país, além de fortalecer a posição dos EUA na vanguarda tecnológica.",
+    "is_stocks": true
   }
 ]
