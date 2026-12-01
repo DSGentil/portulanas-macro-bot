@@ -845,5 +845,129 @@
     "origem": "domestica",
     "leitura_critica": "A redução de 40% na verba de expansão e modernização da Gerdau, sob pressão do aço chinês, sinaliza um ajuste estratégico em resposta à concorrência. Se a pressão do aço chinês diminuir, a Gerdau pode retomar investimentos em crescimento; caso contrário, a empresa pode focar em otimização de custos e manutenção.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796124647.5897372,
+    "titulo": "Quais são os principais eventos para hoje?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "01/12 04:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A divulgação do CPI da Zona do Euro abaixo do esperado pode reforçar a expectativa de que o BCE não precise aumentar juros agressivamente. Nos EUA, os dados de PMI e Job Openings fornecerão pistas sobre a força da atividade econômica, que, em conjunto com a inflação, guiarão as decisões futuras do Fed.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796124652.3207445,
+    "titulo": "Dólar em LatAm em 2027 dependerá do Fed, da situação fiscal e do risco global, diz UBS",
+    "titulo_original": "Dólar em LatAm em 2027 dependerá do Fed, da situação fiscal e do risco global, diz UBS - Bloomberg Línea Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "01/12 05:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A projeção do UBS destaca a interconexão entre as políticas monetárias globais (Fed), a saúde fiscal doméstica e o apetite por risco internacional na definição do câmbio na América Latina. Se o Fed mantiver uma postura mais restritiva, isso pode pressionar o dólar em mercados emergentes, a menos que a situação fiscal local ofereça um contraponto positivo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796124657.0684762,
+    "titulo": "Eurozone November preliminary CPI +3.7% vs +3.9% expected",
+    "titulo_original": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
+    "fonte": "ForexLive",
+    "publicado": "01/12 07:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A desaceleração da inflação na Zona do Euro pode sinalizar um alívio na pressão sobre o Banco Central Europeu (BCE) para novas altas de juros. Se os próximos dados confirmarem essa tendência de arrefecimento, o BCE pode ter mais espaço para manter a política monetária atual ou até mesmo considerar cortes futuros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796124661.8574033,
+    "titulo": "Ford encerrará produção de automóveis na Alemanha devido aos altos custos e à concorrência chinesa",
+    "titulo_original": "Ford encerrará produção de automóveis na Alemanha devido aos altos custos e à concorrência chinesa",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 08:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A decisão da Ford reflete um cenário de desafios para a indústria automobilística europeia, que pode levar a reconfigurações na produção global. Se outras montadoras seguirem o mesmo caminho, isso pode impactar a oferta de veículos e a dinâmica de preços no mercado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796124668.3423002,
+    "titulo": "Credibilidade de Trabuco pode dar a Lula tempo para um ajuste gradual",
+    "titulo_original": "Credibilidade de Trabuco pode dar a Lula tempo para um ajuste gradual",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 08:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A reação positiva do mercado à possibilidade de Trabuco no Ministério da Fazenda sugere que a credibilidade na gestão econômica é um fator chave para a confiança. Se a nomeação se concretizar e for acompanhada por um plano fiscal claro, isso pode permitir ao governo Lula implementar um ajuste gradual sem gerar turbulências excessivas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796124668.34336,
+    "titulo": "Crescimento da indústria da zona do euro atinge maior patamar em 4 anos e meio, mostra PMI",
+    "titulo_original": "Crescimento da indústria da zona do euro atinge maior patamar em 4 anos e meio, mostra PMI",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 07:53",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O forte crescimento da indústria na Zona do Euro, evidenciado pelo PMI, sugere uma recuperação robusta da atividade econômica. Se essa tendência se mantiver, pode levar a um aumento da demanda e, potencialmente, a pressões inflacionárias, o que pode influenciar as decisões futuras do BCE sobre juros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796124668.3444493,
+    "titulo": "Com Trabuco, Ibovespa é o melhor investimento de novembro; bitcoin é o pior",
+    "titulo_original": "Com Trabuco, Ibovespa é o melhor investimento de novembro; bitcoin é o pior - UOL Economia",
+    "fonte": "Google News Acoes",
+    "publicado": "01/12 05:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O desempenho positivo do Ibovespa em novembro, associado à expectativa de Trabuco na Fazenda, reforça a importância da credibilidade na gestão econômica para o mercado acionário. Se essa confiança se mantiver, pode haver um fluxo de capital mais robusto para a bolsa brasileira, contrastando com a performance negativa de ativos de maior risco como o Bitcoin.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796124668.3454328,
+    "titulo": "Governo de SP dá subsídio de R$ 4 bi para conter efeito de reajuste de 21% da Sabesp",
+    "titulo_original": "Governo de SP dá subsídio de R$ 4 bi para conter efeito de reajuste de 21% da Sabesp",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 07:56",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão do governo de São Paulo de subsidiar o reajuste da Sabesp representa uma intervenção fiscal para mitigar o impacto direto nas tarifas. Se esse mecanismo de subsídio se tornar recorrente em outras concessões, pode gerar um ônus fiscal adicional para o estado, impactando as contas públicas e a percepção de risco fiscal.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796124668.3463516,
+    "titulo": "Bolsas da China caem, enquanto outros mercados da Ásia têm alta",
+    "titulo_original": "Bolsas da China caem, enquanto outros mercados da Ásia têm alta",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 07:47",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nas bolsas chinesas, apesar das promessas de estímulo, sugere que os investidores podem estar cautelosos quanto à eficácia dessas medidas ou focando em outros fatores de risco. Essa divergência com outros mercados asiáticos pode indicar uma seletividade maior no fluxo de capital para a região.",
+    "is_stocks": true
   }
 ]
