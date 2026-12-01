@@ -1,214 +1,5 @@
 [
   {
-    "_timestamp": 1796036458.1294782,
-    "titulo": "Um pacto pela sustentabilidade fiscal",
-    "titulo_original": "Um pacto pela sustentabilidade fiscal",
-    "fonte": "Folha Mercado",
-    "publicado": "29/11 23:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A persistência da deterioração fiscal sugere que as soluções anteriores não foram suficientes, exigindo uma abordagem mais robusta. Se uma nova reforma fiscal for implementada com sucesso, isso poderia melhorar a confiança do mercado; caso contrário, a pressão sobre as contas públicas continuará.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796036464.0149243,
-    "titulo": "Dólar fecha em baixa de 4%, aos R$ 5,51, após anúncio de Trabuco para Fazenda - O GLOBO",
-    "titulo_original": "Dólar fecha em baixa de 4%, aos R$ 5,51, após anúncio de Trabuco para Fazenda - O GLOBO",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "27/11 20:31",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda do dólar após a indicação de Trabuco para a Fazenda sugere uma reação positiva do mercado à nomeação, possivelmente interpretada como um sinal de maior estabilidade fiscal. Se a percepção de risco fiscal diminuir, o real tende a se valorizar ainda mais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796036469.9192047,
-    "titulo": "Real enfrenta volatilidade entre incertezas fiscais e indicação de Trabuco na Fazenda - Folha de S.Paulo",
-    "titulo_original": "Real enfrenta volatilidade entre incertezas fiscais e indicação de Trabuco na Fazenda - Folha de S.Paulo",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "29/11 23:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A volatilidade do real reflete a sensibilidade do mercado a notícias sobre a política fiscal. Se as incertezas fiscais persistirem apesar da nomeação de Trabuco, o real pode voltar a sofrer pressão; caso contrário, a tendência de valorização pode se consolidar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796036475.8269455,
-    "titulo": "O dólar vai continuar subindo? Veja as estimativas do mercado para a moeda",
-    "titulo_original": "O dólar vai continuar subindo? Veja as estimativas do mercado para a moeda - Suno - Investimentos Inteligentes",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "28/11 10:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "As estimativas de mercado sobre a trajetória do dólar são cruciais para a precificação de ativos. Se a maioria das projeções apontar para uma alta contínua, isso pode indicar uma maior aversão ao risco global ou pressões inflacionárias em economias desenvolvidas, impactando fluxos de capital para mercados emergentes.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796036482.8639746,
-    "titulo": "Trump ajudou a trazer o CEO da Nvidia de volta. Mas Washington está tornando seus negócios mais complicados",
-    "titulo_original": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
-    "fonte": "ForexLive",
-    "publicado": "29/11 23:59",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A situação da Nvidia reflete a complexidade de equilibrar o avanço tecnológico com as tensões geopolíticas e regulatórias. Se as restrições de exportação se tornarem mais severas, isso pode impactar o crescimento da empresa e, por extensão, o setor de IA globalmente.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796036482.8644261,
-    "titulo": "De volta ao comando da Nvidia, Jensen Huang enfrenta um Congresso hostil",
-    "titulo_original": "De volta ao comando da Nvidia, Jensen Huang enfrenta um Congresso hostil",
-    "fonte": "InvestNews",
-    "publicado": "29/11 16:59",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O escrutínio do Congresso sobre as operações da Nvidia com a China indica um aumento da vigilância sobre empresas de tecnologia e suas cadeias de suprimentos. Se as investigações resultarem em sanções ou restrições mais severas, isso poderá afetar as exportações e a lucratividade da empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796036482.8648782,
-    "titulo": "Trabuco chega a Brasília com um privilégio",
-    "titulo_original": "Trabuco chega a Brasília com um privilégio",
-    "fonte": "Folha Mercado",
-    "publicado": "29/11 23:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A chegada de Trabuco à Fazenda, vista como um privilégio, sugere uma forte influência do setor financeiro nas decisões econômicas. Se essa aproximação se traduzir em políticas fiscais mais conservadoras, isso pode atrair capital estrangeiro; caso contrário, a pressão por mais gastos pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796036482.8653998,
-    "titulo": "B3 e grandes bancos entram na blockchain com a stablecoin Open BRL",
-    "titulo_original": "B3 e grandes bancos entram na blockchain com a stablecoin Open BRL - Brazil Journal",
-    "fonte": "Google News Acoes",
-    "publicado": "27/11 19:39",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A entrada da B3 e de bancos na tecnologia blockchain com uma stablecoin indica uma tendência de digitalização e inovação no sistema financeiro. Se a adoção de stablecoins se expandir, isso pode otimizar transações e reduzir custos, mas também levanta questões sobre regulamentação e segurança.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796038254.9399827,
-    "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)",
-    "titulo_original": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta segunda-feira (30)",
-    "fonte": "Money Times",
-    "publicado": "30/11 06:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "juros",
-      "atividade_emprego",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O Boletim Focus e os dados fiscais são determinantes para a formação de expectativas sobre a economia brasileira. Se as projeções do Focus indicarem inflação persistente ou um cenário fiscal desafiador, isso pode pressionar os juros e afetar negativamente a bolsa e o dólar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796038260.9531083,
-    "titulo": "Manhã no mercado: Ajuste de fim de mês, Focus e exterior guiam ativos locais",
-    "titulo_original": "Manhã no mercado: Ajuste de fim de mês, Focus e exterior guiam ativos locais",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 08:09",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria",
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A expectativa é que o relatório Focus reflita a percepção de menor risco fiscal após a nomeação para a Fazenda. Se as projeções de inflação e crescimento vierem mais favoráveis, isso pode sustentar o otimismo do mercado. Caso contrário, a volatilidade no câmbio pode persistir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796038267.2288063,
-    "titulo": "Agenda do dia: Relatório Focus e Caged são destaques",
-    "titulo_original": "Agenda do dia: Relatório Focus e Caged são destaques",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 07:53",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "inflacao",
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "Os dados do Caged e do relatório Focus fornecerão importantes indicadores sobre o mercado de trabalho e as expectativas de inflação e juros no Brasil. O discurso de Christine Lagarde pode trazer pistas sobre a política monetária do BCE, influenciando o cenário global.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796038273.1678622,
-    "titulo": "Leituras de inflação estaduais alemãs sugerem um índice de preços ao consumidor mais suave em novembro",
-    "titulo_original": "German state inflation readings hint at a softer November CPI print",
-    "fonte": "ForexLive",
-    "publicado": "30/11 06:07",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A moderação da inflação na Alemanha pode influenciar as decisões futuras do Banco Central Europeu (BCE) em relação às taxas de juros. Se a tendência de queda se confirmar nacionalmente, isso pode reforçar argumentos por uma política monetária menos restritiva no médio prazo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796038280.4947453,
-    "titulo": "Ibovespa enfrenta teste de fôlego com novos números das contas públicas - Estadão",
-    "titulo_original": "Ibovespa enfrenta teste de fôlego com novos números das contas públicas - Estadão",
-    "fonte": "Google News Acoes",
-    "publicado": "30/11 04:37",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A divulgação de novos números das contas públicas é crucial para a percepção de risco fiscal e pode impactar diretamente o desempenho do Ibovespa. Se os dados indicarem melhora na trajetória fiscal, o mercado pode reagir positivamente; caso contrário, pode haver pressão vendedora.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796038280.4953735,
-    "titulo": "Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida - InfoMoney",
-    "titulo_original": "Day Trade hoje (30): Ibovespa perde força e dólar cai pela quarta sessão seguida - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/11 07:03",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A queda do dólar por quatro sessões seguidas pode ser influenciada por fatores externos ou pela percepção de melhora no cenário doméstico. A perda de força do Ibovespa sugere cautela ou realização de lucros por parte dos investidores.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796038280.495951,
-    "titulo": "Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda (30)",
-    "titulo_original": "Mercado segue de olho em anúncios do governo enquanto exterior se recupera; Ibovespa em dólar cai nesta segunda (30)",
-    "fonte": "Money Times",
-    "publicado": "30/11 07:10",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A nomeação para o Ministério da Fazenda sugere uma postura mais favorável ao mercado, o que pode impulsionar ativos de risco. A recuperação global também contribui para o otimismo, mas a expectativa de correção indica que o movimento pode não ser linear.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796044617.1578887,
     "titulo": "Economistas preveem PIB abaixo de 1% em 2027 e inflação acima de 5%",
     "titulo_original": "Economistas preveem PIB abaixo de 1% em 2027 e inflação acima de 5%",
@@ -1304,6 +1095,94 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A queda do Ibovespa e do dólar, em meio a observações sobre o governo Lula 4 e o cenário externo, sugere cautela no mercado. Se houver maior clareza sobre as políticas do novo governo, isso pode reduzir a volatilidade e influenciar a trajetória dos juros futuros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796149846.54394,
+    "titulo": "China testou nova arma espacial em meio à corrida militar em órbita, dizem fontes",
+    "titulo_original": "China testou nova arma espacial em meio à corrida militar em órbita, dizem fontes",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 15:19",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O teste de uma nova arma espacial pela China pode intensificar a corrida armamentista no espaço, aumentando a tensão geopolítica global. Se outros países reagirem com testes similares, o cenário de segurança internacional pode se tornar mais instável.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796149854.3546855,
+    "titulo": "EUA - GDPNow do Fed de Atlanta",
+    "titulo_original": "EUA - GDPNow do Fed de Atlanta - trademap.com.br",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "01/12 13:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O indicador GDPNow do Fed de Atlanta fornece uma estimativa em tempo real do crescimento econômico dos EUA. Se os dados futuros confirmarem uma desaceleração, isso pode influenciar as decisões futuras do Fed sobre política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796149860.470023,
+    "titulo": "FT: População dos EUA deve encolher pela 1ª vez em 100 anos após política anti-imigração de Trump",
+    "titulo_original": "FT: População dos EUA deve encolher pela 1ª vez em 100 anos após política anti-imigração de Trump - Valor Econômico",
+    "fonte": "Google News Geopolitica",
+    "publicado": "01/12 11:22",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A projeção de encolhimento populacional nos EUA, atribuída às políticas de imigração, pode ter implicações de longo prazo na força de trabalho e no crescimento econômico do país. Se as políticas de imigração forem flexibilizadas, essa tendência pode ser revertida.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796149869.5425398,
+    "titulo": "O bilionário que cobiça ativos de petróleo russos pelo mundo (com apoio dos EUA)",
+    "titulo_original": "O bilionário que cobiça ativos de petróleo russos pelo mundo (com apoio dos EUA) - Brazil Journal",
+    "fonte": "Google News Commodities",
+    "publicado": "01/12 13:22",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O interesse de um bilionário em ativos de petróleo russos, com apoio dos EUA, pode ter implicações geopolíticas e no mercado de energia global. Se essa movimentação se concretizar, pode afetar a oferta e os preços do petróleo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796149877.3597279,
+    "titulo": "Petrobras vai rever plano de investimentos de US$ 122 bilhões seis meses após anúncio",
+    "titulo_original": "Petrobras vai rever plano de investimentos de US$ 122 bilhões seis meses após anúncio",
+    "fonte": "InvestNews",
+    "publicado": "01/12 13:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A revisão do plano de investimentos da Petrobras pode indicar uma adaptação da empresa às volatilidades do mercado de petróleo e câmbio. Se as condições de mercado se mantiverem desfavoráveis, a companhia pode ajustar ainda mais seus gastos futuros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796149877.3613067,
+    "titulo": "Investidores sacam R$ 31 bilhões de fundos de infraestrutura em 2026; para onde está indo o dinheiro?",
+    "titulo_original": "Investidores sacam R$ 31 bilhões de fundos de infraestrutura em 2026; para onde está indo o dinheiro?",
+    "fonte": "Money Times",
+    "publicado": "01/12 15:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A saída expressiva de recursos dos fundos de infraestrutura pode indicar uma reavaliação do setor pelos investidores, possivelmente devido a preocupações com a rentabilidade ou liquidez. Se as condições de mercado melhorarem, o fluxo de capital para esses fundos pode ser retomado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796149877.3628201,
+    "titulo": "Catuaí Asset capta R$ 385 milhões em novo fundo imobiliário",
+    "titulo_original": "Catuaí Asset capta R$ 385 milhões em novo fundo imobiliário",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 14:59",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A captação de R$ 385 milhões pela Catuaí Asset em um fundo imobiliário com foco em ganho de capital, em um cenário de juros altos, demonstra confiança na estratégia da gestora. O sucesso desse fundo dependerá da capacidade da gestora em identificar oportunidades de valorização no mercado imobiliário.",
     "is_stocks": true
   }
 ]
