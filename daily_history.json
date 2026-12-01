@@ -1,75 +1,5 @@
 [
   {
-    "_timestamp": 1796044617.1578887,
-    "titulo": "Economistas preveem PIB abaixo de 1% em 2027 e inflação acima de 5%",
-    "titulo_original": "Economistas preveem PIB abaixo de 1% em 2027 e inflação acima de 5%",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 08:57",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A previsão de PIB baixo e inflação alta para os próximos anos sugere um cenário de estagflação, o que pode levar o Banco Central a manter juros elevados por mais tempo. Se a inflação persistir acima do esperado, o poder de compra da população será afetado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796044623.0112958,
-    "titulo": "Tesouro Direto hoje: prefixados caem, mas IPCA+ sobe com ajuste de expectativa de inflação",
-    "titulo_original": "Tesouro Direto hoje: prefixados caem, mas IPCA+ sobe com ajuste de expectativa de inflação",
-    "fonte": "InvestNews",
-    "publicado": "30/11 09:42",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta dos títulos IPCA+ indica uma expectativa de inflação mais elevada, o que pode levar o Banco Central a manter uma postura mais restritiva em relação aos juros. Se os dados de inflação futuros confirmarem essa tendência, os juros podem permanecer em patamares mais altos por mais tempo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796044628.8503764,
-    "titulo": "Juros futuros iniciam sessão em queda em ajuste de risco e atenção no exterior",
-    "titulo_original": "Juros futuros iniciam sessão em queda em ajuste de risco e atenção no exterior",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 09:51",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A queda nos juros futuros sugere uma precificação de menor risco ou expectativa de juros mais baixos. Se o cenário externo se deteriorar, essa tendência pode se reverter rapidamente, pressionando as taxas para cima.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796044634.896907,
-    "titulo": "Entidades do setor de ouro pedem repressão ao comércio ilícito estimado em R$ 500 bilhões",
-    "titulo_original": "Entidades do setor de ouro pedem repressão ao comércio ilícito estimado em R$ 500 bilhões",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 09:04",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A notícia trata de um pedido por regulamentação no setor de ouro para combater o comércio ilícito. Se novas regras forem implementadas, isso pode afetar a dinâmica do mercado de ouro e a transparência das transações, mas não há um impacto direto declarado nos canais macroeconômicos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796044640.686471,
-    "titulo": "Presidente do BC do Japão sinaliza que deve aumentar juros em dezembro",
-    "titulo_original": "Presidente do BC do Japão sinaliza que deve aumentar juros em dezembro",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 09:46",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Um aumento de juros pelo Banco do Japão pode influenciar o fluxo de capital global, potencialmente atraindo recursos para o Japão e impactando outras moedas. Se a decisão for confirmada, o mercado asiático pode reagir com volatilidade.",
-    "is_stocks": false
-  },
-  {
     "_timestamp": 1796051745.933775,
     "titulo": "Fabricantes de trens e concessionárias de ferrovias entram em choque por tarifas de importação",
     "titulo_original": "Fabricantes de trens e concessionárias de ferrovias entram em choque por tarifas de importação",
@@ -1183,6 +1113,156 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A captação de R$ 385 milhões pela Catuaí Asset em um fundo imobiliário com foco em ganho de capital, em um cenário de juros altos, demonstra confiança na estratégia da gestora. O sucesso desse fundo dependerá da capacidade da gestora em identificar oportunidades de valorização no mercado imobiliário.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796157048.559244,
+    "titulo": "BC e CVM planejam trabalhar em conjunto para fiscalizar tokenização",
+    "titulo_original": "BC e CVM planejam trabalhar em conjunto para fiscalizar tokenização",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 16:47",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A colaboração entre Banco Central e CVM para fiscalizar a tokenização representa um avanço regulatório importante. Se essa iniciativa resultar em normas claras e eficazes, pode trazer mais segurança jurídica e fomentar o desenvolvimento do mercado, atraindo investimentos e potencialmente impactando o fluxo de capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796157058.8900123,
+    "titulo": "Mercado de crédito privado soma R$ 2 trilhões, com quase metade da dívida atrelada ao CDI",
+    "titulo_original": "Mercado de crédito privado soma R$ 2 trilhões, com quase metade da dívida atrelada ao CDI",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 16:44",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O volume expressivo do mercado de crédito privado e a alta proporção de dívidas atreladas ao CDI evidenciam o impacto dos juros elevados na economia. A deterioração na qualidade do crédito pode aumentar o risco para investidores e empresas, exigindo cautela e monitoramento constante das condições de mercado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796157066.8010595,
+    "titulo": "Câmbio favorece soja, mas pressiona custos do milho",
+    "titulo_original": "Câmbio favorece soja, mas pressiona custos do milho - Agrolink",
+    "fonte": "Google News Commodities",
+    "publicado": "01/12 16:02",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia destaca a influência do câmbio nas commodities agrícolas, beneficiando a soja e encarecendo o milho. Essa dinâmica pode alterar a rentabilidade de produtores e exportadores, influenciando decisões de plantio e investimento, e potencialmente atraindo ou afastando fluxo de capital dependendo do desempenho de cada commodity.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796157071.4830925,
+    "titulo": "Tabela Selic Dezembro/2026 - Governo do Estado do Ceará",
+    "titulo_original": "Tabela Selic Dezembro/2026 - Governo do Estado do Ceará",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "01/12 15:58",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia se refere a uma tabela de referência para a taxa Selic em uma data futura, sem apresentar uma decisão ou expectativa concreta sobre a política monetária. A informação é mais informativa do que analítica para o momento atual.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796157078.7677166,
+    "titulo": "OpenAI prevê queima de caixa de US$ 45 bilhões em 2026, diz site",
+    "titulo_original": "OpenAI prevê queima de caixa de US$ 45 bilhões em 2026, diz site",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 17:15",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A projeção de alta queima de caixa da OpenAI indica um investimento massivo em tecnologia, o que pode impulsionar o setor de semicondutores e infraestrutura de TI. Se essa estratégia se concretizar, pode sinalizar um ciclo de crescimento acelerado para o setor de inteligência artificial, com potenciais reflexos em investimentos globais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796157078.7698076,
+    "titulo": "El Niño não assusta: Santander diz que ações da SLC Agrícola (SLCE3) estão ‘baratas’ e muda recomendação",
+    "titulo_original": "El Niño não assusta: Santander diz que ações da SLC Agrícola (SLCE3) estão ‘baratas’ e muda recomendação",
+    "fonte": "Money Times",
+    "publicado": "01/12 17:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A recomendação de compra do Santander para a SLC Agrícola sugere uma visão positiva do banco sobre o desempenho futuro da empresa, apesar dos riscos climáticos e cambiais. Isso pode indicar um fluxo de capital para ações do setor, caso outros analistas compartilhem dessa perspectiva.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796157078.7717962,
+    "titulo": "Nvidia anuncia supercomputador para data centers no espaço",
+    "titulo_original": "Nvidia anuncia supercomputador para data centers no espaço",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 15:29",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O anúncio de um novo produto pela Nvidia, especialmente voltado para o espaço, demonstra inovação tecnológica e pode impactar o setor de tecnologia e aeroespacial. A menção ao depoimento do CEO sobre segurança nacional adiciona um elemento de risco regulatório ou geopolítico à notícia.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796157078.773758,
+    "titulo": "Vale (VALE3): custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas",
+    "titulo_original": "Vale (VALE3): custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas",
+    "fonte": "Money Times",
+    "publicado": "01/12 16:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "commodities"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia indica um cenário misto para a Vale, com controle de custos positivo, mas produção de minério de ferro abaixo do esperado. Se a produção continuar aquém das expectativas, isso pode impactar os preços do minério de ferro no mercado global. A análise dos analistas será crucial para entender a percepção do mercado sobre o guidance da empresa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796157078.7757401,
+    "titulo": "Fundos imobiliários conquistam espaço entre investidoras da B3",
+    "titulo_original": "Fundos imobiliários conquistam espaço entre investidoras da B3 - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Acoes",
+    "publicado": "01/12 16:45",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento do interesse em fundos imobiliários na B3 sugere um fluxo de capital para esse segmento do mercado de renda variável. Isso pode indicar uma busca por diversificação ou por ativos considerados mais resilientes em determinados cenários econômicos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796157078.7776995,
+    "titulo": "Parte da produção de minério de ferro será interrompida por baixos preços, diz Vale",
+    "titulo_original": "Parte da produção de minério de ferro será interrompida por baixos preços, diz Vale - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "01/12 15:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "commodities"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão da Vale de interromper parte da produção de minério de ferro em resposta a baixos preços pode levar a uma redução na oferta global. Se essa interrupção for significativa, pode pressionar os preços para cima no médio prazo, afetando outras commodities e setores dependentes do minério.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796157078.7796805,
+    "titulo": "Vale (VALE3): cobre responderá por 45% do Ebitda em 2040, diz CEO",
+    "titulo_original": "Vale (VALE3): cobre responderá por 45% do Ebitda em 2040, diz CEO - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "01/12 12:25",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "commodities"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de longo prazo da Vale sobre a contribuição do cobre para seu Ebitda indica uma mudança estratégica na diversificação de seus negócios. Se essa projeção se concretizar, pode aumentar a exposição da empresa às flutuações do preço do cobre no mercado internacional.",
     "is_stocks": true
   }
 ]
