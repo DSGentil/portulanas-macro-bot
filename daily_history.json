@@ -1,132 +1,5 @@
 [
   {
-    "_timestamp": 1796051745.933775,
-    "titulo": "Fabricantes de trens e concessionárias de ferrovias entram em choque por tarifas de importação",
-    "titulo_original": "Fabricantes de trens e concessionárias de ferrovias entram em choque por tarifas de importação",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 12:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A disputa por tarifas de importação no setor ferroviário brasileiro pode resultar em uma decisão fiscal que afete os custos de infraestrutura e a competitividade das empresas. Se o aumento de impostos for aprovado, isso pode encarecer a importação de locomotivas e vagões, impactando projetos de expansão e modernização.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796051750.487936,
-    "titulo": "BC vende US$ 1,5 bilhão em leilão de linha",
-    "titulo_original": "BC vende US$ 1,5 bilhão em leilão de linha",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 11:35",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A venda de dólares pelo Banco Central em leilão de linha sugere uma ação para estabilizar a taxa de câmbio e gerenciar a liquidez. As taxas de corte indicam o custo para essa intervenção, e a operação pode influenciar as expectativas sobre a política monetária e o fluxo de capital estrangeiro no país.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796051755.0297942,
-    "titulo": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento",
-    "titulo_original": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento - G1",
-    "fonte": "Google News Commodities",
-    "publicado": "30/11 11:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A preferência europeia pelo farelo de soja argentino, mesmo com preços mais altos, pode ser um reflexo das preocupações com a sustentabilidade e a origem do produto brasileiro devido à lei antidesmatamento. Se essa tendência se consolidar, pode impactar as exportações brasileiras de soja e seus derivados, além de influenciar os preços globais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796051759.6099334,
-    "titulo": "Canadá Q3 anualizado PIB 2,2% vs 1,5% esperado",
-    "titulo_original": "Canada Q3 annualized GDP 2.2% vs 1.5% expected",
-    "fonte": "ForexLive",
-    "publicado": "30/11 10:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Embora o dado trimestral do PIB canadense tenha vindo acima do esperado, a fraqueza observada no mês de setembro, especialmente em setores afetados por tarifas, levanta preocupações sobre a sustentabilidade do crescimento. Se as tarifas continuarem a impactar negativamente as exportações, o Banco do Canadá pode ter que ajustar sua perspectiva de política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796051765.5649266,
-    "titulo": "Bolsas em NY sobem com recuperação em techs",
-    "titulo_original": "Bolsas em NY sobem com recuperação em techs",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 11:41",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A recuperação do setor de tecnologia em Nova York, especialmente em empresas ligadas à inteligência artificial, sugere um movimento de busca por ativos de maior potencial após um período de vendas. Se essa tendência se mantiver, pode indicar uma melhora no apetite por risco no mercado americano.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796051765.565772,
-    "titulo": "OpenAI recorre de decisão na Índia sobre violação de direitos autorais",
-    "titulo_original": "OpenAI recorre de decisão na Índia sobre violação de direitos autorais",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 12:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A disputa legal da OpenAI na Índia sobre direitos autorais no treinamento de IA pode estabelecer um precedente para a regulamentação global da tecnologia. Se a decisão for desfavorável à OpenAI, empresas de IA podem enfrentar desafios legais adicionais em outras jurisdições, impactando seus modelos de negócio.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796051765.5665975,
-    "titulo": "Wall Street abre em alta com recuperação do setor tech",
-    "titulo_original": "Wall Street abre em alta com recuperação do setor tech",
-    "fonte": "Money Times",
-    "publicado": "30/11 11:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A abertura em alta de Wall Street, com destaque para o setor de tecnologia, reflete um otimismo pontual após um período de liquidação. Se o impulso positivo se mantiver, pode sinalizar uma pausa na tendência de baixa recente, mas a fragilidade do cenário macroeconômico global ainda exige cautela.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796051765.5674257,
-    "titulo": "JPMorgan vê shoppings baratos e eleva Multiplan, Allos e Iguatemi; ações sobem",
-    "titulo_original": "JPMorgan vê shoppings baratos e eleva Multiplan, Allos e Iguatemi; ações sobem - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "30/11 10:22",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A elevação da recomendação do JPMorgan para ações de shoppings indica uma visão positiva do banco sobre o setor, possivelmente antecipando uma melhora no consumo. Se o cenário de consumo se confirmar, outras empresas do varejo físico podem se beneficiar, mas a persistência da inflação pode limitar o poder de compra.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796051765.568171,
-    "titulo": "‘Volatilidade cria oportunidades’: Por que o Itaú BBA decidiu elevar a recomendação para RD Saúde (RADL3)",
-    "titulo_original": "‘Volatilidade cria oportunidades’: Por que o Itaú BBA decidiu elevar a recomendação para RD Saúde (RADL3)",
-    "fonte": "Money Times",
-    "publicado": "30/11 11:52",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A elevação da recomendação do Itaú BBA para a RD Saúde sugere que o banco vê valor nas ações após uma correção significativa. Se a empresa apresentar resultados sólidos e o cenário de saúde se mantiver favorável, o potencial de alta pode se concretizar, mas a volatilidade do setor ainda é um fator a ser considerado.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796051765.5688744,
-    "titulo": "Amazon lança aplicativos de documentos e planilhas para desafiar Microsoft",
-    "titulo_original": "Amazon lança aplicativos de documentos e planilhas para desafiar Microsoft",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 11:23",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O lançamento de aplicativos de produtividade pela Amazon representa uma nova frente de competição no mercado de software corporativo. Se a IA integrada oferecer vantagens significativas, isso pode forçar a Microsoft a inovar ainda mais, potencialmente beneficiando usuários com melhores ferramentas e preços.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796057146.3200066,
     "titulo": "Equipe de Lula quer nova PEC de ajuste fiscal nesta semana, antes do novo Senado",
     "titulo_original": "Equipe de Lula quer nova PEC de ajuste fiscal nesta semana, antes do novo Senado",
@@ -1263,6 +1136,155 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A projeção de longo prazo da Vale sobre a contribuição do cobre para seu Ebitda indica uma mudança estratégica na diversificação de seus negócios. Se essa projeção se concretizar, pode aumentar a exposição da empresa às flutuações do preço do cobre no mercado internacional.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796162453.8379564,
+    "titulo": "PIB do Brasil pode ter primeira baixa trimestral desde 2021",
+    "titulo_original": "PIB do Brasil pode ter primeira baixa trimestral desde 2021",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 17:59",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Uma contração trimestral do PIB, se confirmada, indicaria uma desaceleração econômica mais acentuada. Se os juros permanecerem em patamares elevados por mais tempo, o endividamento das famílias pode se agravar, impactando ainda mais o consumo e a atividade econômica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796162458.360776,
+    "titulo": "Em primeiro discurso, Trabuco diz que vai conter despesas e estabilizar a dívida pública",
+    "titulo_original": "Em primeiro discurso, Trabuco diz que vai conter despesas e estabilizar a dívida pública",
+    "fonte": "InvestNews",
+    "publicado": "01/12 14:03",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A fala de Trabuco sinaliza uma postura de austeridade fiscal e compromisso com a estabilidade da dívida pública. Se essas promessas forem concretizadas em políticas efetivas, o cenário fiscal brasileiro pode se beneficiar; caso contrário, a percepção de risco pode aumentar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796162462.5828552,
+    "titulo": "Dólar hoje vira para alta com mercado reagindo a falas na Febraban",
+    "titulo_original": "Dólar hoje vira para alta com mercado reagindo a falas na Febraban - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "01/12 15:42",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A virada do dólar para alta após as falas na Febraban sugere que as declarações podem ter gerado preocupações ou incertezas no mercado. Se as falas não trouxerem clareza ou medidas que tranquilizem os investidores, o dólar pode continuar pressionado; caso contrário, uma reversão para queda pode ocorrer.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796162466.8622088,
+    "titulo": "Dólar Sobe Puxado por Exterior em Dia de Primeira Fala Pública de Trabuco",
+    "titulo_original": "Dólar Sobe Puxado por Exterior em Dia de Primeira Fala Pública de Trabuco - Forbes Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "01/12 18:06",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A alta do dólar, impulsionada pelo exterior, em conjunto com a fala de Trabuco, pode indicar uma reação mista do mercado. Se o cenário externo continuar adverso, a pressão sobre o dólar pode persistir, independentemente das declarações internas; se as falas de Trabuco trouxerem clareza fiscal, isso pode mitigar parte da pressão.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796162472.6355202,
+    "titulo": "Ibovespa tem forte queda com realização de lucros, de olho em governo Lula 4 e exterior; dólar e juros futuros sobem",
+    "titulo_original": "Ibovespa tem forte queda com realização de lucros, de olho em governo Lula 4 e exterior; dólar e juros futuros sobem",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 18:39",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A realização de lucros no Ibovespa sugere uma cautela do mercado em relação a possíveis incertezas futuras. Se a atenção ao governo Lula 4 e ao cenário externo persistir, a volatilidade pode continuar, com o dólar e os juros futuros mantendo a tendência de alta.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796162472.637426,
+    "titulo": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco",
+    "titulo_original": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "01/12 18:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda expressiva do Ibovespa após a fala de Trabuco indica que o mercado esperava um discurso com mais detalhes ou direcionamentos específicos sobre a política fiscal. Se as próximas comunicações do ministro não trouxerem maior clareza ou medidas concretas, a pressão sobre a bolsa pode persistir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796162472.6392891,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai quase 2% e luta pelos 175 mil pontos",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa cai quase 2% e luta pelos 175 mil pontos - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "01/12 16:14",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda do Ibovespa indica um momento de aversão ao risco no mercado brasileiro. Se os fatores que pressionam a bolsa persistirem, como incertezas políticas ou econômicas, a tendência de baixa pode se estender; caso contrário, uma recuperação pode ocorrer se novos catalisadores positivos surgirem.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796162472.641147,
+    "titulo": "Presidentes do BC e do Itaú veem Trabuco na Fazenda como sinal de pragmatismo do governo Lula",
+    "titulo_original": "Presidentes do BC e do Itaú veem Trabuco na Fazenda como sinal de pragmatismo do governo Lula",
+    "fonte": "InvestNews",
+    "publicado": "01/12 13:34",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A percepção de pragmatismo na nomeação de Trabuco pode gerar otimismo quanto à condução da política econômica. Se o governo efetivamente priorizar a busca pelo 'selo de bom pagador', isso pode atrair investimentos e melhorar a confiança do mercado; a ausência de medidas concretas, porém, pode reverter essa percepção.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796162472.643011,
+    "titulo": "Leia íntegra do primeiro discurso de Luiz Carlos Trabuco após escolha como ministro da Fazenda",
+    "titulo_original": "Leia íntegra do primeiro discurso de Luiz Carlos Trabuco após escolha como ministro da Fazenda",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 14:50",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O discurso de Trabuco como ministro da Fazenda é aguardado com expectativa pelo mercado. Se suas declarações reforçarem o compromisso com a responsabilidade fiscal e a estabilidade econômica, isso pode gerar confiança; a ausência de direcionamentos claros, no entanto, pode aumentar a incerteza.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796162472.644846,
+    "titulo": "Trabuco, expectativas e juros",
+    "titulo_original": "Trabuco, expectativas e juros",
+    "fonte": "Folha Mercado",
+    "publicado": "01/12 14:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O foco no impacto da nomeação de Trabuco sobre os juros sugere que o mercado está atento a como a política fiscal influenciará a trajetória da taxa básica. Se as expectativas de Trabuco levarem a um cenário de maior controle inflacionário, isso pode abrir espaço para cortes de juros; caso contrário, juros elevados podem persistir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796162472.646714,
+    "titulo": "Bolsas de NY sobem impulsionadas por ativos de tecnologia",
+    "titulo_original": "Bolsas de NY sobem impulsionadas por ativos de tecnologia",
+    "fonte": "Valor Economico",
+    "publicado": "01/12 18:13",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A alta das bolsas de NY, liderada por tecnologia, demonstra resiliência do setor mesmo com pressões externas. Se os dados de emprego e atividade econômica dos EUA continuarem fortes, o Federal Reserve pode manter uma postura mais cautelosa em relação a cortes de juros, o que poderia impactar o apetite por risco global.",
     "is_stocks": true
   }
 ]
