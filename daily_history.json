@@ -1015,5 +1015,87 @@
     "origem": "domestica",
     "leitura_critica": "A discussão sobre oportunidades de investimento para 2027 por analistas de mercado indica uma perspectiva de médio prazo para a bolsa brasileira. Se as análises apontarem para setores específicos com potencial de crescimento, isso pode guiar decisões de investimento, mas a notícia não detalha os fatores macroeconômicos por trás dessas projeções.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796217372.2296379,
+    "titulo": "Com revisões, crescimento da economia em 2025 passou de 2,3% para 2,5%",
+    "titulo_original": "Com revisões, crescimento da economia em 2025 passou de 2,3% para 2,5%",
+    "fonte": "Valor Economico",
+    "publicado": "02/12 09:59",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A revisão para cima do crescimento econômico em 2025 sugere um cenário mais otimista para a atividade. Se as revisões futuras mantiverem essa tendência positiva, pode haver um impacto na demanda e, consequentemente, na inflação e nas decisões de política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796217378.1016388,
+    "titulo": "Serviços têm 1ª queda desde 2020 e puxam PIB para baixo no 3º trimestre; consumo volta a recuar",
+    "titulo_original": "Mesmo com clima adverso, PIB da agropecuária cresce 6,5% no 3º trimestre",
+    "fonte": "Folha Mercado",
+    "publicado": "02/12 09:44",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A primeira queda do setor de serviços desde 2020 e o recuo do consumo indicam uma desaceleração da atividade econômica. Se essa tendência de contração se mantiver nos próximos trimestres, pode pressionar o Banco Central a rever sua postura em relação à política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796217384.060628,
+    "titulo": "Serviços têm 1ª queda desde 2020 e puxam PIB para baixo no 3º trimestre; consumo volta a recuar",
+    "titulo_original": "Serviços têm 1ª queda desde 2020 e puxam PIB para baixo no 3º trimestre; consumo volta a recuar",
+    "fonte": "Folha Mercado",
+    "publicado": "02/12 09:37",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A contração do setor de serviços e a queda no consumo indicam uma desaceleração da economia brasileira. Se essa tendência persistir, pode aumentar a pressão por medidas de estímulo econômico ou uma postura mais flexível do Banco Central em relação aos juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796217389.9999504,
+    "titulo": "PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos",
+    "titulo_original": "PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos",
+    "fonte": "Money Times",
+    "publicado": "02/12 09:09",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A contração do PIB acima do esperado e a primeira em mais de cinco anos sinalizam uma deterioração mais acentuada da atividade econômica. Se essa tendência se confirmar, pode aumentar a pressão por medidas de estímulo e influenciar as decisões futuras do Banco Central sobre a taxa de juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796217396.7736845,
+    "titulo": "Mais um: JPMorgan reduz classificação de ações do Brasil para neutra em portfólio de emergentes",
+    "titulo_original": "Mais um: JPMorgan reduz classificação de ações do Brasil para neutra em portfólio de emergentes",
+    "fonte": "Money Times",
+    "publicado": "02/12 10:01",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A redução da recomendação de ações brasileiras pelo JPMorgan pode indicar uma menor atratividade para investidores estrangeiros. Se essa percepção se generalizar, pode haver uma saída de capital do mercado de renda variável brasileiro, impactando o fluxo de capital.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796217396.774828,
+    "titulo": "Banco do Brasil lança conta global",
+    "titulo_original": "Banco do Brasil lança conta global",
+    "fonte": "Valor Economico",
+    "publicado": "02/12 09:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O lançamento de uma conta global pelo Banco do Brasil indica uma expansão de serviços financeiros e uma busca por acompanhar a concorrência. Se essa iniciativa for bem-sucedida e replicada por outros bancos públicos, pode influenciar o fluxo de capital e a oferta de produtos bancários no país.",
+    "is_stocks": true
   }
 ]
