@@ -1097,5 +1097,75 @@
     "origem": "domestica",
     "leitura_critica": "O lançamento de uma conta global pelo Banco do Brasil indica uma expansão de serviços financeiros e uma busca por acompanhar a concorrência. Se essa iniciativa for bem-sucedida e replicada por outros bancos públicos, pode influenciar o fluxo de capital e a oferta de produtos bancários no país.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796224573.0913837,
+    "titulo": "Orçamento de 2027 precisa de PEC com novas medidas de ajuste para fechar as contas, diz relator",
+    "titulo_original": "Orçamento de 2027 precisa de PEC com novas medidas de ajuste para fechar as contas, diz relator",
+    "fonte": "Folha Mercado",
+    "publicado": "02/12 12:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A necessidade de uma PEC para o fechamento das contas em 2027 indica que o cenário fiscal brasileiro pode exigir medidas mais drásticas do que o planejado inicialmente. Se a PEC for aprovada com cortes de gastos significativos, isso pode ter um impacto na atividade econômica; caso contrário, o risco de desequilíbrio fiscal se mantém.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796224581.7723477,
+    "titulo": "Tendências 02/dez/2026 | das principais ações da Bolsa - XP Investimentos",
+    "titulo_original": "Tendências 02/dez/2026 | das principais ações da Bolsa - XP Investimentos",
+    "fonte": "Google News Acoes",
+    "publicado": "02/12 10:27",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Esta notícia oferece uma visão sobre as tendências de mercado para ações específicas, o que pode ser útil para investidores de curto prazo. A análise pode refletir o sentimento geral do mercado em relação a setores específicos ou à economia em geral.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796224598.90809,
+    "titulo": "Emprego ADP de novembro nos EUA: +76 mil vs. +80 mil esperado",
+    "titulo_original": "US November ADP employment +76K vs +80K expected",
+    "fonte": "ForexLive",
+    "publicado": "02/12 10:15",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O dado de emprego ADP, embora ligeiramente abaixo do esperado, sugere que o mercado de trabalho americano continua robusto, o que pode levar o Federal Reserve a manter uma postura cautelosa em relação a cortes de juros. Se os próximos dados de emprego confirmarem essa tendência, o Fed pode adiar qualquer sinalização de flexibilização monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796224605.5528507,
+    "titulo": "No Japão, iene atinge mínima em 4 meses ante dólar e eleva alerta para intervenção",
+    "titulo_original": "No Japão, iene atinge mínima em 4 meses ante dólar e eleva alerta para intervenção - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "02/12 11:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A desvalorização acentuada do iene pode forçar o Banco do Japão a intervir para estabilizar a moeda, o que poderia ter implicações para as políticas monetárias globais. Se o Banco do Japão intervir, isso pode gerar volatilidade no mercado cambial e afetar o fluxo de capital para outros mercados.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796224620.3252134,
+    "titulo": "A nova ofensiva do USTR: a lista era uma fila",
+    "titulo_original": "A nova ofensiva do USTR: a lista era uma fila",
+    "fonte": "Folha Mercado",
+    "publicado": "02/12 11:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A proposta de endurecimento das tarifas pelo USTR contra o Brasil pode gerar impactos negativos no comércio bilateral, especialmente nos setores de aviação e açúcar. Se as novas tarifas forem implementadas, isso pode levar a retaliações comerciais e afetar a competitividade de produtos brasileiros no mercado americano.",
+    "is_stocks": false
   }
 ]
