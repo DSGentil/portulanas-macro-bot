@@ -1,335 +1,5 @@
 [
   {
-    "_timestamp": 1796063453.9683979,
-    "titulo": "Plano de saúde se torna subitem com mais peso no IPCA; Transporte por aplicativo e streaming ganham força",
-    "titulo_original": "Plano de saúde se torna subitem com mais peso no IPCA; Transporte por aplicativo e streaming ganham força",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 15:15",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alteração na ponderação do IPCA, com o plano de saúde ganhando maior peso, pode impactar a percepção da trajetória da inflação, mesmo que os preços em si não tenham variado de forma tão expressiva. Se a inflação de planos de saúde continuar a subir, isso tenderá a elevar o índice geral de forma mais acentuada, o que pode influenciar a decisão do Banco Central sobre a política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796063461.9869785,
-    "titulo": "Marinho: juros altos impactam volume da economia e explicam saldo fraco do Caged em outubro",
-    "titulo_original": "Marinho: juros altos impactam volume da economia e explicam saldo fraco do Caged em outubro",
-    "fonte": "Money Times",
-    "publicado": "30/11 15:29",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A declaração do ministro Marinho reforça a percepção de que os juros altos estão freando a atividade econômica e o mercado de trabalho. Se essa desaceleração se confirmar em outros indicadores, pode aumentar a pressão por uma redução da Selic no futuro. No entanto, a decisão de corte de juros depende de uma análise mais ampla de inflação e cenário fiscal.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796063469.035557,
-    "titulo": "Mercado eleva projeções de inflação e dólar para 2026 - CartaCapital",
-    "titulo_original": "Mercado eleva projeções de inflação e dólar para 2026 - CartaCapital",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/11 10:22",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A elevação das projeções de inflação e dólar pelo mercado para 2026 sinaliza uma expectativa de cenário mais desafiador. Se essas projeções se confirmarem, podem aumentar a pressão sobre a política monetária e a necessidade de intervenções cambiais. Acompanhar a evolução dessas projeções será crucial para entender o sentimento do mercado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796063476.7612085,
-    "titulo": "Dívida Pública Federal alcança R$ 9,5 trilhões em outubro, alta de 1,25% em relação a setembro",
-    "titulo_original": "Dívida Pública Federal alcança R$ 9,5 trilhões em outubro, alta de 1,25% em relação a setembro",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 14:59",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento da Dívida Pública Federal é um indicador fiscal relevante. Se a trajetória de crescimento da dívida se mantiver, pode gerar preocupações sobre a sustentabilidade fiscal do país, pressionando os juros futuros e a percepção de risco. Acompanhar se a dívida está dentro das metas estabelecidas e qual a composição entre interna e externa é fundamental.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796063485.844678,
-    "titulo": "Incerteza com economia atinge, em novembro, nível mais elevado em cerca de 4 anos, diz FGV",
-    "titulo_original": "Incerteza com economia atinge, em novembro, nível mais elevado em cerca de 4 anos, diz FGV",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 13:35",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento acentuado do Indicador de Incerteza da Economia, atribuído a questões fiscais e à condução da política econômica, sugere um cenário de maior cautela para investimentos. Se essa incerteza persistir, pode afetar o fluxo de capital e a atividade econômica. A expectativa de que o novo ministro da Fazenda possa trazer mais clareza é um ponto a ser observado.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796063485.845804,
-    "titulo": "Com recuperação extrajudicial encaminhada, Braskem deve pagar mais para antecipar recebíveis",
-    "titulo_original": "Com recuperação extrajudicial encaminhada, Braskem deve pagar mais para antecipar recebíveis",
-    "fonte": "InvestNews",
-    "publicado": "30/11 15:05",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia indica que a Braskem buscará antecipar recebíveis em um cenário de juros mais altos, o que é uma prática comum de gestão financeira. O impacto direto nos canais macroeconômicos é limitado, pois se trata de uma operação específica de uma empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796070652.3227837,
-    "titulo": "Brasil tem pior outubro para empregos com carteira assinada, e ministro culpa juros",
-    "titulo_original": "Brasil tem pior outubro para empregos com carteira assinada, e ministro culpa juros",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 14:44",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O desempenho fraco do mercado de trabalho em outubro, atribuído pelo ministro à alta dos juros, reforça a preocupação com o impacto da política monetária na atividade econômica. Se os juros permanecerem elevados, a recuperação do emprego pode ser mais lenta e desafiadora.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796070658.2049966,
-    "titulo": "Black Friday online decepciona na semana e vai melhor no mês",
-    "titulo_original": "Black Friday on-line decepciona na semana e vai melhor no mês",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 17:19",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O desempenho da Black Friday online ficou abaixo do esperado e da inflação, indicando uma possível desaceleração no consumo. Se o ritmo de crescimento se mantiver baixo nos próximos meses, pode sinalizar um cenário de demanda mais fraca para o varejo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796070664.0882473,
-    "titulo": "Pressão sobre os preços cai no campo em novembro com ajuda do arroz",
-    "titulo_original": "Pressão sobre os preços cai no campo em novembro com ajuda do arroz",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 16:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda na pressão de preços no campo, impulsionada pelo arroz e pela alta do dólar, pode ter um efeito moderador sobre a inflação geral. Se o dólar continuar em patamares elevados, isso pode sustentar a competitividade das exportações agrícolas, mas também pressionar outros preços.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796070670.2398357,
-    "titulo": "Açaí, energético e acessório para celular: o que muda no cálculo da inflação a partir de 2027, segundo o IBGE",
-    "titulo_original": "Açaí, energético e acessório para celular: o que muda no cálculo da inflação a partir de 2027, segundo o IBGE",
-    "fonte": "Money Times",
-    "publicado": "30/11 17:24",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A atualização da cesta de cálculo da inflação pelo IBGE visa refletir melhor os padrões de consumo atuais. Se os novos itens incluídos tiverem volatilidade de preços significativa, isso poderá impactar a leitura futura do IPCA.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796070676.9614654,
-    "titulo": "Exterior puxa dólar, que sobe no mês apesar do efeito Trabuco; Ibov avança",
-    "titulo_original": "Exterior puxa dólar, que sobe no mês apesar do efeito Trabuco; Ibov avança - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/11 17:16",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A valorização do dólar, influenciada por fatores externos, pode indicar um cenário de maior aversão ao risco global. O avanço do Ibovespa, apesar disso, sugere que o mercado doméstico pode estar reagindo a outros fatores ou que o fluxo de capital para a bolsa permanece positivo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796076051.6866486,
-    "titulo": "Câmara marca audiência sobre regras do BC para stablecoins para 10 de dezembro",
-    "titulo_original": "Câmara marca audiência sobre regras do BC para stablecoins para 10 de dezembro",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 17:48",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A audiência pública na Câmara sobre as regras do BC para stablecoins pode levar a mudanças regulatórias no setor de criptoativos. Se a assimetria regulatória for abordada, isso pode impactar a competitividade das empresas do setor e a adoção de criptomoedas no Brasil.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796076057.7803102,
-    "titulo": "Boletim Focus: projeção de inflação de 2026 sobe a 5,17%; Selic em 13,75%",
-    "titulo_original": "Boletim Focus: projeção de inflação de 2026 sobe a 5,17%; Selic em 13,75% - Safra",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/11 16:55",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta na projeção de inflação para 2026 indica que as pressões inflacionárias podem persistir por mais tempo. A manutenção da Selic em 13,75% sugere que o Banco Central continuará com uma política monetária restritiva para combater a inflação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796076063.7354808,
-    "titulo": "Eisenkot rompe negociações com Netanyahu a sete dias do fim do prazo para formar governo em Israel",
-    "titulo_original": "Eisenkot rompe negociações com Netanyahu a sete dias do fim do prazo para formar governo em Israel - Folha de S.Paulo",
-    "fonte": "Google News Geopolitica",
-    "publicado": "30/11 17:34",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A ruptura nas negociações em Israel pode gerar incertezas políticas e impactar a região. Se um governo não for formado a tempo, novas eleições podem ser convocadas, prolongando o período de instabilidade.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796076069.5864513,
-    "titulo": "Netanyahu teria cancelado ataque ao Irã por falta de apoio dos EUA, diz agência",
-    "titulo_original": "Netanyahu teria cancelado ataque ao Irã por falta de apoio dos EUA, diz agência - Valor Econômico",
-    "fonte": "Google News Geopolitica",
-    "publicado": "30/11 16:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A decisão de Netanyahu de cancelar um ataque ao Irã, por falta de apoio dos EUA, sugere uma tentativa de evitar escalada de conflito. Se as tensões na região aumentarem, isso pode ter repercussões nos mercados globais de energia e commodities.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796076076.6888123,
-    "titulo": "Ibovespa recupera os 178 mil pontos com queda dos juros futuros e alta de bancos e Vale",
-    "titulo_original": "Ibovespa recupera os 178 mil pontos com queda dos juros futuros e alta de bancos e Vale",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 18:33",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A melhora na percepção sobre a continuidade do ciclo de corte de juros pode sustentar a alta do Ibovespa no curto prazo. Se os próximos dados de inflação vierem mais altos que o esperado, o Banco Central pode sinalizar cautela, levando a uma reversão desse movimento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796076076.725041,
-    "titulo": "Banco Central vende US$ 1,5 bilhão em dois leilões de linha",
-    "titulo_original": "Banco Central vende US$ 1,5 bilhão em dois leilões de linha",
-    "fonte": "Folha Mercado",
-    "publicado": "30/11 13:04",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A intervenção do Banco Central no mercado de câmbio visa estabilizar o dólar. Se a pressão sobre a moeda persistir, novas intervenções podem ocorrer; caso contrário, o BC pode reduzir sua atuação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796076076.72619,
-    "titulo": "Ibovespa B3 sobe e fecha novembro com valorização de 6,21%; dólar vai a R$ 5,56",
-    "titulo_original": "Ibovespa B3 sobe e fecha novembro com valorização de 6,21%; dólar vai a R$ 5,56 - Bora Investir",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/11 18:42",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O desempenho positivo do Ibovespa em novembro sugere um cenário de melhora na confiança do investidor. A cotação do dólar em R$ 5,56 indica uma pressão contínua sobre a moeda brasileira, que pode ser influenciada por fatores internos e externos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796076076.7272837,
-    "titulo": "Após semanas de tensão, mercado brasileiro fecha novembro em modo rali; veja qual ativo rendeu mais no mês",
-    "titulo_original": "Após semanas de tensão, mercado brasileiro fecha novembro em modo rali; veja qual ativo rendeu mais no mês",
-    "fonte": "Money Times",
-    "publicado": "30/11 18:23",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A recuperação do mercado brasileiro em novembro, impulsionada pela nomeação para o Ministério da Fazenda, sugere uma melhora na confiança dos investidores. A continuidade desse movimento dependerá da confirmação e das políticas a serem implementadas a partir de 2027.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796076076.7283266,
-    "titulo": "Wall Street fecha em alta com recuperação do setor de tecnologia",
-    "titulo_original": "Wall Street fecha em alta com recuperação do setor de tecnologia",
-    "fonte": "Money Times",
-    "publicado": "30/11 18:52",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A recuperação do setor de tecnologia pode indicar um otimismo renovado em relação a ativos de maior crescimento. Se os riscos associados ao desenvolvimento da IA se materializarem, o setor pode enfrentar volatilidade.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796076076.7293835,
-    "titulo": "Bolsas de NY sobem impulsionadas por ativos de IA, mas encerram novembro em queda",
-    "titulo_original": "Bolsas de NY sobem impulsionadas por ativos de IA, mas encerram novembro em queda",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 18:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O desempenho misto das bolsas de Nova York em novembro reflete a volatilidade do setor de tecnologia, especialmente em relação à IA. Se os riscos de crédito e desaceleração no desenvolvimento da IA persistirem, o setor pode continuar sob pressão.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796081440.7189627,
-    "titulo": "Dólar hoje sobe 1%, a R$ 5,57, em sessão com volatilidade; no mês, alta é de 2,28% - InfoMoney",
-    "titulo_original": "Dólar hoje sobe 1%, a R$ 5,57, em sessão com volatilidade; no mês, alta é de 2,28% - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/11 17:24",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A alta de 1% do dólar no dia e de 2,28% no mês, em meio a volatilidade, pode refletir um cenário de maior aversão ao risco ou expectativas de política monetária nos EUA. Se o cenário externo se mantiver desfavorável ao real, o dólar pode continuar a pressionar a inflação e as importações; caso contrário, a moeda pode apresentar alguma reversão.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796081446.2963078,
-    "titulo": "Gerdau reduz plano de investimentos neste ano, de R$ 4,7 bi para R$ 4,4 bi, e prevê R$ 4,2 bi em 2027",
-    "titulo_original": "Gerdau reduz plano de investimentos neste ano, de R$ 4,7 bi para R$ 4,4 bi, e prevê R$ 4,2 bi em 2027",
-    "fonte": "Valor Economico",
-    "publicado": "30/11 19:15",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A redução no plano de investimentos da Gerdau pode indicar uma expectativa de cenário econômico menos favorável ou maior cautela da empresa. Se as condições de mercado melhorarem, a empresa pode revisar esses planos para cima; caso contrário, a tendência de contenção de gastos pode se manter.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796081446.2972405,
-    "titulo": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
-    "titulo_original": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
-    "fonte": "ForexLive",
-    "publicado": "30/11 18:41",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A alta das ações de IA e o fortalecimento do dólar e dos rendimentos nos EUA sugerem um cenário de maior aversão ao risco ou expectativas de juros mais altos. Se a inflação alemã continuar a arrefecer, o Banco Central Europeu pode ter mais espaço para cortes de juros, o que poderia fortalecer o euro.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796081446.2981179,
-    "titulo": "Sob pressão do aço chinês, Gerdau corta em 40% verba para expansão e modernização",
-    "titulo_original": "Sob pressão do aço chinês, Gerdau corta em 40% verba para expansão e modernização",
-    "fonte": "InvestNews",
-    "publicado": "30/11 19:05",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A redução de 40% na verba de expansão e modernização da Gerdau, sob pressão do aço chinês, sinaliza um ajuste estratégico em resposta à concorrência. Se a pressão do aço chinês diminuir, a Gerdau pode retomar investimentos em crescimento; caso contrário, a empresa pode focar em otimização de custos e manutenção.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796124647.5897372,
     "titulo": "Quais são os principais eventos para hoje?",
     "titulo_original": "What are the main events for today?",
@@ -1217,6 +887,133 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A desistência da EDP em participar do leilão de baterias por incerteza regulatória pode sinalizar um risco percebido por investidores em projetos de infraestrutura que dependem de definições fiscais e de custeio. Se o governo não prover maior clareza sobre as regras de remuneração, pode haver menor atratividade para novos investimentos no setor.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796211052.447034,
+    "titulo": "Selic em 2027: o que esperar dos rendimentos do Tesouro Direto e dos CDBs?",
+    "titulo_original": "Selic em 2027: o que esperar dos rendimentos do Tesouro Direto e dos CDBs? - Valor Investe",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "02/12 06:58",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A discussão sobre a Selic em 2027 indica uma expectativa de longo prazo para a política monetária. Se o Banco Central sinalizar cortes mais agressivos no futuro, isso pode impulsionar os rendimentos de títulos de renda fixa; se mantiver um tom mais restritivo, os rendimentos podem se estabilizar ou cair.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796211057.8734922,
+    "titulo": "Quais são os principais eventos para hoje?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "02/12 04:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "O CPI suíço em linha com o esperado pode manter o SNB em sua trajetória atual, enquanto o relatório ADP nos EUA, se vier significativamente diferente do esperado, pode influenciar as expectativas para o payroll de sexta-feira. A atenção aos dados de emprego e inflação é crucial para a precificação de juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796211063.4706192,
+    "titulo": "Irã diz que navio-tanque pegou fogo após atingir mina no Estreito de Ormuz",
+    "titulo_original": "Irã diz que navio-tanque pegou fogo após atingir mina no Estreito de Ormuz",
+    "fonte": "Valor Economico",
+    "publicado": "02/12 08:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Incidentes no Estreito de Ormuz podem impactar o fluxo de petróleo e, consequentemente, a inflação global. Se a interrupção do abastecimento for significativa, isso pode pressionar os preços de commodities e afetar a atividade econômica mundial.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796211069.0022993,
+    "titulo": "Taxa de desemprego da zona do euro sobe para 6,6% em outubro em meio a um resfriamento gradual do mercado de trabalho",
+    "titulo_original": "Eurozone unemployment rate rises to 6.6% in October amid gradual labour market cooling",
+    "fonte": "ForexLive",
+    "publicado": "02/12 07:14",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O aumento do desemprego na zona do euro sugere uma desaceleração econômica, o que pode levar o Banco Central Europeu a manter uma postura mais cautelosa em relação a aumentos de juros. Se os dados de inflação continuarem a ceder, isso pode abrir espaço para discussões sobre cortes futuros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796211076.189256,
+    "titulo": "Dólar sobe 0,33% e Ibovespa cai 2,09% em dia de falas de Trabuco",
+    "titulo_original": "Dólar sobe 0,33% e Ibovespa cai 2,09% em dia de falas de Trabuco - brasilagro.com.br",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "02/12 04:26",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A valorização do dólar e a queda do Ibovespa em um mesmo dia podem indicar um cenário de aversão ao risco ou de expectativas de política monetária. Se as falas de Trabuco sinalizarem um aperto monetário ou incertezas fiscais, isso explicaria a movimentação dos ativos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796211076.1909852,
+    "titulo": "Gigantes chinesas trocam chips da Nvidia por opções nacionais após restrições dos EUA",
+    "titulo_original": "Gigantes chinesas trocam chips da Nvidia por opções nacionais após restrições dos EUA",
+    "fonte": "Folha Mercado",
+    "publicado": "02/12 08:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "As restrições de exportação dos EUA para a China podem levar a uma reconfiguração da cadeia de suprimentos de tecnologia. Se a China conseguir desenvolver alternativas viáveis, isso pode reduzir a dependência de empresas americanas e impactar o setor global de semicondutores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796211076.1924744,
+    "titulo": "Expandir operação do câmbio é tendência global, diz B3",
+    "titulo_original": "Expandir operação do câmbio é tendência global, diz B3 - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "02/12 03:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração da B3 sobre a expansão do câmbio como tendência global sugere um movimento de mercado, mas não detalha um evento específico ou decisão que afete diretamente os canais macroeconômicos. A notícia não especifica se essa expansão está ligada a fluxo de capital ou a mudanças regulatórias.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796211076.1939836,
+    "titulo": "Com o minério de ferro em baixa, Vale traça plano para aumentar produção de cobre e níquel",
+    "titulo_original": "Com o minério de ferro em baixa, Vale traça plano para aumentar produção de cobre e níquel - O GLOBO",
+    "fonte": "Google News Commodities",
+    "publicado": "02/12 04:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A mudança de foco da Vale para cobre e níquel pode indicar uma estratégia de diversificação diante da volatilidade do minério de ferro. Se a demanda por esses metais aumentar, isso pode ter um impacto positivo na balança comercial brasileira, mas a notícia não especifica um impacto direto nos canais macro.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796211076.195492,
+    "titulo": "Futuros da Nvidia e das Bolsas dos EUA caem no pré-mercado após depoimento de Huang",
+    "titulo_original": "Futuros da Nvidia e das Bolsas dos EUA caem no pré-mercado após depoimento de Huang",
+    "fonte": "Folha Mercado",
+    "publicado": "02/12 07:51",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nos futuros das bolsas americanas após o depoimento do CEO da Nvidia pode indicar preocupações do mercado com o setor de tecnologia ou com as perspectivas futuras da empresa. Se as declarações de Huang sinalizarem desafios para a indústria de chips, isso pode afetar o sentimento de risco global.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796211076.1969974,
+    "titulo": "Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027",
+    "titulo_original": "Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027 - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "02/12 07:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A discussão sobre oportunidades de investimento para 2027 por analistas de mercado indica uma perspectiva de médio prazo para a bolsa brasileira. Se as análises apontarem para setores específicos com potencial de crescimento, isso pode guiar decisões de investimento, mas a notícia não detalha os fatores macroeconômicos por trás dessas projeções.",
     "is_stocks": true
   }
 ]
