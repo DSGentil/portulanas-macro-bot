@@ -1,87 +1,5 @@
 [
   {
-    "_timestamp": 1796217372.2296379,
-    "titulo": "Com revisões, crescimento da economia em 2025 passou de 2,3% para 2,5%",
-    "titulo_original": "Com revisões, crescimento da economia em 2025 passou de 2,3% para 2,5%",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 09:59",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A revisão para cima do crescimento econômico em 2025 sugere um cenário mais otimista para a atividade. Se as revisões futuras mantiverem essa tendência positiva, pode haver um impacto na demanda e, consequentemente, na inflação e nas decisões de política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796217378.1016388,
-    "titulo": "Serviços têm 1ª queda desde 2020 e puxam PIB para baixo no 3º trimestre; consumo volta a recuar",
-    "titulo_original": "Mesmo com clima adverso, PIB da agropecuária cresce 6,5% no 3º trimestre",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 09:44",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A primeira queda do setor de serviços desde 2020 e o recuo do consumo indicam uma desaceleração da atividade econômica. Se essa tendência de contração se mantiver nos próximos trimestres, pode pressionar o Banco Central a rever sua postura em relação à política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796217384.060628,
-    "titulo": "Serviços têm 1ª queda desde 2020 e puxam PIB para baixo no 3º trimestre; consumo volta a recuar",
-    "titulo_original": "Serviços têm 1ª queda desde 2020 e puxam PIB para baixo no 3º trimestre; consumo volta a recuar",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 09:37",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A contração do setor de serviços e a queda no consumo indicam uma desaceleração da economia brasileira. Se essa tendência persistir, pode aumentar a pressão por medidas de estímulo econômico ou uma postura mais flexível do Banco Central em relação aos juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796217389.9999504,
-    "titulo": "PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos",
-    "titulo_original": "PIB: Economia brasileira encolhe mais que o esperado no 3T26 e registra primeira contração em mais de cinco anos",
-    "fonte": "Money Times",
-    "publicado": "02/12 09:09",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A contração do PIB acima do esperado e a primeira em mais de cinco anos sinalizam uma deterioração mais acentuada da atividade econômica. Se essa tendência se confirmar, pode aumentar a pressão por medidas de estímulo e influenciar as decisões futuras do Banco Central sobre a taxa de juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796217396.7736845,
-    "titulo": "Mais um: JPMorgan reduz classificação de ações do Brasil para neutra em portfólio de emergentes",
-    "titulo_original": "Mais um: JPMorgan reduz classificação de ações do Brasil para neutra em portfólio de emergentes",
-    "fonte": "Money Times",
-    "publicado": "02/12 10:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A redução da recomendação de ações brasileiras pelo JPMorgan pode indicar uma menor atratividade para investidores estrangeiros. Se essa percepção se generalizar, pode haver uma saída de capital do mercado de renda variável brasileiro, impactando o fluxo de capital.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796217396.774828,
-    "titulo": "Banco do Brasil lança conta global",
-    "titulo_original": "Banco do Brasil lança conta global",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 09:53",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O lançamento de uma conta global pelo Banco do Brasil indica uma expansão de serviços financeiros e uma busca por acompanhar a concorrência. Se essa iniciativa for bem-sucedida e replicada por outros bancos públicos, pode influenciar o fluxo de capital e a oferta de produtos bancários no país.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796224573.0913837,
     "titulo": "Orçamento de 2027 precisa de PEC com novas medidas de ajuste para fechar as contas, diz relator",
     "titulo_original": "Orçamento de 2027 precisa de PEC com novas medidas de ajuste para fechar as contas, diz relator",
@@ -1160,6 +1078,106 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A notícia apresenta um dado positivo sobre a distribuição de proventos no mercado brasileiro. O aumento percentual e o valor absoluto são os pontos centrais, indicando um fluxo de capital para investidores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796329843.4278653,
+    "titulo": "Instituições financeiras citam cenário fiscal como principal risco para os próximos três anos",
+    "titulo_original": "Instituições financeiras citam cenário fiscal como principal risco para os próximos três anos",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 16:50",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A percepção de risco fiscal por parte das instituições financeiras é um sinal de alerta para a sustentabilidade das contas públicas. Se não houver medidas efetivas para melhorar o quadro fiscal, isso pode levar a um aumento do custo de capital e afetar a confiança dos investidores no país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796329848.0386782,
+    "titulo": "Crédito rural, dólar e desaceleração da economia marcam o final de novembro - Farmnews",
+    "titulo_original": "Crédito rural, dólar e desaceleração da economia marcam o final de novembro - Farmnews",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "03/12 14:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A combinação de crédito rural, o dólar e a desaceleração econômica aponta para um cenário de atenção aos setores produtivos e à dinâmica cambial. Se a desaceleração se intensificar, isso pode pressionar o governo a adotar medidas de estímulo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796329852.6636112,
+    "titulo": "BCE firma acordo para facilitar adoção do euro digital e Lagarde prevê lançamento em 2029",
+    "titulo_original": "BCE firma acordo para facilitar adoção do euro digital e Lagarde prevê lançamento em 2029",
+    "fonte": "Money Times",
+    "publicado": "03/12 17:21",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A iniciativa do BCE em avançar com o euro digital pode sinalizar uma tendência global de digitalização das moedas fiduciárias. Se o lançamento em 2029 for concretizado, isso poderá influenciar a forma como as transações financeiras são realizadas na zona do euro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796329857.2543669,
+    "titulo": "Polônia alerta que Otan carece de defesa aérea para lidar com ameaças russas",
+    "titulo_original": "Polônia alerta que Otan carece de defesa aérea para lidar com ameaças russas",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 16:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O alerta da Polônia sobre a deficiência da defesa aérea da Otan diante de ameaças russas pode aumentar a percepção de risco geopolítico na Europa. Se a tensão aumentar, isso pode impactar a confiança dos investidores e, indiretamente, o fluxo de capital para a região.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796329862.636859,
+    "titulo": "Surpresas na inflação afastam expectativas da meta e prolongam pressão sobre os preços, diz Itaú",
+    "titulo_original": "Surpresas na inflação afastam expectativas da meta e prolongam pressão sobre os preços, diz Itaú",
+    "fonte": "Folha Mercado",
+    "publicado": "03/12 13:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A persistência de surpresas inflacionárias acima do esperado sugere que o Banco Central pode manter uma postura mais cautelosa em relação à política monetária. Se os próximos dados de inflação continuarem a surpreender negativamente, isso pode adiar o ciclo de cortes de juros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796329862.638672,
+    "titulo": "Por que começou a corrida para proteger a criptografia da IA e dos computadores quânticos?",
+    "titulo_original": "Por que começou a corrida para proteger a criptografia da IA e dos computadores quânticos?",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 17:05",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A urgência em reformular a criptografia diante dos avanços em IA e computação quântica pode gerar custos significativos para empresas e governos. Se a transição para novas tecnologias de segurança for complexa ou cara, isso pode impactar a eficiência de sistemas financeiros e de comunicação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796329862.640457,
+    "titulo": "Anthropic e Apple unem-se ao apelo para reformular a criptografia em relação aos riscos da IA",
+    "titulo_original": "Anthropic e Apple unem-se ao apelo para reformular a criptografia em relação aos riscos da IA",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 16:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A colaboração entre grandes empresas de tecnologia e o governo dos EUA para reformular a criptografia indica uma preocupação global com a segurança digital frente aos avanços da IA. Se a migração para sistemas mais seguros demandar investimentos vultosos, isso pode afetar os custos operacionais de empresas e a eficiência de transações.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796329862.6421962,
+    "titulo": "Modelos de IA chineses ajudam a encontrar falhas de criptografia em meio ao aumento de temores de segurança",
+    "titulo_original": "Modelos de IA chineses ajudam a encontrar falhas de criptografia em meio ao aumento de temores de segurança",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 16:35",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A descoberta de vulnerabilidades em criptografia com o auxílio de IA chinesa pode intensificar as preocupações globais com segurança cibernética e a corrida por tecnologias de proteção mais robustas. Se a China demonstrar liderança nessa área, isso pode ter implicações geopolíticas e econômicas.",
     "is_stocks": true
   }
 ]
