@@ -1,435 +1,5 @@
 [
   {
-    "_timestamp": 1796149846.54394,
-    "titulo": "China testou nova arma espacial em meio à corrida militar em órbita, dizem fontes",
-    "titulo_original": "China testou nova arma espacial em meio à corrida militar em órbita, dizem fontes",
-    "fonte": "Valor Economico",
-    "publicado": "01/12 15:19",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O teste de uma nova arma espacial pela China pode intensificar a corrida armamentista no espaço, aumentando a tensão geopolítica global. Se outros países reagirem com testes similares, o cenário de segurança internacional pode se tornar mais instável.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796149854.3546855,
-    "titulo": "EUA - GDPNow do Fed de Atlanta",
-    "titulo_original": "EUA - GDPNow do Fed de Atlanta - trademap.com.br",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "01/12 13:33",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O indicador GDPNow do Fed de Atlanta fornece uma estimativa em tempo real do crescimento econômico dos EUA. Se os dados futuros confirmarem uma desaceleração, isso pode influenciar as decisões futuras do Fed sobre política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796149860.470023,
-    "titulo": "FT: População dos EUA deve encolher pela 1ª vez em 100 anos após política anti-imigração de Trump",
-    "titulo_original": "FT: População dos EUA deve encolher pela 1ª vez em 100 anos após política anti-imigração de Trump - Valor Econômico",
-    "fonte": "Google News Geopolitica",
-    "publicado": "01/12 11:22",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A projeção de encolhimento populacional nos EUA, atribuída às políticas de imigração, pode ter implicações de longo prazo na força de trabalho e no crescimento econômico do país. Se as políticas de imigração forem flexibilizadas, essa tendência pode ser revertida.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796149869.5425398,
-    "titulo": "O bilionário que cobiça ativos de petróleo russos pelo mundo (com apoio dos EUA)",
-    "titulo_original": "O bilionário que cobiça ativos de petróleo russos pelo mundo (com apoio dos EUA) - Brazil Journal",
-    "fonte": "Google News Commodities",
-    "publicado": "01/12 13:22",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O interesse de um bilionário em ativos de petróleo russos, com apoio dos EUA, pode ter implicações geopolíticas e no mercado de energia global. Se essa movimentação se concretizar, pode afetar a oferta e os preços do petróleo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796149877.3597279,
-    "titulo": "Petrobras vai rever plano de investimentos de US$ 122 bilhões seis meses após anúncio",
-    "titulo_original": "Petrobras vai rever plano de investimentos de US$ 122 bilhões seis meses após anúncio",
-    "fonte": "InvestNews",
-    "publicado": "01/12 13:15",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A revisão do plano de investimentos da Petrobras pode indicar uma adaptação da empresa às volatilidades do mercado de petróleo e câmbio. Se as condições de mercado se mantiverem desfavoráveis, a companhia pode ajustar ainda mais seus gastos futuros.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796149877.3613067,
-    "titulo": "Investidores sacam R$ 31 bilhões de fundos de infraestrutura em 2026; para onde está indo o dinheiro?",
-    "titulo_original": "Investidores sacam R$ 31 bilhões de fundos de infraestrutura em 2026; para onde está indo o dinheiro?",
-    "fonte": "Money Times",
-    "publicado": "01/12 15:04",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A saída expressiva de recursos dos fundos de infraestrutura pode indicar uma reavaliação do setor pelos investidores, possivelmente devido a preocupações com a rentabilidade ou liquidez. Se as condições de mercado melhorarem, o fluxo de capital para esses fundos pode ser retomado.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796149877.3628201,
-    "titulo": "Catuaí Asset capta R$ 385 milhões em novo fundo imobiliário",
-    "titulo_original": "Catuaí Asset capta R$ 385 milhões em novo fundo imobiliário",
-    "fonte": "Valor Economico",
-    "publicado": "01/12 14:59",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A captação de R$ 385 milhões pela Catuaí Asset em um fundo imobiliário com foco em ganho de capital, em um cenário de juros altos, demonstra confiança na estratégia da gestora. O sucesso desse fundo dependerá da capacidade da gestora em identificar oportunidades de valorização no mercado imobiliário.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796157048.559244,
-    "titulo": "BC e CVM planejam trabalhar em conjunto para fiscalizar tokenização",
-    "titulo_original": "BC e CVM planejam trabalhar em conjunto para fiscalizar tokenização",
-    "fonte": "Valor Economico",
-    "publicado": "01/12 16:47",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A colaboração entre Banco Central e CVM para fiscalizar a tokenização representa um avanço regulatório importante. Se essa iniciativa resultar em normas claras e eficazes, pode trazer mais segurança jurídica e fomentar o desenvolvimento do mercado, atraindo investimentos e potencialmente impactando o fluxo de capital.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796157058.8900123,
-    "titulo": "Mercado de crédito privado soma R$ 2 trilhões, com quase metade da dívida atrelada ao CDI",
-    "titulo_original": "Mercado de crédito privado soma R$ 2 trilhões, com quase metade da dívida atrelada ao CDI",
-    "fonte": "Valor Economico",
-    "publicado": "01/12 16:44",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O volume expressivo do mercado de crédito privado e a alta proporção de dívidas atreladas ao CDI evidenciam o impacto dos juros elevados na economia. A deterioração na qualidade do crédito pode aumentar o risco para investidores e empresas, exigindo cautela e monitoramento constante das condições de mercado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796157066.8010595,
-    "titulo": "Câmbio favorece soja, mas pressiona custos do milho",
-    "titulo_original": "Câmbio favorece soja, mas pressiona custos do milho - Agrolink",
-    "fonte": "Google News Commodities",
-    "publicado": "01/12 16:02",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia destaca a influência do câmbio nas commodities agrícolas, beneficiando a soja e encarecendo o milho. Essa dinâmica pode alterar a rentabilidade de produtores e exportadores, influenciando decisões de plantio e investimento, e potencialmente atraindo ou afastando fluxo de capital dependendo do desempenho de cada commodity.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796157071.4830925,
-    "titulo": "Tabela Selic Dezembro/2026 - Governo do Estado do Ceará",
-    "titulo_original": "Tabela Selic Dezembro/2026 - Governo do Estado do Ceará",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "01/12 15:58",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia se refere a uma tabela de referência para a taxa Selic em uma data futura, sem apresentar uma decisão ou expectativa concreta sobre a política monetária. A informação é mais informativa do que analítica para o momento atual.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796157078.7677166,
-    "titulo": "OpenAI prevê queima de caixa de US$ 45 bilhões em 2026, diz site",
-    "titulo_original": "OpenAI prevê queima de caixa de US$ 45 bilhões em 2026, diz site",
-    "fonte": "Valor Economico",
-    "publicado": "01/12 17:15",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A projeção de alta queima de caixa da OpenAI indica um investimento massivo em tecnologia, o que pode impulsionar o setor de semicondutores e infraestrutura de TI. Se essa estratégia se concretizar, pode sinalizar um ciclo de crescimento acelerado para o setor de inteligência artificial, com potenciais reflexos em investimentos globais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796157078.7698076,
-    "titulo": "El Niño não assusta: Santander diz que ações da SLC Agrícola (SLCE3) estão ‘baratas’ e muda recomendação",
-    "titulo_original": "El Niño não assusta: Santander diz que ações da SLC Agrícola (SLCE3) estão ‘baratas’ e muda recomendação",
-    "fonte": "Money Times",
-    "publicado": "01/12 17:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A recomendação de compra do Santander para a SLC Agrícola sugere uma visão positiva do banco sobre o desempenho futuro da empresa, apesar dos riscos climáticos e cambiais. Isso pode indicar um fluxo de capital para ações do setor, caso outros analistas compartilhem dessa perspectiva.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796157078.7717962,
-    "titulo": "Nvidia anuncia supercomputador para data centers no espaço",
-    "titulo_original": "Nvidia anuncia supercomputador para data centers no espaço",
-    "fonte": "Folha Mercado",
-    "publicado": "01/12 15:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O anúncio de um novo produto pela Nvidia, especialmente voltado para o espaço, demonstra inovação tecnológica e pode impactar o setor de tecnologia e aeroespacial. A menção ao depoimento do CEO sobre segurança nacional adiciona um elemento de risco regulatório ou geopolítico à notícia.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796157078.773758,
-    "titulo": "Vale (VALE3): custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas",
-    "titulo_original": "Vale (VALE3): custo menor salva guidance, mas produção de minério decepciona; o que dizem os analistas",
-    "fonte": "Money Times",
-    "publicado": "01/12 16:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "commodities"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia indica um cenário misto para a Vale, com controle de custos positivo, mas produção de minério de ferro abaixo do esperado. Se a produção continuar aquém das expectativas, isso pode impactar os preços do minério de ferro no mercado global. A análise dos analistas será crucial para entender a percepção do mercado sobre o guidance da empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796157078.7757401,
-    "titulo": "Fundos imobiliários conquistam espaço entre investidoras da B3",
-    "titulo_original": "Fundos imobiliários conquistam espaço entre investidoras da B3 - Suno - Investimentos Inteligentes",
-    "fonte": "Google News Acoes",
-    "publicado": "01/12 16:45",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento do interesse em fundos imobiliários na B3 sugere um fluxo de capital para esse segmento do mercado de renda variável. Isso pode indicar uma busca por diversificação ou por ativos considerados mais resilientes em determinados cenários econômicos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796157078.7776995,
-    "titulo": "Parte da produção de minério de ferro será interrompida por baixos preços, diz Vale",
-    "titulo_original": "Parte da produção de minério de ferro será interrompida por baixos preços, diz Vale - InfoMoney",
-    "fonte": "Google News Commodities",
-    "publicado": "01/12 15:03",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "commodities"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão da Vale de interromper parte da produção de minério de ferro em resposta a baixos preços pode levar a uma redução na oferta global. Se essa interrupção for significativa, pode pressionar os preços para cima no médio prazo, afetando outras commodities e setores dependentes do minério.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796157078.7796805,
-    "titulo": "Vale (VALE3): cobre responderá por 45% do Ebitda em 2040, diz CEO",
-    "titulo_original": "Vale (VALE3): cobre responderá por 45% do Ebitda em 2040, diz CEO - InfoMoney",
-    "fonte": "Google News Commodities",
-    "publicado": "01/12 12:25",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "commodities"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de longo prazo da Vale sobre a contribuição do cobre para seu Ebitda indica uma mudança estratégica na diversificação de seus negócios. Se essa projeção se concretizar, pode aumentar a exposição da empresa às flutuações do preço do cobre no mercado internacional.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796162453.8379564,
-    "titulo": "PIB do Brasil pode ter primeira baixa trimestral desde 2021",
-    "titulo_original": "PIB do Brasil pode ter primeira baixa trimestral desde 2021",
-    "fonte": "Folha Mercado",
-    "publicado": "01/12 17:59",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Uma contração trimestral do PIB, se confirmada, indicaria uma desaceleração econômica mais acentuada. Se os juros permanecerem em patamares elevados por mais tempo, o endividamento das famílias pode se agravar, impactando ainda mais o consumo e a atividade econômica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796162458.360776,
-    "titulo": "Em primeiro discurso, Trabuco diz que vai conter despesas e estabilizar a dívida pública",
-    "titulo_original": "Em primeiro discurso, Trabuco diz que vai conter despesas e estabilizar a dívida pública",
-    "fonte": "InvestNews",
-    "publicado": "01/12 14:03",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A fala de Trabuco sinaliza uma postura de austeridade fiscal e compromisso com a estabilidade da dívida pública. Se essas promessas forem concretizadas em políticas efetivas, o cenário fiscal brasileiro pode se beneficiar; caso contrário, a percepção de risco pode aumentar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796162462.5828552,
-    "titulo": "Dólar hoje vira para alta com mercado reagindo a falas na Febraban",
-    "titulo_original": "Dólar hoje vira para alta com mercado reagindo a falas na Febraban - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "01/12 15:42",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A virada do dólar para alta após as falas na Febraban sugere que as declarações podem ter gerado preocupações ou incertezas no mercado. Se as falas não trouxerem clareza ou medidas que tranquilizem os investidores, o dólar pode continuar pressionado; caso contrário, uma reversão para queda pode ocorrer.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796162466.8622088,
-    "titulo": "Dólar Sobe Puxado por Exterior em Dia de Primeira Fala Pública de Trabuco",
-    "titulo_original": "Dólar Sobe Puxado por Exterior em Dia de Primeira Fala Pública de Trabuco - Forbes Brasil",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "01/12 18:06",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A alta do dólar, impulsionada pelo exterior, em conjunto com a fala de Trabuco, pode indicar uma reação mista do mercado. Se o cenário externo continuar adverso, a pressão sobre o dólar pode persistir, independentemente das declarações internas; se as falas de Trabuco trouxerem clareza fiscal, isso pode mitigar parte da pressão.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796162472.6355202,
-    "titulo": "Ibovespa tem forte queda com realização de lucros, de olho em governo Lula 4 e exterior; dólar e juros futuros sobem",
-    "titulo_original": "Ibovespa tem forte queda com realização de lucros, de olho em governo Lula 4 e exterior; dólar e juros futuros sobem",
-    "fonte": "Valor Economico",
-    "publicado": "01/12 18:39",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A realização de lucros no Ibovespa sugere uma cautela do mercado em relação a possíveis incertezas futuras. Se a atenção ao governo Lula 4 e ao cenário externo persistir, a volatilidade pode continuar, com o dólar e os juros futuros mantendo a tendência de alta.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796162472.637426,
-    "titulo": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco",
-    "titulo_original": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "01/12 18:17",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda expressiva do Ibovespa após a fala de Trabuco indica que o mercado esperava um discurso com mais detalhes ou direcionamentos específicos sobre a política fiscal. Se as próximas comunicações do ministro não trouxerem maior clareza ou medidas concretas, a pressão sobre a bolsa pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796162472.6392891,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai quase 2% e luta pelos 175 mil pontos",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa cai quase 2% e luta pelos 175 mil pontos - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "01/12 16:14",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A queda do Ibovespa indica um momento de aversão ao risco no mercado brasileiro. Se os fatores que pressionam a bolsa persistirem, como incertezas políticas ou econômicas, a tendência de baixa pode se estender; caso contrário, uma recuperação pode ocorrer se novos catalisadores positivos surgirem.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796162472.641147,
-    "titulo": "Presidentes do BC e do Itaú veem Trabuco na Fazenda como sinal de pragmatismo do governo Lula",
-    "titulo_original": "Presidentes do BC e do Itaú veem Trabuco na Fazenda como sinal de pragmatismo do governo Lula",
-    "fonte": "InvestNews",
-    "publicado": "01/12 13:34",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A percepção de pragmatismo na nomeação de Trabuco pode gerar otimismo quanto à condução da política econômica. Se o governo efetivamente priorizar a busca pelo 'selo de bom pagador', isso pode atrair investimentos e melhorar a confiança do mercado; a ausência de medidas concretas, porém, pode reverter essa percepção.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796162472.643011,
-    "titulo": "Leia íntegra do primeiro discurso de Luiz Carlos Trabuco após escolha como ministro da Fazenda",
-    "titulo_original": "Leia íntegra do primeiro discurso de Luiz Carlos Trabuco após escolha como ministro da Fazenda",
-    "fonte": "Folha Mercado",
-    "publicado": "01/12 14:50",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O discurso de Trabuco como ministro da Fazenda é aguardado com expectativa pelo mercado. Se suas declarações reforçarem o compromisso com a responsabilidade fiscal e a estabilidade econômica, isso pode gerar confiança; a ausência de direcionamentos claros, no entanto, pode aumentar a incerteza.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796162472.644846,
-    "titulo": "Trabuco, expectativas e juros",
-    "titulo_original": "Trabuco, expectativas e juros",
-    "fonte": "Folha Mercado",
-    "publicado": "01/12 14:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O foco no impacto da nomeação de Trabuco sobre os juros sugere que o mercado está atento a como a política fiscal influenciará a trajetória da taxa básica. Se as expectativas de Trabuco levarem a um cenário de maior controle inflacionário, isso pode abrir espaço para cortes de juros; caso contrário, juros elevados podem persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796162472.646714,
-    "titulo": "Bolsas de NY sobem impulsionadas por ativos de tecnologia",
-    "titulo_original": "Bolsas de NY sobem impulsionadas por ativos de tecnologia",
-    "fonte": "Valor Economico",
-    "publicado": "01/12 18:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A alta das bolsas de NY, liderada por tecnologia, demonstra resiliência do setor mesmo com pressões externas. Se os dados de emprego e atividade econômica dos EUA continuarem fortes, o Federal Reserve pode manter uma postura mais cautelosa em relação a cortes de juros, o que poderia impactar o apetite por risco global.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796167845.3391125,
-    "titulo": "Líder do PT diz que levará a Moretti proposta de ajuste fiscal de R$ 1 tri, sem detalhar medidas",
-    "titulo_original": "Líder do PT diz que levará a Moretti proposta de ajuste fiscal de R$ 1 tri, sem detalhar medidas",
-    "fonte": "Folha Mercado",
-    "publicado": "01/12 19:05",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A apresentação de uma proposta de ajuste fiscal de R$ 1 trilhão, mesmo sem detalhes, pode gerar expectativas sobre o futuro da política fiscal brasileira. Se as medidas propostas forem concretas e alinhadas com a necessidade de controle da dívida pública, isso pode trazer mais previsibilidade ao cenário econômico; caso contrário, pode aumentar a incerteza sobre a trajetória fiscal.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796167851.199629,
-    "titulo": "Notícias do mercado americano: USD/JPY salta com a continuação da recuperação da IA",
-    "titulo_original": "investingLive Americas market news wrap: USD/JPY jumps as the AI rebound continues",
-    "fonte": "ForexLive",
-    "publicado": "01/12 18:56",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Dados de atividade econômica e emprego mais fortes que o esperado nos EUA tendem a reforçar a expectativa de que o Federal Reserve possa manter uma postura mais restritiva em relação aos juros. Se os próximos indicadores continuarem a surpreender positivamente, isso pode adiar ou reduzir a magnitude dos cortes de juros esperados para o futuro.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796167851.2012942,
-    "titulo": "EDP desiste do leilão de baterias por falta de definição de regra do custeio",
-    "titulo_original": "EDP desiste do leilão de baterias por falta de definição de regra do custeio",
-    "fonte": "Folha Mercado",
-    "publicado": "01/12 19:57",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A desistência da EDP em participar do leilão de baterias por incerteza regulatória pode sinalizar um risco percebido por investidores em projetos de infraestrutura que dependem de definições fiscais e de custeio. Se o governo não prover maior clareza sobre as regras de remuneração, pode haver menor atratividade para novos investimentos no setor.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796211052.447034,
     "titulo": "Selic em 2027: o que esperar dos rendimentos do Tesouro Direto e dos CDBs?",
     "titulo_original": "Selic em 2027: o que esperar dos rendimentos do Tesouro Direto e dos CDBs? - Valor Investe",
@@ -1156,6 +726,157 @@
     ],
     "origem": "externa",
     "leitura_critica": "A divergência entre o desempenho do Dow Jones e do Nasdaq pode indicar uma rotação setorial ou um movimento de aversão ao risco em alguns segmentos. Se o BCE sinalizar uma postura mais cautelosa em relação aos juros, isso pode influenciar as expectativas de mercado globalmente; se a tendência de alta do Dow Jones se mantiver, pode refletir confiança em setores mais tradicionais da economia.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796297487.317709,
+    "titulo": "Fundador do CCiF cria apostila sobre reforma tributária para juízes",
+    "titulo_original": "Fundador do CCiF cria apostila sobre reforma tributária para juízes",
+    "fonte": "Folha Mercado",
+    "publicado": "03/12 04:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A iniciativa visa orientar juízes sobre a aplicação da reforma tributária, buscando evitar a perpetuação de litígios. Se a apostila for amplamente utilizada e influenciar decisões judiciais, pode contribuir para a clareza e efetividade do novo sistema tributário.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796297493.6109755,
+    "titulo": "Bolsa pode ir a 300 mil pontos e dólar a R$ 4,50 com Trabuco, diz gestor",
+    "titulo_original": "Bolsa pode ir a 300 mil pontos e dólar a R$ 4,50 com Trabuco, diz gestor - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "03/12 06:28",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de um gestor sobre o desempenho futuro da bolsa e do dólar é uma opinião de mercado. Se as condições econômicas e políticas se alinharem com as expectativas desse gestor, suas projeções podem se concretizar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796297499.318679,
+    "titulo": "Rede busca ampliar crédito e reduzir juros para mulheres empreendedoras",
+    "titulo_original": "Rede busca ampliar crédito e reduzir juros para mulheres empreendedoras",
+    "fonte": "Folha Mercado",
+    "publicado": "03/12 04:00",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A iniciativa visa facilitar o acesso ao crédito para mulheres empreendedoras. Se a proposta for amplamente adotada e resultar em taxas de juros mais baixas, isso pode estimular o empreendedorismo feminino.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796297505.0002167,
+    "titulo": "‘Comunicação restrita de Warsh limita leitura do mercado e do próprio Fed’",
+    "titulo_original": "‘Comunicação restrita de Warsh limita leitura do mercado e do próprio Fed’ - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "03/12 05:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A falta de clareza na comunicação de autoridades monetárias pode gerar incertezas no mercado. Se a comunicação do Fed se tornar mais transparente, isso pode reduzir a volatilidade e facilitar a precificação de ativos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796297512.0150878,
+    "titulo": "Manhã no mercado: Investidores olham dados de atividade e se atentam a novo pacote fiscal",
+    "titulo_original": "Manhã no mercado: Investidores olham dados de atividade e se atentam a novo pacote fiscal",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 08:21",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "decisao_fiscal_regulatoria",
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Se os dados de atividade nos EUA vierem mais fracos que o esperado, isso pode reforçar a expectativa de pausa nos aumentos de juros pelo Fed. Caso o pacote fiscal seja aprovado com um impacto significativamente maior que o projetado, o cenário para a dívida pública brasileira se tornaria mais desafiador.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796297512.0165358,
+    "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "03/12 07:57",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Acompanhar os fatores que movimentam a Bolsa, o Dólar e os Juros é essencial para entender a dinâmica do mercado financeiro. Se houver uma mudança significativa nas expectativas de juros, isso pode impactar diretamente o comportamento desses ativos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796297512.0178516,
+    "titulo": "Ibovespa cai 1,15% sob pressão de bancos",
+    "titulo_original": "Ibovespa cai 1,15% sob pressão de bancos - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "03/12 05:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda do Ibovespa sob pressão de bancos sugere que o setor financeiro pode estar enfrentando desafios. Se os bancos apresentarem resultados fracos, isso pode ter um impacto mais amplo no mercado acionário.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796297512.0191963,
+    "titulo": "Tempo real: Ibovespa acompanha dados de produção industrial",
+    "titulo_original": "Tempo real: Ibovespa acompanha dados de produção industrial",
+    "fonte": "Money Times",
+    "publicado": "03/12 06:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "decisao_fiscal_regulatoria",
+      "inflacao"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Se os dados de produção industrial vierem abaixo do esperado, isso pode reforçar a percepção de desaceleração econômica e aumentar a pressão por ajustes fiscais. Uma inflação ao produtor mais alta na zona do euro pode sinalizar pressões inflacionárias persistentes na região.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796297512.0205243,
+    "titulo": "Dólar tem leve alta e fecha a R$ 5,58; Ibovespa recua 1,15%",
+    "titulo_original": "Dólar tem leve alta e fecha a R$ 5,58; Ibovespa recua 1,15% - brasilagro.com.br",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "03/12 05:08",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A leve alta do dólar e a queda do Ibovespa indicam um dia de cautela nos mercados. Se a pressão sobre o dólar persistir, isso pode refletir preocupações com a economia doméstica ou um cenário externo mais adverso.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796297512.0218565,
+    "titulo": "Quais são os principais eventos para hoje?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "03/12 04:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "Os dados de PPI da Zona do Euro, embora considerados antigos, podem oferecer algum indício sobre pressões inflacionárias recentes. Se os pedidos de seguro-desemprego nos EUA vierem significativamente acima do esperado, isso pode sinalizar um arrefecimento mais rápido do mercado de trabalho.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796297512.023236,
+    "titulo": "Vale protege margens no minério de ferro com logística integrada e gestão de riscos",
+    "titulo_original": "Vale protege margens no minério de ferro com logística integrada e gestão de riscos",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 07:34",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A estratégia da Vale visa mitigar os impactos da volatilidade do preço do minério de ferro e de fatores geopolíticos. Se a empresa conseguir manter suas margens, isso pode sustentar seu desempenho financeiro.",
     "is_stocks": true
   }
 ]
