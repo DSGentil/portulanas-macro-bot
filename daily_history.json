@@ -1,75 +1,5 @@
 [
   {
-    "_timestamp": 1796224573.0913837,
-    "titulo": "Orçamento de 2027 precisa de PEC com novas medidas de ajuste para fechar as contas, diz relator",
-    "titulo_original": "Orçamento de 2027 precisa de PEC com novas medidas de ajuste para fechar as contas, diz relator",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 12:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A necessidade de uma PEC para o fechamento das contas em 2027 indica que o cenário fiscal brasileiro pode exigir medidas mais drásticas do que o planejado inicialmente. Se a PEC for aprovada com cortes de gastos significativos, isso pode ter um impacto na atividade econômica; caso contrário, o risco de desequilíbrio fiscal se mantém.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796224581.7723477,
-    "titulo": "Tendências 02/dez/2026 | das principais ações da Bolsa - XP Investimentos",
-    "titulo_original": "Tendências 02/dez/2026 | das principais ações da Bolsa - XP Investimentos",
-    "fonte": "Google News Acoes",
-    "publicado": "02/12 10:27",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Esta notícia oferece uma visão sobre as tendências de mercado para ações específicas, o que pode ser útil para investidores de curto prazo. A análise pode refletir o sentimento geral do mercado em relação a setores específicos ou à economia em geral.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796224598.90809,
-    "titulo": "Emprego ADP de novembro nos EUA: +76 mil vs. +80 mil esperado",
-    "titulo_original": "US November ADP employment +76K vs +80K expected",
-    "fonte": "ForexLive",
-    "publicado": "02/12 10:15",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O dado de emprego ADP, embora ligeiramente abaixo do esperado, sugere que o mercado de trabalho americano continua robusto, o que pode levar o Federal Reserve a manter uma postura cautelosa em relação a cortes de juros. Se os próximos dados de emprego confirmarem essa tendência, o Fed pode adiar qualquer sinalização de flexibilização monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796224605.5528507,
-    "titulo": "No Japão, iene atinge mínima em 4 meses ante dólar e eleva alerta para intervenção",
-    "titulo_original": "No Japão, iene atinge mínima em 4 meses ante dólar e eleva alerta para intervenção - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "02/12 11:27",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A desvalorização acentuada do iene pode forçar o Banco do Japão a intervir para estabilizar a moeda, o que poderia ter implicações para as políticas monetárias globais. Se o Banco do Japão intervir, isso pode gerar volatilidade no mercado cambial e afetar o fluxo de capital para outros mercados.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796224620.3252134,
-    "titulo": "A nova ofensiva do USTR: a lista era uma fila",
-    "titulo_original": "A nova ofensiva do USTR: a lista era uma fila",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 11:43",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A proposta de endurecimento das tarifas pelo USTR contra o Brasil pode gerar impactos negativos no comércio bilateral, especialmente nos setores de aviação e açúcar. Se as novas tarifas forem implementadas, isso pode levar a retaliações comerciais e afetar a competitividade de produtos brasileiros no mercado americano.",
-    "is_stocks": false
-  },
-  {
     "_timestamp": 1796229945.9597213,
     "titulo": "Alta do dólar beneficia segmentos, mas, sem ajuste fiscal e medidas estruturais, Turismo perde potencial de crescimento - FecomercioSP",
     "titulo_original": "Alta do dólar beneficia segmentos, mas, sem ajuste fiscal e medidas estruturais, Turismo perde potencial de crescimento - FecomercioSP",
@@ -1178,6 +1108,118 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "A descoberta de vulnerabilidades em criptografia com o auxílio de IA chinesa pode intensificar as preocupações globais com segurança cibernética e a corrida por tecnologias de proteção mais robustas. Se a China demonstrar liderança nessa área, isso pode ter implicações geopolíticas e econômicas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796335250.8409755,
+    "titulo": "Lula assina pacote de R$ 3 bi em crédito para aéreas e mantém imposto reduzido sobre aluguel de aviões",
+    "titulo_original": "Lula assina pacote de R$ 3 bi em crédito para aéreas e mantém imposto reduzido sobre aluguel de aviões",
+    "fonte": "Folha Mercado",
+    "publicado": "03/12 17:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "As medidas visam dar fôlego ao setor aéreo, o que pode ter um impacto positivo na redução da pressão sobre os preços das passagens. Se a manutenção da alíquota de IRRF sobre leasing de aeronaves se confirmar para além de 2027, isso poderá representar um alívio fiscal contínuo para as empresas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796335255.8197045,
+    "titulo": "O que esperar do dólar em 2027? Especialistas enxergam volatilidade e cobrança de ajuste fiscal",
+    "titulo_original": "O que esperar do dólar em 2027? Especialistas enxergam volatilidade e cobrança de ajuste fiscal - Bora Investir",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "03/12 17:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A expectativa de volatilidade para o dólar em 2027 está atrelada à necessidade de um ajuste fiscal, o que sugere que a trajetória da moeda dependerá da capacidade do governo em implementar medidas de controle de gastos. Se o cenário fiscal se deteriorar, o dólar pode sofrer pressões de alta mais significativas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796335260.819802,
+    "titulo": "BC endurece regras para infraestruturas financeiras, exige auditorias e reforça proteção contra crises",
+    "titulo_original": "BC endurece regras para infraestruturas financeiras, exige auditorias e reforça proteção contra crises",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 18:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O endurecimento das regras pelo BC visa aumentar a resiliência do sistema financeiro contra crises, o que pode ser positivo para a estabilidade do mercado. Se as novas exigências de auditoria e colchões financeiros se mostrarem eficazes, isso pode reduzir o risco sistêmico no longo prazo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796335265.9119968,
+    "titulo": "Dólar fecha em alta de 1,77% após recuo de Lula sobre limite de gastos com saúde e educação",
+    "titulo_original": "Dólar fecha em alta de 1,77% após recuo de Lula sobre limite de gastos com saúde e educação - Money Times",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "03/12 17:40",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta do dólar reflete a percepção de risco fiscal aumentada pela postura do governo em relação aos gastos, o que pode pressionar a inflação e as taxas de juros. Se o governo não apresentar um plano fiscal crível para compensar os gastos, o dólar pode continuar sua trajetória de alta.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796335271.7759557,
+    "titulo": "Ibovespa fecha em queda de 1,11% pressionado por incertezas fiscais",
+    "titulo_original": "Ibovespa fecha em queda de 1,11% pressionado por incertezas fiscais",
+    "fonte": "Money Times",
+    "publicado": "03/12 18:42",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda do Ibovespa reflete a aversão ao risco do mercado diante de incertezas fiscais, o que pode levar a uma maior volatilidade no curto prazo. Se o governo apresentar medidas fiscais claras e críveis, isso pode reverter a tendência de queda da bolsa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796335271.7779155,
+    "titulo": "Ibovespa perde os 171 mil pontos com resistência do governo sobre novos ajustes fiscais",
+    "titulo_original": "Ibovespa perde os 171 mil pontos com resistência do governo sobre novos ajustes fiscais",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 18:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A resistência do governo em realizar cortes mais profundos em gastos fiscais aumenta a percepção de risco para o mercado, impactando negativamente o Ibovespa e o dólar. Se o governo flexibilizar sua posição e apresentar um plano fiscal mais robusto, isso pode reverter a tendência de queda.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796335271.7797673,
+    "titulo": "Ibovespa cede 1% enquanto dólar bate R$ 5,66 à espera por medidas fiscais",
+    "titulo_original": "Ibovespa cede 1% enquanto dólar bate R$ 5,66 à espera por medidas fiscais - CNN Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "03/12 15:42",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda do Ibovespa e a alta do dólar refletem a cautela do mercado diante da ausência de clareza sobre as medidas fiscais que o governo pretende implementar. Se o governo apresentar um plano fiscal consistente, isso pode gerar um movimento de recuperação nesses ativos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796335271.7816098,
+    "titulo": "Negociação eletrônica de títulos privados na B3 movimenta R$ 21,3 milhões desde julho",
+    "titulo_original": "Negociação eletrônica de títulos privados na B3 movimenta R$ 21,3 milhões desde julho",
+    "fonte": "Valor Economico",
+    "publicado": "03/12 18:47",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A iniciativa da B3 visa digitalizar o mercado de crédito privado, o que pode aumentar a eficiência e a liquidez no médio prazo. Se a adesão de instituições e o volume negociado continuarem a crescer, o mercado secundário de títulos privados pode se tornar mais dinâmico.",
     "is_stocks": true
   }
 ]
