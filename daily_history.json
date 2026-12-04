@@ -1129,5 +1129,123 @@
     "origem": "externa",
     "leitura_critica": "A queda no setor de tecnologia em Nova York, ligada a preocupações com IA e metas de receita, pode indicar um reajuste de expectativas do mercado em relação a empresas de alto crescimento. Se essa tendência se mantiver, pode afetar o fluxo de capital para o setor de tecnologia globalmente. A notícia não conecta diretamente com os canais de juros, inflação ou atividade de forma explícita.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796402746.171101,
+    "titulo": "O PIB caiu. Por que os juros futuros subiram? - InvesTalk",
+    "titulo_original": "O PIB caiu. Por que os juros futuros subiram? - InvesTalk",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 12:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia aponta uma aparente contradição entre a queda do PIB e a alta dos juros futuros, sugerindo que outros fatores, possivelmente relacionados à inflação ou expectativas futuras, estão impulsionando os juros. Se a inflação persistir elevada apesar da desaceleração do PIB, o Banco Central pode manter uma postura mais restritiva, o que justificaria a alta dos juros futuros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796402751.3101575,
+    "titulo": "Governo adia envio de novo pacote de ajuste fiscal para segunda-feira, dizem fontes",
+    "titulo_original": "Governo adia envio de novo pacote de ajuste fiscal para segunda-feira, dizem fontes",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 13:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O adiamento do pacote de ajuste fiscal gera incerteza sobre as medidas que serão propostas e seu impacto nas contas públicas. Se o novo pacote for menos rigoroso do que o esperado, isso pode pressionar a dívida pública e os juros. Caso as medidas apresentadas sejam robustas e eficazes, podem trazer mais confiança ao mercado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796402756.1232002,
+    "titulo": "Raízen (RAIZ55): UBS BB eleva preço-alvo e recomendação com reestruturação da dívida já precificada",
+    "titulo_original": "Raízen (RAIZ55): UBS BB eleva preço-alvo e recomendação com reestruturação da dívida já precificada",
+    "fonte": "Money Times",
+    "publicado": "04/12 11:24",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia foca na análise de uma ação específica por uma instituição financeira, com base em uma reestruturação de dívida da empresa. Embora a saúde financeira de grandes empresas possa ter impacto setorial, a notícia não conecta explicitamente essa análise a canais macroeconômicos. Se a reestruturação da dívida da Raízen for um reflexo de condições de crédito mais amplas ou de dificuldades setoriais, isso poderia ser relevante, mas a notícia não detalha essa conexão.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796402766.8070772,
+    "titulo": "Pré-mercado: Último Número Antes do Fed; no Brasil, Incerteza na Parte Fiscal - Forbes Brasil",
+    "titulo_original": "Pré-mercado: Último Número Antes do Fed; no Brasil, Incerteza na Parte Fiscal - Forbes Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 08:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A notícia aponta para a incerteza fiscal no Brasil como um fator de atenção para o mercado. Se o governo não apresentar um plano fiscal claro e eficaz, isso pode aumentar a volatilidade e pressionar os juros. A expectativa em relação às decisões do Fed também é um ponto relevante para o cenário externo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796402773.7743118,
+    "titulo": "Ibovespa avança, dólar recua e juros seguem pressionados após Payroll",
+    "titulo_original": "Ibovespa avança, dólar recua e juros seguem pressionados após Payroll",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 13:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A divulgação do Payroll, um dado de atividade e emprego, influenciou diretamente os juros futuros no Brasil, indicando uma pressão de alta. Se o próximo dado de emprego nos EUA vier significativamente diferente do esperado, isso pode reforçar ou reverter a tendência atual de juros e o comportamento do dólar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796402773.7768357,
+    "titulo": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
+    "titulo_original": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
+    "fonte": "Money Times",
+    "publicado": "04/12 12:51",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia foca no desempenho de uma ação específica após um dado de produção. Embora a produção de energia possa ter implicações setoriais, a notícia não conecta explicitamente a um canal macroeconômico como inflação, juros ou atividade geral. Se a queda na produção da Brava for um indicativo de problemas mais amplos no setor de energia, isso poderia ter repercussões, mas a notícia não afirma isso.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796402773.7793207,
+    "titulo": "Trump defende Jensen Huang um dia após CEO da Nvidia ser interrogado no Congresso americano - G1",
+    "titulo_original": "Trump defende Jensen Huang um dia após CEO da Nvidia ser interrogado no Congresso americano - G1",
+    "fonte": "Google News Geopolitica",
+    "publicado": "04/12 13:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A notícia aborda uma declaração política nos EUA relacionada a um executivo de uma empresa de tecnologia. Embora a Nvidia seja uma empresa de grande relevância no setor de tecnologia, a notícia em si não conecta essa declaração a decisões fiscais, regulatórias ou de juros que afetem diretamente os mercados de forma macro. Se o interrogatório ou a defesa de Trump gerarem novas regulamentações ou investigações sobre o setor de semicondutores, isso poderia ter impacto, mas a notícia não detalha essa conexão.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796402773.7817512,
+    "titulo": "Parceira da Anthropic busca US$ 5 bilhões para construir data centers",
+    "titulo_original": "Parceira da Anthropic busca US$ 5 bilhões para construir data centers",
+    "fonte": "Folha Mercado",
+    "publicado": "04/12 13:36",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A notícia trata de uma captação de recursos para um projeto de infraestrutura de tecnologia. Embora envolva um volume considerável de capital, a notícia não conecta explicitamente essa operação a decisões de juros, inflação, atividade econômica ou política fiscal que afetem o cenário macro. Se essa emissão de dívida for um indicativo de maior demanda por financiamento no setor de tecnologia, isso poderia ter implicações mais amplas, mas a notícia não detalha essa conexão.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796402773.78427,
+    "titulo": "Trump diz não ver 'nada de criminoso' na conduta de Jensen Huang",
+    "titulo_original": "Trump diz não ver 'nada de criminoso' na conduta de Jensen Huang",
+    "fonte": "Folha Mercado",
+    "publicado": "04/12 11:12",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração de Donald Trump sobre Jensen Huang da Nvidia, embora mencione um executivo de uma empresa de tecnologia relevante, não se conecta diretamente a decisões fiscais, regulatórias ou de juros que afetem o cenário macro. Se o interrogatório ou a declaração de Trump levarem a novas regulamentações ou investigações sobre o setor de semicondutores, isso poderia ter impacto, mas a notícia não detalha essa conexão.",
+    "is_stocks": true
   }
 ]
