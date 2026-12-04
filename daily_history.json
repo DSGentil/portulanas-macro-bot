@@ -1,351 +1,5 @@
 [
   {
-    "_timestamp": 1796236250.2169342,
-    "titulo": "Fluxo cambial registra saída de US$ 1,445 bilhão na semana de 23 a 27 de novembro",
-    "titulo_original": "Fluxo cambial registra saída de US$ 1,445 bilhão na semana de 23 a 27 de novembro",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 15:14",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A saída de capital estrangeiro na semana analisada, embora significativa, precisa ser observada em conjunto com o saldo acumulado do ano para uma avaliação mais precisa do fluxo. Se a tendência de saída se mantiver nos próximos períodos, pode indicar uma menor liquidez externa para o mercado brasileiro; caso contrário, o saldo anual positivo pode ser preservado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796236256.5817673,
-    "titulo": "PIB do Brasil foi fraco no trimestre e está fraco faz uns 40 anos",
-    "titulo_original": "PIB do Brasil foi fraco no trimestre e está fraco faz uns 40 anos",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 14:53",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A persistente fraqueza do PIB brasileiro, mesmo com períodos de crescimento impulsionado por gastos públicos, sugere que a economia pode ter dificuldade em sustentar um ritmo de expansão robusto sem reformas estruturais. Se o país não conseguir aumentar sua produtividade, a tendência de crescimento modesto pode se perpetuar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796236263.0258853,
-    "titulo": "PIB em queda mostra perda de fôlego da economia, e pressão por ajuste fiscal aumenta",
-    "titulo_original": "PIB em queda mostra perda de fôlego da economia, e pressão por ajuste fiscal aumenta",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 14:52",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A contração do PIB e a constatação de que o modelo de crescimento atual está esgotado aumentam a urgência por medidas de ajuste fiscal. Se o governo não conseguir implementar um plano fiscal crível, a confiança dos investidores pode ser abalada, impactando negativamente a atividade econômica futura.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796236269.9424736,
-    "titulo": "Dólar hoje cai a R$ 5,57 com recuo do PIB e leilões do Banco Central no radar",
-    "titulo_original": "Dólar hoje cai a R$ 5,57 com recuo do PIB e leilões do Banco Central no radar - Portal do Agronegócio",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "02/12 11:05",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda do dólar, associada ao recuo do PIB e à atuação do Banco Central, pode indicar uma percepção de melhora na gestão da política monetária e fiscal. Se os leilões do BC forem bem-sucedidos em controlar a volatilidade, o cenário para o câmbio pode se estabilizar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796236277.0540798,
-    "titulo": "Bolsas da Europa fecham com alta de mais de 1% de olho em BCE",
-    "titulo_original": "Bolsas da Europa fecham com alta de mais de 1% de olho em BCE",
-    "fonte": "Money Times",
-    "publicado": "02/12 14:06",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A alta das bolsas europeias, influenciada por fatores geopolíticos e pela expectativa de decisões do BCE, demonstra a sensibilidade do mercado a eventos externos. Se o BCE sinalizar uma política monetária mais flexível, isso pode sustentar os ganhos no curto prazo; caso contrário, a volatilidade pode aumentar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796243449.5799448,
-    "titulo": "Relator não deve mudar MP que zera IS do petróleo em 2027",
-    "titulo_original": "Relator não deve mudar MP que zera IS do petróleo em 2027 - agência eixos",
-    "fonte": "Google News Commodities",
-    "publicado": "02/12 17:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A manutenção da MP sem alterações significativas pode impactar a arrecadação futura do governo e a competitividade do setor de petróleo. Se houver mudanças de última hora ou uma aprovação com ressalvas, o cenário tributário para o setor pode ser alterado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796243454.229073,
-    "titulo": "Ações da Kepler Weber (KEPL3) podem entrar em short squeeze? Trígono chama atenção para 23,2 milhões de papéis alugados",
-    "titulo_original": "Ações da Kepler Weber (KEPL3) podem entrar em short squeeze? Trígono chama atenção para 23,2 milhões de papéis alugados",
-    "fonte": "Money Times",
-    "publicado": "02/12 16:34",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "Um volume elevado de ações alugadas pode indicar expectativas de queda, mas também cria a possibilidade de um short squeeze se o preço subir. Se o Mubadala, mencionado na notícia, de fato aumentar sua participação, isso pode influenciar a dinâmica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796243458.7754278,
-    "titulo": "Soja ganha R$ 1 por saca nos portos brasileiros, com Chicago em alta e vendas antecipadas superando 75 mi de t",
-    "titulo_original": "Soja ganha R$ 1 por saca nos portos brasileiros, com Chicago em alta e vendas antecipadas superando 75 mi de t - Notícias Agrícolas",
-    "fonte": "Google News Commodities",
-    "publicado": "02/12 17:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O aumento no preço da soja nos portos brasileiros, aliado à alta em Chicago e ao volume de vendas antecipadas, sugere um cenário favorável para os produtores. Se a demanda global se mantiver forte, os preços podem continuar a subir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796243463.2718704,
-    "titulo": "Petróleo sobe com novas tensões no Oriente Médio",
-    "titulo_original": "Petróleo sobe com novas tensões no Oriente Médio",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 17:16",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A escalada das tensões no Oriente Médio tende a sustentar os preços do petróleo no curto prazo. Se as tensões diminuírem ou se houver um acordo diplomático, o preço do barril pode sofrer pressão vendedora.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796243468.9580185,
-    "titulo": "Futuro ministro da segurança, Alckmin defende cortar fluxo de dinheiro das organizações criminosas",
-    "titulo_original": "Futuro ministro da segurança, Alckmin defende cortar fluxo de dinheiro das organizações criminosas",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 17:03",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A iniciativa de cortar o fluxo financeiro do crime organizado, se efetivada com medidas concretas e eficazes, pode ter impactos na economia informal e em setores ligados a atividades ilícitas. A aprovação e implementação do projeto de lei no Congresso serão cruciais para determinar sua efetividade.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796243468.9598892,
-    "titulo": "Vale (VALE3) | Flash: Guidance do Vale Day Abaixo do Anterior; Negativo - Genial Analisa",
-    "titulo_original": "Vale (VALE3) | Flash: Guidance do Vale Day Abaixo do Anterior; Negativo - Genial Analisa",
-    "fonte": "Google News Acoes",
-    "publicado": "02/12 16:50",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "Um guidance abaixo do esperado pela Vale pode sinalizar desafios operacionais ou de demanda para a empresa. Se a empresa não apresentar melhorias significativas em seus próximos relatórios, a pressão sobre as ações pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796243468.9617028,
-    "titulo": "Resultados da Salesforce precisam provar que a IA não vai ameaçar seu negócio",
-    "titulo_original": "Resultados da Salesforce precisam provar que a IA não vai ameaçar seu negócio",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 16:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A capacidade da Salesforce de integrar e monetizar a IA em seus produtos será crucial para o futuro da empresa. Se os resultados apresentarem um plano claro e convincente para lidar com a IA, as ações podem se recuperar; caso contrário, a incerteza pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796243468.9634895,
-    "titulo": "Dividendos de até 13,6%: BB troca quatro ações da carteira e reforça aposta em elétricas",
-    "titulo_original": "Dividendos de até 13,6%: BB troca quatro ações da carteira e reforça aposta em elétricas",
-    "fonte": "Money Times",
-    "publicado": "02/12 15:43",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A mudança na carteira recomendada reflete a visão dos analistas sobre o potencial de retorno de dividendos de diferentes setores. Se as ações elétricas incluídas apresentarem bom desempenho, a carteira pode superar o mercado.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796248850.2410007,
-    "titulo": "PEC do ajuste fiscal deve prever corte de emendas e contenção na Previdência se dívida pública subir",
-    "titulo_original": "PEC do ajuste fiscal deve prever corte de emendas e contenção na Previdência se dívida pública subir",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 18:27",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proposta de emenda à Constituição para ajuste fiscal sinaliza medidas de controle de gastos caso a dívida pública suba. Se a dívida pública efetivamente aumentar, a implementação dessas medidas pode reduzir a pressão fiscal; caso contrário, o impacto será menor.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796248855.5916471,
-    "titulo": "Motta convoca esforço concentrado até o fim do ano e se reunirá com Lula e Alcolumbre para discutir pacote fiscal",
-    "titulo_original": "Motta convoca esforço concentrado até o fim do ano e se reunirá com Lula e Alcolumbre para discutir pacote fiscal",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 17:38",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A convocação de esforço concentrado e a reunião para discutir o pacote fiscal indicam uma tentativa de avançar com pautas importantes no Congresso. Se o pacote fiscal for aprovado com medidas concretas de controle de gastos, isso pode trazer mais clareza ao cenário econômico; caso contrário, a incerteza pode persistir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796248861.7520995,
-    "titulo": "Primeira Seção adia para fevereiro julgamento sobre exploração de petróleo e gás por fraturamento hidráulico - STJ",
-    "titulo_original": "Primeira Seção adia para fevereiro julgamento sobre exploração de petróleo e gás por fraturamento hidráulico - STJ",
-    "fonte": "Google News Commodities",
-    "publicado": "02/12 17:42",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O adiamento do julgamento no STJ sobre fraturamento hidráulico deixa em aberto a definição de regras para exploração de petróleo e gás. Se o julgamento for favorável à exploração, isso pode impulsionar o setor; caso contrário, pode haver restrições.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796248869.1638744,
-    "titulo": "Ibovespa fecha na mínima do dia e destoa dos demais ativos com queda de bancos",
-    "titulo_original": "Ibovespa fecha na mínima do dia e destoa dos demais ativos com queda de bancos",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 18:29",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A fraqueza do Ibovespa em relação a outros ativos domésticos pode indicar uma sensibilidade específica do mercado acionário a dados de atividade econômica. Se os próximos indicadores de PIB vierem mais fortes, isso pode reverter a tendência de queda do índice; caso contrário, a pressão vendedora pode continuar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796248869.1652358,
-    "titulo": "Estrangeiros retiram R$ 9 bilhões da Bolsa em novembro, após eleição de Lula",
-    "titulo_original": "Estrangeiros retiram R$ 9 bilhões da Bolsa em novembro, após eleição de Lula",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 15:43",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A saída expressiva de capital estrangeiro da Bolsa em novembro, associada ao resultado eleitoral e incertezas fiscais, sugere um receio do investidor internacional com o cenário brasileiro. Se a percepção de risco fiscal diminuir e o governo apresentar medidas claras de controle da dívida, isso pode reverter o fluxo de saída; caso contrário, a pressão sobre a bolsa pode continuar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796248869.1663847,
-    "titulo": "Com Shein e juro alto, BTG revisa varejistas; veja quais valem a pena agora",
-    "titulo_original": "Com Shein e juro alto, BTG revisa varejistas; veja quais valem a pena agora",
-    "fonte": "Money Times",
-    "publicado": "02/12 18:38",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A análise do BTG sugere que o cenário de juros altos e a concorrência de players como a Shein estão impactando a avaliação de empresas do varejo. Se a taxa de juros começar a cair, isso pode reverter a recomendação para as empresas rebaixadas; caso contrário, a pressão sobre o setor pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796248869.167538,
-    "titulo": "Huang volta a depor nesta quinta, agora em audiência no Senado",
-    "titulo_original": "Huang volta a depor nesta quinta, agora em audiência no Senado",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 18:15",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A admissão de Huang sobre o contrabando de chips de IA para a China e sua audiência no Senado americano podem gerar repercussões regulatórias e geopolíticas. Se novas restrições forem impostas à exportação de tecnologia, isso pode afetar o setor de semicondutores globalmente.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796248869.168708,
-    "titulo": "TCU vê risco em carteira da Previ e recomenda revisão da política de investimentos",
-    "titulo_original": "TCU vê risco em carteira da Previ e recomenda revisão da política de investimentos",
-    "fonte": "Folha Mercado",
-    "publicado": "02/12 18:31",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A recomendação do TCU para a Previ revisar sua política de investimentos pode levar a mudanças na alocação de ativos do fundo. Se a Previ diversificar seus investimentos, isso pode impactar o fluxo de capital para empresas específicas, como a Vale.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796248869.1699154,
-    "titulo": "CVM divulga agenda regulatória de 2027",
-    "titulo_original": "CVM divulga agenda regulatória de 2027",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 17:42",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A agenda regulatória da CVM para 2027 indica mudanças futuras nas regras do mercado de capitais. A reforma do crowdfunding, em particular, pode facilitar a captação de recursos para empresas menores; se as novas regras forem implementadas conforme o planejado, isso pode estimular o investimento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796254238.6246812,
-    "titulo": "Governo discute criar gatilhos de redução de gastos em pacote fiscal que tem impacto de até R$ 80 bi",
-    "titulo_original": "Governo discute criar gatilhos de redução de gastos em pacote fiscal que tem impacto de até R$ 80 bi",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 19:27",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A implementação de gatilhos de redução de gastos, atrelados à dívida pública, sugere uma tentativa de controle mais rigoroso das contas públicas. Se esses mecanismos forem efetivamente criados e acionados, podem gerar um efeito de contenção fiscal mais dinâmico; caso contrário, o impacto da PEC pode se limitar às estimativas iniciais de receita.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796254243.1797416,
-    "titulo": "Irã ataca navios comerciais e drones dos EUA em nova escalada no Estreito de Ormuz",
-    "titulo_original": "Irã ataca navios comerciais e drones dos EUA em nova escalada no Estreito de Ormuz - InfoMoney",
-    "fonte": "Google News Geopolitica",
-    "publicado": "02/12 19:08",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A escalada de tensões no Estreito de Ormuz, uma rota marítima crucial, pode gerar preocupações com a segurança do fornecimento de petróleo. Se os ataques se intensificarem ou se houver uma resposta militar significativa, isso pode impactar os preços do petróleo e a estabilidade regional; caso contrário, o efeito pode ser contido a um evento isolado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796254248.3144312,
-    "titulo": "Deputado defende projetos do PT de ajuste fiscal que poderiam ter impacto de R$ 1 trilhão",
-    "titulo_original": "Deputado defende projetos do PT de ajuste fiscal que poderiam ter impacto de R$ 1 trilhão",
-    "fonte": "Valor Economico",
-    "publicado": "02/12 19:48",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proposta de impacto fiscal de R$ 1 trilhão, se concretizada, representaria uma mudança significativa na política fiscal brasileira. Caso as medidas sejam aprovadas e implementadas, o cenário de gastos públicos e arrecadação pode ser alterado substancialmente; se os projetos não avançarem ou forem significativamente diluídos, o impacto macroeconômico será menor.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796254248.3160186,
-    "titulo": "investingLive Americas FX news wrap 2 Dec: It’s a Wrap | Dow rises for a seventh day as Nasdaq slips",
-    "titulo_original": "investingLive Americas FX news wrap 2 Dec: It’s a Wrap | Dow rises for a seventh day as Nasdaq slips",
-    "fonte": "ForexLive",
-    "publicado": "02/12 18:19",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A divergência entre o desempenho do Dow Jones e do Nasdaq pode indicar uma rotação setorial ou um movimento de aversão ao risco em alguns segmentos. Se o BCE sinalizar uma postura mais cautelosa em relação aos juros, isso pode influenciar as expectativas de mercado globalmente; se a tendência de alta do Dow Jones se mantiver, pode refletir confiança em setores mais tradicionais da economia.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796297487.317709,
     "titulo": "Fundador do CCiF cria apostila sobre reforma tributária para juízes",
     "titulo_original": "Fundador do CCiF cria apostila sobre reforma tributária para juízes",
@@ -1223,6 +877,92 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "O fechamento misto de Wall Street, influenciado pela Nvidia e por temores de segurança digital, reflete um mercado cauteloso diante de riscos específicos de empresas e do setor de tecnologia. Se as preocupações com cibersegurança se intensificarem, isso pode afetar negativamente empresas do setor financeiro e de tecnologia.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796383849.6317217,
+    "titulo": "OCDE: Brasil resistiu às instabilidades, mas Selic, inflação e dívida pesam no crescimento",
+    "titulo_original": "OCDE: Brasil resistiu às instabilidades, mas Selic, inflação e dívida pesam no crescimento - Exame",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 08:23",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A avaliação da OCDE reforça a visão de que as condições monetárias restritivas (Selic alta) e os desafios fiscais (dívida) são entraves ao crescimento brasileiro. Se a inflação persistir elevada, a pressão para manter a Selic em patamares altos continuará, limitando a recuperação da atividade econômica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796383856.1476786,
+    "titulo": "Brasil cresce à metade do ritmo mundial",
+    "titulo_original": "Brasil cresce à metade do ritmo mundial",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 07:02",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de crescimento abaixo da média mundial pela OCDE indica desafios estruturais para a economia brasileira. Se as condições financeiras permanecerem restritivas e a demanda interna não se recuperar com força, o crescimento pode ficar aquém do esperado, impactando o mercado de trabalho.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796383861.485825,
+    "titulo": "Líder na fabricação de botijões de gás paralisa produção após disparada de importação chinesa",
+    "titulo_original": "Líder na fabricação de botijões de gás paralisa produção após disparada de importação chinesa",
+    "fonte": "Folha Mercado",
+    "publicado": "04/12 04:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A paralisação de uma indústria importante devido à concorrência de importados pode ter reflexos na atividade econômica e no emprego em um setor específico. Se essa tendência se generalizar para outros setores, pode indicar um cenário de desaceleração da atividade industrial doméstica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796383866.4506404,
+    "titulo": "Vinícius Costa | O dólar recua, mas o preço da carne continua a subir",
+    "titulo_original": "Vinícius Costa | O dólar recua, mas o preço da carne continua a subir - Poder360",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 05:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A divergência entre a queda do dólar e a alta contínua do preço da carne sugere que a inflação de alimentos pode estar sendo impulsionada por fatores domésticos, como custos de produção ou oferta, e não apenas pela taxa de câmbio. Se a alta da carne persistir, pode pressionar o IPCA.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796383872.1065164,
+    "titulo": "Manhã no mercado: Ajuste fiscal e ‘payroll’ concentram atenções dos investidores",
+    "titulo_original": "Manhã no mercado: Ajuste fiscal e ‘payroll’ concentram atenções dos investidores",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 08:11",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A falta de avanços no ajuste fiscal brasileiro pode manter a pressão sobre os ativos locais, especialmente se o payroll dos EUA vier forte, reforçando a necessidade de juros altos por mais tempo. Se os dados de emprego americanos vierem fracos, isso poderia aliviar a pressão sobre o dólar e os juros no Brasil, mas o foco principal permanece na política fiscal doméstica.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796383872.1080096,
+    "titulo": "Quais são os principais eventos para hoje?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "04/12 04:16",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Um relatório de emprego nos EUA mais forte que o esperado pode reforçar a postura hawkish do Fed, sustentando o dólar. Se os dados vierem fracos, pode haver uma pressão de venda sobre o dólar. A expectativa de alta de juros pelo BCE já está precificada, mas qualquer sinal de mudança na comunicação pode impactar os mercados europeus.",
     "is_stocks": true
   }
 ]
