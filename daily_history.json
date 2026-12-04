@@ -1,100 +1,5 @@
 [
   {
-    "_timestamp": 1796303752.0595417,
-    "titulo": "Tesouro Direto hoje: prefixados sobem e IPCA+ recua; veja as taxas",
-    "titulo_original": "Tesouro Direto hoje: prefixados sobem e IPCA+ recua; veja as taxas",
-    "fonte": "InvestNews",
-    "publicado": "03/12 09:46",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta nas taxas dos prefixados sugere uma expectativa de juros mais altos ou de menor queda futura, enquanto a valorização dos IPCA+ indica que o mercado pode estar precificando uma inflação mais persistente ou um cenário de juros reais mais atrativos. Se a próxima decisão do Copom indicar manutenção da taxa de juros, os prefixados podem continuar a subir; se houver sinalização de corte, a tendência pode se reverter.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796303757.8500838,
-    "titulo": "Moretti: expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta",
-    "titulo_original": "Moretti: expectativa do governo é fechar PEC com novas medidas de ajuste fiscal nesta quinta",
-    "fonte": "Money Times",
-    "publicado": "03/12 08:54",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O fechamento da PEC com novas medidas de ajuste fiscal pode trazer mais clareza sobre a trajetória das contas públicas brasileiras. Se a PEC for aprovada com medidas efetivas de controle de gastos, isso pode melhorar a percepção de risco fiscal do país; caso contrário, a incerteza sobre a sustentabilidade da dívida pública pode persistir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796303765.1739042,
-    "titulo": "Irã intensifica ataques contra drones dos EUA e navios comerciais em Ormuz, diz jornal",
-    "titulo_original": "Irã intensifica ataques contra drones dos EUA e navios comerciais em Ormuz, diz jornal",
-    "fonte": "Valor Economico",
-    "publicado": "03/12 09:48",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A intensificação dos ataques no Estreito de Ormuz pode gerar volatilidade nos preços do petróleo e afetar o comércio marítimo global. Se a escalada do conflito persistir, isso pode levar a um aumento nos custos de frete e a uma pressão inflacionária global; caso contrário, uma desescalada diplomática poderia estabilizar os mercados.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796303770.729341,
-    "titulo": "Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB - G1",
-    "titulo_original": "Ofensiva contra imigrantes encolhe população dos EUA pela 1ª vez na história e pode impactar PIB - G1",
-    "fonte": "Google News Geopolitica",
-    "publicado": "03/12 05:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O encolhimento populacional nos EUA devido a políticas de imigração pode afetar a força de trabalho e o consumo, impactando o crescimento do PIB. Se essa tendência se mantiver, os EUA podem enfrentar desafios de longo prazo na sua dinâmica econômica; caso contrário, mudanças nas políticas de imigração poderiam reverter esse quadro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796303778.6612306,
-    "titulo": "Artigo: Selic rende mais que os dividendos de 86% das empresas - Sindipetro - SJC",
-    "titulo_original": "Artigo: Selic rende mais que os dividendos de 86% das empresas - Sindipetro - SJC",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "03/12 08:59",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A comparação entre o rendimento da Selic e os dividendos de empresas indica que, em um cenário de juros elevados, a renda fixa pode ser mais atrativa que a renda variável para muitos investidores. Se a taxa Selic permanecer alta por mais tempo, isso pode continuar a desestimular investimentos em ações que não pagam dividendos expressivos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796303778.6625736,
-    "titulo": "Notícias europeias da investingLive: Bitcoin cai -11,3% com temores de computação quântica",
-    "titulo_original": "investingLive European news wrap: Bitcoin tumbles -11.3% as quantum computing fears grow",
-    "fonte": "ForexLive",
-    "publicado": "03/12 09:31",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A queda do Bitcoin e Ethereum pode ser interpretada como um reflexo de pressões macroeconômicas e temores tecnológicos. Se os temores sobre computação quântica se intensificarem, o mercado de criptomoedas pode sofrer novas quedas; caso contrário, a recuperação pode ser impulsionada por fatores macroeconômicos mais tradicionais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796303778.6637723,
-    "titulo": "Big techs alertam mundo para adotar criptografia avançada em meio a avanço da IA: “Não ignorem isso\"",
-    "titulo_original": "Big techs alertam mundo para adotar criptografia avançada em meio a avanço da IA: “Não ignorem isso\"",
-    "fonte": "Valor Economico",
-    "publicado": "03/12 09:58",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O alerta sobre a necessidade de criptografia pós-quântica pode ter implicações futuras na segurança de dados e infraestrutura tecnológica global. Se a migração para essa nova criptografia for lenta ou complexa, isso pode criar vulnerabilidades em sistemas que dependem de dados sensíveis, impactando indiretamente a confiança no ambiente digital.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796310951.760482,
     "titulo": "Uma “DRU do petróleo” para ajudar no ajuste fiscal - Fundação Getulio Vargas",
     "titulo_original": "Uma “DRU do petróleo” para ajudar no ajuste fiscal - Fundação Getulio Vargas",
@@ -1176,6 +1081,96 @@
     ],
     "origem": "domestica",
     "leitura_critica": "O aumento da negociação eletrônica de crédito privado na B3 pode indicar um maior interesse de investidores nesse tipo de ativo, sugerindo um fluxo de capital para a renda fixa corporativa. Se isso se consolidar, pode refletir um cenário de maior apetite ao risco ou busca por rentabilidade mais atrativa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796416245.7399378,
+    "titulo": "Lula critica 'ortodoxia' e diz que responsabilidade fiscal deve estar a serviço da justiça social",
+    "titulo_original": "Lula critica 'ortodoxia' e diz que responsabilidade fiscal deve estar a serviço da justiça social",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 16:59",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração do presidente Lula sobre a responsabilidade fiscal, enfatizando sua subordinação à justiça social, pode indicar uma abordagem flexível na condução das contas públicas. Se essa visão se traduzir em decisões concretas que priorizem gastos sociais em detrimento do ajuste fiscal estrito, isso pode gerar preocupações com a trajetória da dívida pública.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796416252.1070154,
+    "titulo": "Real perde 9% frente ao dólar no quarto trimestre",
+    "titulo_original": "Real perde 9% frente ao dólar no quarto trimestre - O GLOBO",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 16:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A desvalorização de 9% do real frente ao dólar no quarto trimestre sugere uma saída de capital ou uma menor entrada de recursos externos. Se essa tendência persistir, pode pressionar a inflação de importados e afetar o custo de dívidas em moeda estrangeira. Um cenário de juros mais altos nos EUA pode intensificar essa pressão.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796416257.6472592,
+    "titulo": "Expectativa para a próxima reunião do Copom",
+    "titulo_original": "Expectativa para a próxima reunião do Copom - Monitor Mercantil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 16:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A expectativa em torno da próxima reunião do Copom sugere que o mercado está atento às decisões futuras de política monetária. Se as expectativas apontarem para uma manutenção da taxa Selic, o cenário de juros pode permanecer estável; se houver sinais de corte, isso pode gerar volatilidade.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796416263.1106532,
+    "titulo": "Petróleo tem queda em pregão de menor liquidez e com excedente de oferta em foco",
+    "titulo_original": "Petróleo tem queda em pregão de menor liquidez e com excedente de oferta em foco",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 17:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nos preços do petróleo, impulsionada pela expectativa de excesso de oferta, pode indicar uma pressão inflacionária menor no futuro. Se as tensões no Oriente Médio se intensificarem, o cenário de oferta pode mudar rapidamente, impactando os preços.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796416269.704091,
+    "titulo": "Leilões de terminais portuários têm quatro empresas na disputa",
+    "titulo_original": "Leilões de terminais portuários têm quatro empresas na disputa",
+    "fonte": "Folha Mercado",
+    "publicado": "04/12 16:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A disputa por terminais portuários indica atividade no setor de infraestrutura e logística. O sucesso desses leilões pode sinalizar confiança dos investidores em projetos de longo prazo, mas o impacto macroeconômico direto é limitado a menos que haja um efeito cascata em outros setores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796416269.7055805,
+    "titulo": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
+    "titulo_original": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
+    "fonte": "Money Times",
+    "publicado": "04/12 17:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A decisão da Petrobras de realizar uma nova perfuração na Foz do Amazonas indica continuidade na exploração de novas reservas. O sucesso dessa iniciativa pode ter impacto nos resultados da empresa e no setor de energia, mas não afeta diretamente os canais macroeconômicos de forma imediata.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796416269.7068489,
+    "titulo": "Dividendos: as melhores ações para ter na carteira agora, segundo BTG",
+    "titulo_original": "Dividendos: as melhores ações para ter na carteira agora, segundo BTG",
+    "fonte": "Money Times",
+    "publicado": "04/12 16:59",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A atualização da carteira recomendada de dividendos pelo BTG reflete a análise do banco sobre o desempenho de ações específicas. A movimentação de ativos sugere uma reavaliação do cenário corporativo e setorial, mas o impacto macroeconômico direto é limitado a menos que as mudanças reflitam tendências mais amplas.",
     "is_stocks": true
   }
 ]
