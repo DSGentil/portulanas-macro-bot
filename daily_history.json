@@ -1034,5 +1034,100 @@
     "origem": "externa",
     "leitura_critica": "O aumento agressivo dos juros na Índia para conter a inflação pode ser um sinal de que outros bancos centrais emergentes também podem adotar posturas mais restritivas. Se a inflação indiana ceder após o aperto monetário, isso pode sinalizar um alívio para outras economias emergentes; caso contrário, pode indicar pressões inflacionárias mais persistentes.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796397353.8012109,
+    "titulo": "À espera de pacote fiscal, taxas do Tesouro Direto sobem e prefixados superam 14%",
+    "titulo_original": "À espera de pacote fiscal, taxas do Tesouro Direto sobem e prefixados superam 14%",
+    "fonte": "InvestNews",
+    "publicado": "04/12 10:25",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta nas taxas do Tesouro Direto, especialmente dos prefixados acima de 14%, indica uma expectativa de juros mais altos ou de maior risco fiscal. Se o pacote fiscal anunciado for considerado expansionista ou não cumprir as metas de controle da dívida, isso pode pressionar as taxas de juros para cima. Caso o pacote seja visto como crível para o controle fiscal, as taxas podem ceder.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796397361.8725297,
+    "titulo": "BC liquida instituições de grupo que fornece infraestrutura financeira para Casas Bahia e Mercado Pago",
+    "titulo_original": "BC liquida instituições de grupo que fornece infraestrutura financeira para Casas Bahia e Mercado Pago",
+    "fonte": "Folha Mercado",
+    "publicado": "04/12 11:25",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A liquidação de instituições financeiras pelo Banco Central é uma decisão regulatória com impacto direto no sistema financeiro. Se as entidades liquidadas forem cruciais para a operação de outras empresas relevantes, isso pode gerar instabilidade e afetar a confiança no setor. A extensão do impacto dependerá da interconexão dessas instituições com o mercado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796397375.9928043,
+    "titulo": "Variação do emprego no Canadá para novembro 23.9K vs. estimativa de 20K",
+    "titulo_original": "Canada Employment change for November 23.9K vs 20K estimate",
+    "fonte": "ForexLive",
+    "publicado": "04/12 10:32",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O dado de emprego no Canadá veio acima do esperado, com a taxa de desemprego em queda. Se os próximos indicadores de emprego continuarem fortes, isso pode sinalizar uma economia robusta, o que pode influenciar as decisões futuras do Banco do Canadá em relação aos juros. Por outro lado, se os dados começarem a arrefecer, pode indicar uma desaceleração.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796397386.440901,
+    "titulo": "O que há por trás do alerta de Israel sobre armas químicas no Irã?",
+    "titulo_original": "O que há por trás do alerta de Israel sobre armas químicas no Irã? - DW.com",
+    "fonte": "Google News Geopolitica",
+    "publicado": "04/12 11:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Um alerta sobre armas químicas em uma região geopoliticamente sensível pode gerar incertezas e volatilidade nos mercados globais, impactando o apetite a risco. Se a tensão escalar, isso pode afetar o fluxo de capital e, indiretamente, a atividade econômica. No entanto, a notícia em si é uma análise e não um evento concreto com impacto imediato.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796397394.207543,
+    "titulo": "Payroll não-agrícola dos EUA em novembro -6K vs. esperado +90K",
+    "titulo_original": "US November non-farm payrolls -6K vs +90K expected",
+    "fonte": "ForexLive",
+    "publicado": "04/12 10:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O dado de payroll nos EUA vindo muito abaixo do esperado é um forte indicador de desaceleração da atividade econômica. Isso pode aumentar a probabilidade de o Federal Reserve iniciar cortes de juros mais cedo ou de forma mais agressiva. Se os próximos dados de inflação vierem moderados, a pressão por cortes de juros será ainda maior.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796397394.2091079,
+    "titulo": "Wall Street tem tom misto com preocupações sobre setor tech e payroll mais fraco; Nasdaq cai 1%",
+    "titulo_original": "Wall Street tem tom misto com preocupações sobre setor tech e payroll mais fraco; Nasdaq cai 1%",
+    "fonte": "Money Times",
+    "publicado": "04/12 11:40",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O payroll mais fraco que o esperado nos EUA pode levar o mercado a precificar uma postura mais branda do Federal Reserve em relação aos juros. Se os próximos dados de emprego continuarem a vir abaixo das expectativas, isso pode reforçar a visão de cortes de juros mais cedo ou mais profundos. No entanto, a preocupação com o setor tech adiciona uma camada de incerteza.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796397394.210551,
+    "titulo": "Bolsas em NY abrem mistas com forte queda em 'techs’",
+    "titulo_original": "Bolsas em NY abrem mistas com forte queda em 'techs’",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 11:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda no setor de tecnologia em Nova York, ligada a preocupações com IA e metas de receita, pode indicar um reajuste de expectativas do mercado em relação a empresas de alto crescimento. Se essa tendência se mantiver, pode afetar o fluxo de capital para o setor de tecnologia globalmente. A notícia não conecta diretamente com os canais de juros, inflação ou atividade de forma explícita.",
+    "is_stocks": true
   }
 ]
