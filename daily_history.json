@@ -1,136 +1,5 @@
 [
   {
-    "_timestamp": 1796310951.760482,
-    "titulo": "Uma “DRU do petróleo” para ajudar no ajuste fiscal - Fundação Getulio Vargas",
-    "titulo_original": "Uma “DRU do petróleo” para ajudar no ajuste fiscal - Fundação Getulio Vargas",
-    "fonte": "Google News Commodities",
-    "publicado": "03/12 11:20",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A discussão sobre a criação de uma DRU (Desvinculação de Receitas da União) sobre o petróleo pode impactar a arrecadação fiscal e o orçamento público. Se essa medida for implementada, pode aliviar a pressão sobre o déficit fiscal; caso contrário, a busca por outras fontes de receita continuará.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796310957.7438097,
-    "titulo": "Minidólar (WDOF27): dólar pode ganhar direção após testar resistência importante - InfoMoney",
-    "titulo_original": "Minidólar (WDOF27): dólar pode ganhar direção após testar resistência importante - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "03/12 07:10",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia foca em uma análise técnica de um contrato futuro de dólar, indicando um ponto de atenção para traders. Se o dólar romper essa resistência, pode haver um movimento de valorização; caso contrário, pode haver consolidação ou reversão.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796310966.049631,
-    "titulo": "ISM US November services PMI 55.8 vs 54.5 expected",
-    "titulo_original": "ISM US November services PMI 55.8 vs 54.5 expected",
-    "fonte": "ForexLive",
-    "publicado": "03/12 12:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Um PMI de serviços acima do esperado nos EUA sugere uma atividade econômica mais robusta do que o previsto, o que pode reforçar a visão de que o Federal Reserve pode manter uma postura mais cautelosa em relação a cortes de juros. Se o índice de preços pagos continuar elevado, isso reforçaria as preocupações inflacionárias.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796310972.0089593,
-    "titulo": "US weekly initial jobless claims 181K vs 195K expected",
-    "titulo_original": "US weekly initial jobless claims 181K vs 195K expected",
-    "fonte": "ForexLive",
-    "publicado": "03/12 10:31",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Um número de pedidos iniciais de seguro-desemprego nos EUA abaixo do esperado sugere um mercado de trabalho mais resiliente do que o projetado, o que pode indicar que a economia americana continua aquecida. Se os pedidos continuarem baixos, isso pode dar ao Federal Reserve mais margens para manter juros elevados por mais tempo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796310979.4463692,
-    "titulo": "Governo leiloa cinco terminais da Ferrovia Norte-Sul com previsão de R$ 247 mi em investimentos",
-    "titulo_original": "Governo leiloa cinco terminais da Ferrovia Norte-Sul com previsão de R$ 247 mi em investimentos",
-    "fonte": "Valor Economico",
-    "publicado": "03/12 12:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A realização deste leilão representa uma iniciativa de infraestrutura com potencial de atração de capital privado. Se a demanda no leilão for alta, isso pode sinalizar um ambiente favorável para futuras concessões e investimentos em logística no país.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796310979.4480734,
-    "titulo": "Bolsas em NY caem em meio a preocupações com cibersegurança e Jensen Huang em foco",
-    "titulo_original": "Bolsas em NY caem em meio a preocupações com cibersegurança e Jensen Huang em foco",
-    "fonte": "Valor Economico",
-    "publicado": "03/12 11:49",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A queda nas bolsas de Nova York reflete um sentimento de aversão ao risco global, influenciado por questões de segurança cibernética e por um escândalo envolvendo uma grande empresa de tecnologia. Se as preocupações com cibersegurança se intensificarem, isso pode afetar o apetite por ações de tecnologia; se a audiência de Huang trouxer esclarecimentos, o sentimento pode melhorar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796310979.449692,
-    "titulo": "UE diz que Meta expôs usuários a milhões de anúncios de golpes e pode ser multada",
-    "titulo_original": "UE diz que Meta expôs usuários a milhões de anúncios de golpes e pode ser multada",
-    "fonte": "Folha Mercado",
-    "publicado": "03/12 09:59",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A ação regulatória da União Europeia contra a Meta por anúncios fraudulentos pode levar a multas e novas exigências de conformidade para a empresa. Se a multa for substancial, isso pode impactar os resultados financeiros da Meta; se a empresa ajustar suas práticas, o risco regulatório pode diminuir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796310979.4512744,
-    "titulo": "Wall Street cai com Nvidia e preocupações com segurança cibernética",
-    "titulo_original": "Wall Street cai com Nvidia e preocupações com segurança cibernética",
-    "fonte": "Money Times",
-    "publicado": "03/12 11:42",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A queda em Wall Street reflete um sentimento de cautela no mercado financeiro global, impulsionado por riscos de segurança cibernética e pela atenção voltada para a Nvidia. Se os dados do mercado de trabalho americano vierem fracos, isso pode aumentar a pressão vendedora; se os dados forem fortes, pode haver uma recuperação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796310979.4528852,
-    "titulo": "Com golpistas mirando cada vez mais empresas, Itaú lança alerta de segurança para PJ",
-    "titulo_original": "Com golpistas mirando cada vez mais empresas, Itaú lança alerta de segurança para PJ",
-    "fonte": "Valor Economico",
-    "publicado": "03/12 11:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "Esta notícia trata de uma iniciativa de segurança bancária para empresas, refletindo um aumento na atividade de fraudes. Se a adoção dessas medidas de segurança for eficaz, pode reduzir perdas para empresas e o sistema financeiro; caso contrário, o risco de fraudes pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796310979.454532,
-    "titulo": "Arábia Saudita abre investigação antidumping contra frango brasileiro; Santander vê risco limitado para MBRF e JBS",
-    "titulo_original": "Arábia Saudita abre investigação antidumping contra frango brasileiro; Santander vê risco limitado para MBRF e JBS",
-    "fonte": "Money Times",
-    "publicado": "03/12 11:20",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A investigação antidumping pela Arábia Saudita pode impactar as exportações de frango brasileiro. Se a conclusão for desfavorável, pode haver restrições ao comércio; caso contrário, o impacto será limitado, como sugere a análise do Santander.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796316358.1964054,
     "titulo": "Novo pacote fiscal: Brasil estuda limitar crescimento de gastos com saúde e educação, diz fonte",
     "titulo_original": "Novo pacote fiscal: Brasil estuda limitar crescimento de gastos com saúde e educação, diz fonte",
@@ -1171,6 +1040,130 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A atualização da carteira recomendada de dividendos pelo BTG reflete a análise do banco sobre o desempenho de ações específicas. A movimentação de ativos sugere uma reavaliação do cenário corporativo e setorial, mas o impacto macroeconômico direto é limitado a menos que as mudanças reflitam tendências mais amplas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796421648.9121344,
+    "titulo": "Ouro fecha em alta após payroll pressionar dólar e Treasuries",
+    "titulo_original": "Ouro fecha em alta após payroll pressionar dólar e Treasuries - CNN Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 16:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A alta do ouro sugere uma busca por ativos de refúgio em resposta à incerteza gerada pelos dados econômicos dos EUA. Se os dados de inflação futuros continuarem a indicar pressões, o ouro pode manter sua trajetória de alta, especialmente se o Federal Reserve sinalizar uma postura mais dovish em relação aos juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796421653.4028926,
+    "titulo": "Análise: Mercado de trabalho americano perde força e desafia Fed",
+    "titulo_original": "Análise: Mercado de trabalho americano perde força e desafia Fed - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 14:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A perda de força no mercado de trabalho americano pode levar o Federal Reserve a considerar uma postura mais flexível em relação à política monetária. Se os próximos dados de emprego confirmarem essa tendência de desaceleração, o Fed pode se sentir mais confortável em iniciar cortes na taxa de juros. No entanto, a persistência da inflação pode contrabalançar essa possibilidade, criando um dilema para o banco central.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796421659.3621404,
+    "titulo": "Ibovespa fecha perto da mínima do dia com resistência do governo a ajuste estrutural",
+    "titulo_original": "Ibovespa encerra perto da mínima do dia com resistência do governo a ajuste estrutural",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 18:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A resistência do governo a cortes em áreas sensíveis pode indicar um embate prolongado com o mercado sobre o ajuste fiscal. Se a PEC apresentada na segunda-feira flexibilizar demais os cortes, o cenário de incerteza fiscal pode se estender, pressionando o Ibovespa. Caso contrário, uma proposta mais austera poderia trazer alívio e impulsionar o índice.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796421659.364027,
+    "titulo": "Notícias do mercado americano: payroll não atinge estimativas",
+    "titulo_original": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
+    "fonte": "ForexLive",
+    "publicado": "04/12 17:56",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "Um payroll mais fraco que o esperado pode reforçar a expectativa de que o Federal Reserve possa pausar ou até mesmo iniciar cortes na taxa de juros mais cedo. Se os próximos dados de emprego continuarem a mostrar desaceleração, o mercado pode precificar mais cortes de juros, o que tenderia a pressionar o dólar e impulsionar ativos de risco. Por outro lado, se a inflação persistir, o Fed pode manter uma postura mais cautelosa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796421659.365791,
+    "titulo": "Ibovespa tem 4º dia seguido de perdas com pressão de NY; dólar sobe a R$ 5,70",
+    "titulo_original": "Ibovespa tem 4º dia seguido de perdas com pressão de NY; dólar sobe a R$ 5,70",
+    "fonte": "Money Times",
+    "publicado": "04/12 18:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A continuidade das perdas do Ibovespa reflete a aversão ao risco dos investidores diante da falta de clareza no cenário fiscal. Se as negociações sobre o ajuste fiscal avançarem com propostas concretas e críveis, o índice pode se recuperar; caso contrário, a tendência de queda pode persistir, com o dólar mantendo a pressão de alta.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796421659.36925,
+    "titulo": "Ajuste fiscal crível no Brasil pode fazer dólar cair a R$ 5,45, aponta Goldman Sachs",
+    "titulo_original": "Ajuste fiscal crível no Brasil pode fazer dólar cair a R$ 5,45, aponta Goldman Sachs - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 17:56",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva do Goldman Sachs condiciona a queda do dólar à credibilidade do ajuste fiscal brasileiro. Se o governo conseguir implementar medidas fiscais que convençam o mercado de sua sustentabilidade, o real tende a se valorizar, com o dólar em queda. Caso contrário, a incerteza fiscal pode manter o dólar em patamares mais elevados.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796421659.3709228,
+    "titulo": "Nasdaq despenca com liquidação de posições em Nvidia e outras ‘techs’",
+    "titulo_original": "Nasdaq despenca com liquidação de posições em Nvidia e outras ‘techs’",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 18:12",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A forte queda no setor de tecnologia, impulsionada por notícias específicas de empresas e pela desaceleração do payroll, sugere uma reavaliação do risco por parte dos investidores. Se as preocupações com o crescimento de empresas de IA persistirem e os dados de emprego continuarem fracos, o setor de tecnologia pode enfrentar mais pressão. A reação do Fed a esses dados será crucial para definir a direção futura.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796421659.3726406,
+    "titulo": "Nvidia (NVDA) puxa queda das bolsas de Nova York e Nasdaq recua 2%",
+    "titulo_original": "Nvidia (NVDA) puxa queda das bolsas de Nova York e Nasdaq recua 2%",
+    "fonte": "Money Times",
+    "publicado": "04/12 18:06",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nas bolsas de Nova York, liderada pela Nvidia e pelo setor de tecnologia, indica uma aversão ao risco que pode se estender. Se as preocupações com o setor de IA se aprofundarem e os dados econômicos continuarem a sinalizar desaceleração, o mercado pode buscar ativos mais seguros. A reação do Federal Reserve a esses indicadores será fundamental para determinar a magnitude e duração dessa tendência.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796421659.3743474,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa passa a oscilar, depois de subir desde a abertura",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa passa a oscilar, depois de subir desde a abertura - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "04/12 16:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A oscilação do Ibovespa indica um mercado em busca de direção, influenciado por múltiplos fatores que podem estar se anulando. Se novas informações sobre o cenário fiscal ou dados econômicos externos surgirem, a bolsa pode definir uma tendência mais clara. Caso contrário, a volatilidade pode persistir.",
     "is_stocks": true
   }
 ]
