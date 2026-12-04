@@ -964,5 +964,75 @@
     "origem": "ambas",
     "leitura_critica": "Um relatório de emprego nos EUA mais forte que o esperado pode reforçar a postura hawkish do Fed, sustentando o dólar. Se os dados vierem fracos, pode haver uma pressão de venda sobre o dólar. A expectativa de alta de juros pelo BCE já está precificada, mas qualquer sinal de mudança na comunicação pode impactar os mercados europeus.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796390143.859949,
+    "titulo": "Banco Central liquida mais duas instituições financeiras; uma delas esteve no centro de ataque hacker bilionário",
+    "titulo_original": "Banco Central liquida mais duas instituições financeiras; uma delas esteve no centro de ataque hacker bilionário",
+    "fonte": "Money Times",
+    "publicado": "04/12 09:55",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A liquidação de instituições financeiras pelo Banco Central pode indicar fragilidades no sistema ou a necessidade de maior rigor regulatório. Se houver mais liquidações em curto prazo, isso pode gerar preocupação sobre a estabilidade do setor; caso contrário, pode ser vista como uma ação pontual de saneamento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796390149.3953133,
+    "titulo": "Nível de ocupação dos idosos no mercado de trabalho bateu recorde em 2025, diz IBGE",
+    "titulo_original": "Nível de ocupação dos idosos no mercado de trabalho bateu recorde em 2025, diz IBGE",
+    "fonte": "Valor Economico",
+    "publicado": "04/12 10:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O recorde na ocupação de idosos pode refletir mudanças demográficas e no mercado de trabalho. Se essa tendência de maior participação de idosos se mantiver, pode impactar a dinâmica do mercado de trabalho e a previdência social; caso contrário, pode ser um reflexo pontual de condições específicas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796390155.1938672,
+    "titulo": "Dólar sobe a R$ 5,70 de olho na PEC de ajuste fiscal e dado de emprego dos EUA",
+    "titulo_original": "Dólar sobe a R$ 5,70 de olho na PEC de ajuste fiscal e dado de emprego dos EUA - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 09:20",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A alta do dólar reflete a cautela do mercado com o cenário fiscal brasileiro e a expectativa por dados de emprego nos EUA. Se a PEC de ajuste fiscal for vista como insuficiente, o dólar pode continuar pressionado; se o payroll americano vier fraco, isso pode dar algum alívio para moedas emergentes.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796390160.7595394,
+    "titulo": "Dólar tem leve alta de olho em fiscal e à espera do ‘payroll’",
+    "titulo_original": "Dólar tem leve alta de olho em fiscal e à espera do ‘payroll’ - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "04/12 09:35",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A cautela do mercado com o dólar reflete a incerteza em relação às medidas fiscais brasileiras e aos dados de emprego americanos. Se o 'payroll' vier forte, pode sustentar o dólar; se vier fraco, pode gerar alívio e pressionar a moeda americana para baixo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796390166.9137018,
+    "titulo": "Índia realiza maior aumento dos juros em quatro anos após inflação superar 6%",
+    "titulo_original": "Índia realiza maior aumento dos juros em quatro anos após inflação superar 6%",
+    "fonte": "Folha Mercado",
+    "publicado": "04/12 08:57",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O aumento agressivo dos juros na Índia para conter a inflação pode ser um sinal de que outros bancos centrais emergentes também podem adotar posturas mais restritivas. Se a inflação indiana ceder após o aperto monetário, isso pode sinalizar um alívio para outras economias emergentes; caso contrário, pode indicar pressões inflacionárias mais persistentes.",
+    "is_stocks": true
   }
 ]
