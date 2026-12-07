@@ -726,5 +726,59 @@
     "origem": "domestica",
     "leitura_critica": "A expressiva queda do Ibovespa e da ação da Magalu sugere que fatores macroeconômicos ou específicos da empresa estão impactando negativamente o mercado. Se a desvalorização for generalizada, pode indicar um cenário de aversão ao risco no mercado brasileiro.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796686249.404838,
+    "titulo": "BC anuncia leilão de linha de até US$ 2 bi nesta terça-feira",
+    "titulo_original": "BC anuncia leilão de linha de até US$ 2 bi nesta terça-feira",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 19:06",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A realização de mais um leilão de linha pelo Banco Central indica uma estratégia contínua de gestão da liquidez em dólares no mercado doméstico. Se o BC vender toda a oferta, o estoque de US$ 11,5 bilhões será atingido, o que pode sinalizar uma postura de maior conforto com a posição de reservas cambiais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796686253.8025253,
+    "titulo": "Loxam conclui aquisição da Mills",
+    "titulo_original": "Loxam conclui aquisição da Mills",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 19:39",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A conclusão da aquisição pela Loxam representa uma consolidação no setor de locação de equipamentos. Se a OPA unificada for bem-sucedida, a Loxam consolidará totalmente o controle da Mills, o que pode levar a sinergias operacionais e reestruturação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796686258.2246728,
+    "titulo": "Petróleo cai ao fim de pregão volátil com excedente de oferta em foco",
+    "titulo_original": "Petróleo cai ao fim de pregão volátil com excedente de oferta em foco",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 17:31",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nos preços do petróleo, mesmo com tensões geopolíticas, sugere que as preocupações com a oferta futura e a possibilidade de um acordo com o Irã estão pesando mais no mercado. Se a menor liquidez de fim de ano intensificar a volatilidade, movimentos bruscos podem continuar nas próximas semanas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796686263.1586947,
+    "titulo": "Notícias do mercado americano: Ações da Tesla afundam após fusão com SpaceX desfeita",
+    "titulo_original": "investingLive Americas market news wrap: Tesla shares sink after SpaceX merger falls apart",
+    "fonte": "ForexLive",
+    "publicado": "07/12 18:11",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda nas expectativas de inflação de um ano, conforme pesquisa do NY Fed, pode ser interpretada como um sinal de arrefecimento das pressões inflacionárias nos EUA. Se essa tendência se confirmar em outros indicadores, pode reforçar a expectativa de que o Fed não precise manter uma postura tão agressiva em relação aos juros.",
+    "is_stocks": true
   }
 ]
