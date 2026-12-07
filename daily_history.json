@@ -264,5 +264,84 @@
     "origem": "externa",
     "leitura_critica": "A expectativa pela decisão do FOMC sugere um foco em política monetária, o que pode influenciar os juros globais e, consequentemente, o mercado brasileiro. O recuo do dólar e a compra de ouro pela China são fatores que podem ser acompanhados em relação ao apetite a risco global.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796656549.8769765,
+    "titulo": "Tesouro Direto hoje: taxas dos prefixados sobem à espera do pacote fiscal",
+    "titulo_original": "Tesouro Direto hoje: taxas dos prefixados sobem à espera do pacote fiscal",
+    "fonte": "InvestNews",
+    "publicado": "07/12 10:01",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta nas taxas dos prefixados indica que o mercado precifica um risco maior ou uma expectativa de juros futuros mais elevados em decorrência do pacote fiscal. Se o pacote fiscal anunciado for mais restritivo do que o esperado, as taxas podem continuar subindo; se for mais brando, pode haver uma reversão dessa tendência.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796656558.1157198,
+    "titulo": "Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos",
+    "titulo_original": "Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 11:45",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A implementação de novas taxações e o ajuste fiscal podem impactar diretamente os resultados de empresas e a arrecadação governamental. Se as medidas forem eficazes em reduzir o déficit fiscal, isso pode melhorar a percepção de risco do país; caso contrário, pode gerar pressão sobre a dívida pública.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796656569.1089637,
+    "titulo": "Debêntures de telecom lideram alta dos prêmios de risco em 2026, diz estudo",
+    "titulo_original": "Debêntures de telecom lideram alta dos prêmios de risco em 2026, diz estudo",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 11:45",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento nos prêmios de risco das debêntures de telecom indica uma percepção de maior risco ou uma demanda por retornos mais elevados neste segmento. Se as condições de mercado continuarem a exigir prêmios maiores, isso pode encarecer o financiamento para projetos de infraestrutura de telecomunicações.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796656576.365347,
+    "titulo": "União Europeia flexibiliza regras sobre fusões para competir com EUA e China",
+    "titulo_original": "União Europeia flexibiliza regras sobre fusões para competir com EUA e China",
+    "fonte": "Folha Mercado",
+    "publicado": "07/12 11:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A flexibilização das regras de fusão na UE visa aumentar a competitividade de seus conglomerados. Se essa medida impulsionar a criação de empresas europeias de maior porte, isso pode intensificar a concorrência global em setores específicos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796656586.6766436,
+    "titulo": "Wall Street opera sem direção única; Nasdaq cai 1% com tombo de Tesla",
+    "titulo_original": "Wall Street opera sem direção única; Nasdaq cai 1% com tombo de Tesla",
+    "fonte": "Money Times",
+    "publicado": "07/12 11:56",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A volatilidade em Wall Street, com destaque para a queda da Tesla, pode refletir incertezas específicas da empresa ou um sentimento mais amplo de cautela no setor de tecnologia. Se a desvalorização da Tesla for um evento isolado, o mercado pode se recuperar rapidamente; caso contrário, pode indicar um ajuste mais amplo no setor.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796656586.6774642,
+    "titulo": "Nasdaq e S&P 500 caem com peso de ‘techs’; Nvidia recua mais de 7%",
+    "titulo_original": "Nasdaq e S&P 500 caem com peso de ‘techs’; Nvidia recua mais de 7%",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 11:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nos índices de tecnologia, com a Nvidia em evidência, pode indicar uma correção no setor ou preocupações com as próximas decisões do Federal Reserve. Se a decisão do Fed for mais dovish do que o esperado, pode haver uma recuperação no setor de tecnologia; se for mais hawkish, a pressão pode continuar.",
+    "is_stocks": true
   }
 ]
