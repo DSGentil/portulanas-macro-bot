@@ -184,5 +184,85 @@
     "origem": "ambas",
     "leitura_critica": "Os dados econômicos europeus e americanos de hoje, embora esperados, podem ter impacto limitado antes das decisões de juros do BCE e do Fed. Se as expectativas de inflação do consumidor nos EUA vierem significativamente acima do esperado, isso pode reforçar a postura mais hawkish do Fed. A ausência de surpresas nos dados europeus pode manter o BCE no caminho de um aperto monetário gradual.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796649341.608755,
+    "titulo": "Dólar hoje oscila perto da estabilidade com mercado à espera de nova proposta fiscal",
+    "titulo_original": "Dólar hoje oscila perto da estabilidade com mercado à espera de nova proposta fiscal - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "07/12 09:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A oscilação do dólar perto da estabilidade, aguardando uma nova proposta fiscal, demonstra a sensibilidade do câmbio a definições na política econômica do país. Se a nova proposta fiscal for apresentada e considerada positiva, pode haver valorização do real; se for vista como insuficiente, o dólar pode se desvalorizar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796649348.4742084,
+    "titulo": "Dólar no fim de 2026 segue em R$ 5,60, projeta Focus",
+    "titulo_original": "Dólar no fim de 2026 segue em R$ 5,60, projeta Focus - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "07/12 09:09",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A projeção do dólar em R$ 5,60 para o final de 2026, segundo a pesquisa Focus, oferece uma perspectiva de câmbio para o médio prazo. Se essa projeção se confirmar, pode indicar um cenário de relativa estabilidade cambial, impactando custos de importação e competitividade de exportações.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796649355.9190085,
+    "titulo": "Juros futuros se ajustam perto da estabilidade em espera de definição de equipe do governo",
+    "titulo_original": "Juros futuros se ajustam perto da estabilidade em espera de definição de equipe do governo",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 09:45",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A estabilidade dos juros futuros, enquanto o mercado aguarda definições da equipe econômica do governo, indica que as expectativas de política monetária estão em compasso de espera. Se a nova equipe econômica apresentar um plano fiscal claro e crível, isso pode influenciar a trajetória futura dos juros; caso contrário, a incerteza pode persistir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796649368.1041179,
+    "titulo": "BC do Japão deve elevar juros em dezembro mas está cauteloso com aumento consecutivo, dizem fontes",
+    "titulo_original": "BC do Japão deve elevar juros em dezembro mas está cauteloso com aumento consecutivo, dizem fontes",
+    "fonte": "Money Times",
+    "publicado": "07/12 09:42",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A expectativa de elevação de juros pelo Banco do Japão, embora com cautela para aumentos futuros, sinaliza uma mudança na política monetária global. Se o Banco do Japão de fato elevar os juros, isso pode influenciar o fluxo de capital e as expectativas para outras moedas, incluindo o dólar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796649383.0970457,
+    "titulo": "Casas Bahia pede financiamento de até R$ 1 bilhão para manter operações",
+    "titulo_original": "Casas Bahia pede financiamento de até R$ 1 bilhão para manter operações",
+    "fonte": "Folha Mercado",
+    "publicado": "07/12 08:39",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O pedido de financiamento de R$ 1 bilhão pelas Casas Bahia em recuperação judicial indica dificuldades financeiras significativas para a empresa. Se o financiamento for aprovado, pode prover liquidez para a continuidade das operações; caso contrário, pode agravar a situação da companhia e impactar o setor varejista.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796649383.097779,
+    "titulo": "Mercados europeus fecham: Dólar recua, mas ações encontram pouco conforto",
+    "titulo_original": "investingLive European markets wrap: Dollar retreats but equities find little comfort",
+    "fonte": "ForexLive",
+    "publicado": "07/12 09:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A expectativa pela decisão do FOMC sugere um foco em política monetária, o que pode influenciar os juros globais e, consequentemente, o mercado brasileiro. O recuo do dólar e a compra de ouro pela China são fatores que podem ser acompanhados em relação ao apetite a risco global.",
+    "is_stocks": true
   }
 ]
