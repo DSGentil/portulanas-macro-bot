@@ -614,5 +614,117 @@
     "origem": "externa",
     "leitura_critica": "A notícia trata da performance de uma ação específica de tecnologia. O adiamento da divulgação de resultados financeiros é o gatilho para a queda. Se os resultados divulgados posteriormente forem piores que o esperado, a ação pode continuar em trajetória de queda; se superarem as expectativas, pode haver uma recuperação.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796680849.9959438,
+    "titulo": "Pacote fiscal vai na direção certa e tributação de títulos isentos corrige ‘disfunção’, avalia IFI",
+    "titulo_original": "Pacote fiscal vai na direção certa e tributação de títulos isentos corrige ‘disfunção’, avalia IFI",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 18:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Se as medidas de despesa e receita forem implementadas conforme o planejado, a IFI projeta um déficit primário de aproximadamente 0,5% do PIB em 2026. Caso haja desvios significativos na execução, a trajetória da dívida pública pode ser comprometida, exigindo novas ações de ajuste.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796680854.555832,
+    "titulo": "Novo pacote fiscal prevê aumento de tributação de bancos e criação de contribuição para big techs",
+    "titulo_original": "Novo pacote fiscal prevê aumento de tributação de bancos e criação de contribuição para big techs",
+    "fonte": "Folha Mercado",
+    "publicado": "07/12 13:25",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento da tributação sobre bancos e big techs pode gerar reações desses setores, com potencial impacto nos custos e repasse para consumidores ou investidores. A efetividade dessas medidas na arrecadação e o impacto na competitividade das empresas serão pontos a serem observados.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796680859.1675708,
+    "titulo": "PIB do 3º trimestre e premissa de Selic do Safra para 2027",
+    "titulo_original": "PIB do 3º trimestre e premissa de Selic do Safra para 2027 - Safra",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "07/12 17:28",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A divulgação do PIB do terceiro trimestre fornecerá um panorama da saúde econômica do país, influenciando as expectativas sobre a trajetória futura da Selic. Se o PIB apresentar resultados abaixo do esperado, pode reforçar a visão de manutenção ou queda da taxa de juros em períodos futuros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796680863.7955961,
+    "titulo": "Juros futuros recuam, mas ficam distantes das mínimas com decepção sobre fiscal",
+    "titulo_original": "Juros futuros recuam, mas ficam distantes das mínimas com decepção sobre fiscal",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 17:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decepção do mercado com o pacote fiscal sugere que a percepção de risco fiscal permanece elevada, limitando a queda dos juros futuros. Se o governo não apresentar medidas mais robustas ou convincentes, a pressão sobre as taxas de juros de longo prazo pode persistir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796680869.1387649,
+    "titulo": "Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal?",
+    "titulo_original": "Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal? - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "07/12 18:23",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A reação negativa do Ibovespa ao pacote fiscal indica que o mercado pode ter interpretado as medidas como insuficientes ou com potencial impacto negativo para a economia. Se o governo apresentar mais detalhes ou ajustes que tranquilizem os investidores, o índice pode se recuperar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796680869.1398785,
+    "titulo": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic nesta Super Quarta",
+    "titulo_original": "Opções de Copom da B3 indicam 97% de chance de manutenção da Selic nesta Super Quarta - Bora Investir B3",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "07/12 17:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta probabilidade de manutenção da Selic indica que o mercado já precificou essa decisão, o que pode limitar reações bruscas após o anúncio. Qualquer surpresa na decisão, como um corte inesperado, teria um impacto significativo no mercado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796680869.1410208,
+    "titulo": "Ibovespa vai do céu ao inferno e cai 1% com novo pacote fiscal",
+    "titulo_original": "Ibovespa vai do céu ao inferno e cai 1% com novo pacote fiscal - Money Times",
+    "fonte": "Google News Acoes",
+    "publicado": "07/12 17:09",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A forte volatilidade do Ibovespa após o anúncio do pacote fiscal demonstra a sensibilidade do mercado a notícias sobre a política econômica. Se a comunicação do governo sobre as medidas não for clara ou se houver incertezas sobre a implementação, a pressão sobre o índice pode continuar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796680869.142014,
+    "titulo": "Ibovespa perde 9,5 mil pontos em cinco pregões e Magalu (MGLU3) despenca 12,8%",
+    "titulo_original": "Ibovespa perde 9,5 mil pontos em cinco pregões e Magalu (MGLU3) despenca 12,8% - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Acoes",
+    "publicado": "07/12 18:45",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A expressiva queda do Ibovespa e da ação da Magalu sugere que fatores macroeconômicos ou específicos da empresa estão impactando negativamente o mercado. Se a desvalorização for generalizada, pode indicar um cenário de aversão ao risco no mercado brasileiro.",
+    "is_stocks": true
   }
 ]
