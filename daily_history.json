@@ -115,5 +115,74 @@
     "origem": "domestica",
     "leitura_critica": "A análise do desempenho da bolsa em um período específico, mesmo com juros altos, sugere que outros fatores podem ter impulsionado o mercado. Se a política de juros se mantiver restritiva, a sustentabilidade dessa alta pode ser questionada. Uma eventual queda nos juros, contudo, poderia reforçar o cenário positivo para a renda variável.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796643048.5168548,
+    "titulo": "Semana começa com previsão de Selic mantida em 13,75% - SBT News",
+    "titulo_original": "Semana começa com previsão de Selic mantida em 13,75% - SBT News",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "07/12 06:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A previsão de manutenção da Selic em 13,75% sugere que o Banco Central pode estar aguardando mais dados para avaliar a trajetória da inflação e da atividade econômica. Se a próxima decisão do Copom indicar uma mudança de tom, isso pode sinalizar um ajuste na política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796643054.710143,
+    "titulo": "Petróleo sobe com novos ataques que geram preocupações sobre abastecimento no Oriente Médio - Valor Econômico",
+    "titulo_original": "Petróleo sobe com novos ataques que geram preocupações sobre abastecimento no Oriente Médio - Valor Econômico",
+    "fonte": "Google News Commodities",
+    "publicado": "07/12 08:16",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O aumento do preço do petróleo, impulsionado por ataques no Oriente Médio, eleva o risco de interrupções no fornecimento. Se a escalada de tensões na região persistir, isso pode levar a um aumento sustentado nos preços do petróleo e impactar a inflação global.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796643060.1688166,
+    "titulo": "PIB da zona do euro sobe 0,4% no 3° trimestre, em linha com o esperado",
+    "titulo_original": "PIB da zona do euro sobe 0,4% no 3° trimestre, em linha com o esperado",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 08:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O resultado em linha com o esperado para o PIB da zona do euro sugere estabilidade econômica, mas a contribuição dos estoques para o crescimento pode indicar uma demanda final menos robusta. Se os dados de estoques se normalizarem, o crescimento futuro pode ser mais moderado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796643065.0941951,
+    "titulo": "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
+    "titulo_original": "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
+    "fonte": "ForexLive",
+    "publicado": "07/12 07:16",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "Embora o PIB da zona do euro tenha se mantido estável, a leitura detalhada sugere que a economia pode não estar tão forte quanto o número principal indica, com a Irlanda sendo um destaque isolado. Se a demanda doméstica subjacente não acelerar, o Banco Central Europeu pode ter poucas razões para otimismo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796643070.920412,
+    "titulo": "What are the main events for today?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "07/12 04:34",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Os dados econômicos europeus e americanos de hoje, embora esperados, podem ter impacto limitado antes das decisões de juros do BCE e do Fed. Se as expectativas de inflação do consumidor nos EUA vierem significativamente acima do esperado, isso pode reforçar a postura mais hawkish do Fed. A ausência de surpresas nos dados europeus pode manter o BCE no caminho de um aperto monetário gradual.",
+    "is_stocks": true
   }
 ]
