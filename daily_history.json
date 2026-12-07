@@ -343,5 +343,102 @@
     "origem": "externa",
     "leitura_critica": "A queda nos índices de tecnologia, com a Nvidia em evidência, pode indicar uma correção no setor ou preocupações com as próximas decisões do Federal Reserve. Se a decisão do Fed for mais dovish do que o esperado, pode haver uma recuperação no setor de tecnologia; se for mais hawkish, a pressão pode continuar.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796661951.658922,
+    "titulo": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
+    "titulo_original": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
+    "fonte": "Folha Mercado",
+    "publicado": "07/12 08:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento da previsão de inflação e a redução da expectativa para o PIB indicam um cenário econômico desafiador. Se a inflação continuar em trajetória ascendente, isso pode forçar o Banco Central a manter uma política monetária mais restritiva, o que, por sua vez, pode frear ainda mais o crescimento econômico.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796661957.8695648,
+    "titulo": "Liquidação da BMP afeta 105 operações de CRI, CRA e debêntures que somam R$ 8,1 bilhões",
+    "titulo_original": "Liquidação da BMP afeta 105 operações de CRI, CRA e debêntures que somam R$ 8,1 bilhões",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 13:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A extensão do impacto da liquidação da BMP em operações de crédito privado pode gerar incertezas no mercado de securitização. Se as securitizadoras conseguirem mitigar os riscos de forma eficiente, o efeito pode ser pontual; caso contrário, pode haver um aumento na aversão a esse tipo de ativo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796661963.998338,
+    "titulo": "Anatel levanta conflito de atribuições entre agências reguladoras e Cade, no PL das Big Techs",
+    "titulo_original": "Anatel levanta conflito de atribuições entre agências reguladoras e Cade, no PL das Big Techs",
+    "fonte": "Valor Economico",
+    "publicado": "07/12 13:31",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A discussão sobre conflitos de atribuições no PL das Big Techs indica a complexidade da regulação de mercados digitais. Se o projeto de lei não for aprimorado para resolver essas divergências, isso pode gerar insegurança jurídica e dificultar a implementação de novas regras para o setor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796661972.663148,
+    "titulo": "Risco fiscal: ‘o apetite arrecadatório do governo é gigantesco’, diz sócio da Radar Investimentos",
+    "titulo_original": "Risco fiscal: ‘o apetite arrecadatório do governo é gigantesco’, diz sócio da Radar Investimentos",
+    "fonte": "Money Times",
+    "publicado": "07/12 13:21",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração sobre o \"apetite arrecadatório\" do governo sugere que o novo pacote fiscal pode vir com foco em aumento de receitas. Se as medidas propostas forem excessivamente arrecadatórias, isso pode impactar a atividade econômica e a rentabilidade das empresas, gerando preocupação no mercado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796661981.59908,
+    "titulo": "Economistas preveem duas altas consecutivas de juros pelo Fed",
+    "titulo_original": "Economistas preveem duas altas consecutivas de juros pelo Fed",
+    "fonte": "Folha Mercado",
+    "publicado": "07/12 11:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A previsão de duas altas consecutivas de juros pelo Fed reforça a postura contracionista da política monetária americana. Se essas elevações se confirmarem, o custo do dinheiro tende a aumentar globalmente, o que pode pressionar ativos de risco e demandar uma reavaliação das estratégias de investimento.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796661981.5999737,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe à espera de anúncio de medidas fiscais",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe à espera de anúncio de medidas fiscais - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "07/12 11:22",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta do Ibovespa, impulsionada pela expectativa de medidas fiscais, indica que o mercado está precificando um cenário de melhora nas contas públicas. Se as medidas anunciadas forem consideradas positivas e críveis, isso pode sustentar a valorização da bolsa; caso contrário, pode haver uma reversão do movimento.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796661981.6011674,
+    "titulo": "Ibovespa inicia estável à espera de segundo pacote de ajuste fiscal do governo",
+    "titulo_original": "Ibovespa inicia estável à espera de segundo pacote de ajuste fiscal do governo - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "07/12 10:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A estabilidade do Ibovespa reflete a expectativa do mercado em relação ao segundo pacote de ajuste fiscal. Se as medidas propostas forem claras e eficazes na redução do déficit, isso pode impulsionar a bolsa; caso contrário, a incerteza pode prevalecer, limitando a valorização.",
+    "is_stocks": true
   }
 ]
