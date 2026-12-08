@@ -1,84 +1,5 @@
 [
   {
-    "_timestamp": 1796656549.8769765,
-    "titulo": "Tesouro Direto hoje: taxas dos prefixados sobem à espera do pacote fiscal",
-    "titulo_original": "Tesouro Direto hoje: taxas dos prefixados sobem à espera do pacote fiscal",
-    "fonte": "InvestNews",
-    "publicado": "07/12 10:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta nas taxas dos prefixados indica que o mercado precifica um risco maior ou uma expectativa de juros futuros mais elevados em decorrência do pacote fiscal. Se o pacote fiscal anunciado for mais restritivo do que o esperado, as taxas podem continuar subindo; se for mais brando, pode haver uma reversão dessa tendência.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796656558.1157198,
-    "titulo": "Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos",
-    "titulo_original": "Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos",
-    "fonte": "Valor Economico",
-    "publicado": "07/12 11:45",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A implementação de novas taxações e o ajuste fiscal podem impactar diretamente os resultados de empresas e a arrecadação governamental. Se as medidas forem eficazes em reduzir o déficit fiscal, isso pode melhorar a percepção de risco do país; caso contrário, pode gerar pressão sobre a dívida pública.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796656569.1089637,
-    "titulo": "Debêntures de telecom lideram alta dos prêmios de risco em 2026, diz estudo",
-    "titulo_original": "Debêntures de telecom lideram alta dos prêmios de risco em 2026, diz estudo",
-    "fonte": "Valor Economico",
-    "publicado": "07/12 11:45",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento nos prêmios de risco das debêntures de telecom indica uma percepção de maior risco ou uma demanda por retornos mais elevados neste segmento. Se as condições de mercado continuarem a exigir prêmios maiores, isso pode encarecer o financiamento para projetos de infraestrutura de telecomunicações.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796656576.365347,
-    "titulo": "União Europeia flexibiliza regras sobre fusões para competir com EUA e China",
-    "titulo_original": "União Europeia flexibiliza regras sobre fusões para competir com EUA e China",
-    "fonte": "Folha Mercado",
-    "publicado": "07/12 11:10",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A flexibilização das regras de fusão na UE visa aumentar a competitividade de seus conglomerados. Se essa medida impulsionar a criação de empresas europeias de maior porte, isso pode intensificar a concorrência global em setores específicos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796656586.6766436,
-    "titulo": "Wall Street opera sem direção única; Nasdaq cai 1% com tombo de Tesla",
-    "titulo_original": "Wall Street opera sem direção única; Nasdaq cai 1% com tombo de Tesla",
-    "fonte": "Money Times",
-    "publicado": "07/12 11:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A volatilidade em Wall Street, com destaque para a queda da Tesla, pode refletir incertezas específicas da empresa ou um sentimento mais amplo de cautela no setor de tecnologia. Se a desvalorização da Tesla for um evento isolado, o mercado pode se recuperar rapidamente; caso contrário, pode indicar um ajuste mais amplo no setor.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796656586.6774642,
-    "titulo": "Nasdaq e S&P 500 caem com peso de ‘techs’; Nvidia recua mais de 7%",
-    "titulo_original": "Nasdaq e S&P 500 caem com peso de ‘techs’; Nvidia recua mais de 7%",
-    "fonte": "Valor Economico",
-    "publicado": "07/12 11:53",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A queda nos índices de tecnologia, com a Nvidia em evidência, pode indicar uma correção no setor ou preocupações com as próximas decisões do Federal Reserve. Se a decisão do Fed for mais dovish do que o esperado, pode haver uma recuperação no setor de tecnologia; se for mais hawkish, a pressão pode continuar.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796661951.658922,
     "titulo": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
     "titulo_original": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
@@ -1044,6 +965,102 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "Projeções de mercado como a da XP oferecem uma perspectiva sobre o desempenho futuro da Bolsa. Se os fatores que sustentam essa projeção se concretizarem, o Ibovespa pode atingir o patamar; se houver eventos adversos, a cautela pode se justificar e o índice pode ficar aquém do esperado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796767251.7802243,
+    "titulo": "Parlamentares querem reduzir corte de emendas de 30% para 20% em novo pacote de ajuste fiscal",
+    "titulo_original": "Parlamentares querem reduzir corte de emendas de 30% para 20% em novo pacote de ajuste fiscal",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 18:49",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Se a negociação for bem-sucedida e o corte for de 20%, a economia fiscal será menor do que o inicialmente previsto de R$ 17,2 bilhões. Caso o Congresso também consiga incluir o Poder Judiciário e o Sistema S na limitação global de despesas, o ajuste fiscal pode ter um escopo mais amplo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796767257.0148787,
+    "titulo": "Governo está 'chegando a entendimentos comuns' com relator da CBS, diz Durigan",
+    "titulo_original": "Governo está 'chegando a entendimentos comuns' com relator da CBS, diz Durigan",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 18:37",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração do Ministro Durigan sugere progresso na negociação da CBS, mas a votação ainda depende do esclarecimento de dúvidas. Se os entendimentos forem consolidados, a aprovação da CBS pode avançar; caso contrário, o processo pode se prolongar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796767262.2559888,
+    "titulo": "Bancada do agro chama pacote de Lula de 'tarifaço fiscal' e tenta mobilizar oposição",
+    "titulo_original": "Bancada do agro chama pacote de Lula de 'tarifaço fiscal' e tenta mobilizar oposição",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 17:09",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A oposição à proposta fiscal pelo setor do agronegócio indica um potencial embate político no Congresso. Se a mobilização for eficaz, a aprovação do pacote fiscal pode enfrentar dificuldades ou sofrer alterações significativas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796767267.6200533,
+    "titulo": "Comprar ou vender bolsa em 2027? XP diz o que fazer e elege as ações favoritas de cada setor",
+    "titulo_original": "Comprar ou vender bolsa em 2027? XP diz o que fazer e elege as ações favoritas de cada setor",
+    "fonte": "Money Times",
+    "publicado": "08/12 18:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A recomendação de cautela da XP para a bolsa em 2027, baseada em projeções macroeconômicas desfavoráveis, sugere um cenário de baixa rentabilidade para renda variável. Se as condições econômicas melhorarem mais rápido que o esperado, a recomendação pode ser revista.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796767274.0729473,
+    "titulo": "Bolsas de NY sobem com recuperação em ‘techs’, um dia antes da decisão do Fed",
+    "titulo_original": "Bolsas de NY sobem com recuperação em ‘techs’, um dia antes da decisão do Fed",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 18:16",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A recuperação do setor de tecnologia impulsionou as bolsas de Nova York, mas a expectativa em relação à decisão do Fed adiciona um elemento de incerteza. Se o Fed sinalizar um tom mais 'hawkish' (duro) sobre juros, o setor de tecnologia pode sofrer nova pressão de baixa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796767274.075444,
+    "titulo": "Bolsas de Nova York fecham em alta com alívio no setor de tecnologia e à espera do Fed",
+    "titulo_original": "Bolsas de Nova York fecham em alta com alívio no setor de tecnologia e à espera do Fed",
+    "fonte": "Money Times",
+    "publicado": "08/12 18:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A alta das bolsas de Nova York sugere um otimismo temporário no mercado de tecnologia. A expectativa pela decisão do Fed pode gerar volatilidade nos próximos dias, dependendo do tom adotado pela instituição.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796767274.0778356,
+    "titulo": "FT: Contrabandistas chineses desviam rota de chips de IA pela Europa",
+    "titulo_original": "FT: Contrabandistas chineses desviam rota de chips de IA pela Europa",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 18:22",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A mudança de rota para o contrabando de chips de IA pela Europa indica uma adaptação dos contrabandistas às restrições impostas pelos EUA. Se essa nova rota se consolidar, pode haver um impacto na disponibilidade e no controle de componentes de alta tecnologia.",
     "is_stocks": true
   }
 ]
