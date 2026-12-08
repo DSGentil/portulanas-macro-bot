@@ -923,5 +923,102 @@
     "origem": "externa",
     "leitura_critica": "A expectativa pela decisão do FOMC sugere um período de cautela nos mercados globais. Se a decisão for mais dovish do que o esperado, pode impulsionar ativos de risco; se for mais hawkish, pode gerar pressão de venda. A performance das criptomoedas, embora mencionada, não é diretamente ligada a um canal específico nesta notícia.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796742944.1409593,
+    "titulo": "Aneel aprova regras para cobrança de encargo sobre subsídios que extrapolarem teto da CDE",
+    "titulo_original": "Aneel aprova regras para cobrança de encargo sobre subsídios que extrapolarem teto da CDE",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 11:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação das regras para o Encargo Complementar de Recursos (ECR) visa a contenção de gastos com subsídios, o que pode impactar o custo da energia para determinados setores. Se a implementação em 2027 seguir o planejado, pode haver um alívio na conta de luz para alguns consumidores, mas a redução proporcional dos subsídios pode afetar a viabilidade de projetos específicos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796742952.2021298,
+    "titulo": "PT reivindica relatoria do ajuste na Câmara, em 'recado ao mercado' sobre responsabilidade fiscal",
+    "titulo_original": "PT reivindica relatoria do ajuste na Câmara, em 'recado ao mercado' sobre responsabilidade fiscal",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 11:57",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A reivindicação do PT pela relatoria do ajuste fiscal pode indicar uma tentativa de influenciar a condução das políticas fiscais. Se o partido conseguir protagonismo, isso pode resultar em um ajuste fiscal com características diferentes das propostas iniciais, com potenciais impactos na percepção de risco fiscal do país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796742957.352703,
+    "titulo": "Dólar sobe a R$ 5,74 com exterior e frustração com pacote fiscal - Valor Econômico",
+    "titulo_original": "Dólar sobe a R$ 5,74 com exterior e frustração com pacote fiscal - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "08/12 09:34",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A valorização do dólar reflete tanto fatores externos quanto a insatisfação doméstica com o pacote fiscal. Se a percepção de risco fiscal não melhorar, a pressão sobre o câmbio pode persistir, impactando a inflação e o custo de dívida externa.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796742962.5611315,
+    "titulo": "Balança Comercial do Canadá (em $) para Outubro +4.55B vs. estimativa de +4.95B",
+    "titulo_original": "Canada Trade Balance ($C) for October +4.55B vs +4.95B estimate",
+    "fonte": "ForexLive",
+    "publicado": "08/12 10:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O resultado da balança comercial canadense veio ligeiramente abaixo das expectativas, indicando uma desaceleração nas exportações. Se a tendência de queda nas exportações persistir, isso pode sinalizar uma menor demanda externa por produtos canadenses, com potenciais reflexos na atividade econômica do país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796742968.518522,
+    "titulo": "Dólar salta 1,7% e vai a R$ 5,79 depois de ajuste que ‘não convence’ e antes de decisões sobre juros",
+    "titulo_original": "Dólar salta 1,7% e vai a R$ 5,79 depois de ajuste que ‘não convence’ e antes de decisões sobre juros",
+    "fonte": "InvestNews",
+    "publicado": "08/12 11:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A forte alta do dólar e a queda do Ibovespa indicam uma desconfiança do mercado em relação à eficácia do pacote fiscal recém-anunciado e às futuras decisões de política monetária. Se as próximas decisões de juros não trouxerem alívio, a pressão sobre o câmbio pode se manter, afetando a inflação e o custo de importação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796742968.5201905,
+    "titulo": "Ibovespa cai pelo 6º dia seguido e dólar dispara 1,60% antes da Superquarta - Exame",
+    "titulo_original": "Ibovespa cai pelo 6º dia seguido e dólar dispara 1,60% antes da Superquarta - Exame",
+    "fonte": "Google News Acoes",
+    "publicado": "08/12 10:57",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A sequência de quedas do Ibovespa e a forte alta do dólar indicam um cenário de aversão ao risco no mercado brasileiro, possivelmente antecipando decisões de juros que podem não ser favoráveis. Se a 'Superquarta' trouxer um sinal mais duro do Banco Central, a pressão sobre os ativos de risco pode se intensificar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796742968.521722,
+    "titulo": "Bolsas em NY sobem com impulso de recuperação no setor de tecnologia",
+    "titulo_original": "Bolsas em NY sobem com impulso de recuperação no setor de tecnologia",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 11:51",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recuperação do setor de tecnologia nas bolsas de Nova York sugere um otimismo cauteloso dos investidores em relação a esse segmento. Se essa tendência se mantiver, pode haver um fluxo de capital para empresas de tecnologia, especialmente aquelas focadas em inteligência artificial, mas a volatilidade do mercado ainda é um fator a ser observado.",
+    "is_stocks": true
   }
 ]
