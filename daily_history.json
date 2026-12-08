@@ -1020,5 +1020,88 @@
     "origem": "externa",
     "leitura_critica": "A recuperação do setor de tecnologia nas bolsas de Nova York sugere um otimismo cauteloso dos investidores em relação a esse segmento. Se essa tendência se mantiver, pode haver um fluxo de capital para empresas de tecnologia, especialmente aquelas focadas em inteligência artificial, mas a volatilidade do mercado ainda é um fator a ser observado.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796748353.9785652,
+    "titulo": "Braga diz que corte em emendas deve dificultar aprovação do pacote de ajuste fiscal",
+    "titulo_original": "Braga diz que corte em emendas deve dificultar aprovação do pacote de ajuste fiscal",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 13:35",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração do senador indica um obstáculo político para a aprovação do pacote fiscal. Se o corte de emendas for mantido, a negociação com o Congresso pode se tornar mais complexa, impactando o cronograma e a forma final do ajuste fiscal. A aprovação do pacote é crucial para a percepção de risco fiscal no país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796748360.752134,
+    "titulo": "Taxas de juros avançam com dólar em meio à preocupação fiscal",
+    "titulo_original": "Taxas de juros avançam com dólar em meio à preocupação fiscal - CNN Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "08/12 11:14",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta das taxas de juros e do dólar em conjunto com a preocupação fiscal indica um ambiente de maior aversão ao risco no Brasil. Se a percepção de risco fiscal se intensificar, isso pode pressionar ainda mais as taxas de juros e o câmbio. A resolução das questões fiscais é fundamental para a estabilização desses indicadores.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796748367.560118,
+    "titulo": "Governo Lula propôs trava mais dura para gastos após cobrança do Congresso por sacrifício maior",
+    "titulo_original": "Governo Lula propôs trava mais dura para gastos após cobrança do Congresso por sacrifício maior",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 12:14",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia indica uma mudança na política fiscal do governo, com uma regra de gastos mais restritiva. Se essa nova trava for efetivamente implementada e fiscalizada, pode contribuir para a consolidação fiscal do país. A aprovação e o cumprimento dessa medida são importantes para a percepção de responsabilidade fiscal e podem influenciar a confiança dos investidores.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796748374.2214236,
+    "titulo": "Big techs entram no radar fiscal do governo Lula; entenda o que está em jogo",
+    "titulo_original": "Big techs entram no radar fiscal do governo Lula; entenda o que está em jogo",
+    "fonte": "Money Times",
+    "publicado": "08/12 12:59",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A proposta de taxar big techs representa uma nova frente de arrecadação fiscal para o governo. Se aprovada, pode impactar a rentabilidade dessas empresas no Brasil e gerar um fluxo de receita significativo. A medida pode ser vista como um passo em direção a uma tributação mais abrangente sobre serviços digitais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796748385.7721705,
+    "titulo": "União Europeia impõe regras mais rígidas de concorrência à Amazon e Microsoft",
+    "titulo_original": "União Europeia impõe regras mais rígidas de concorrência à Amazon e Microsoft",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 12:49",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A União Europeia impôs regras mais rigorosas de concorrência a Amazon e Microsoft, visando reduzir sua posição dominante em serviços de nuvem. Se essas regras forem efetivamente aplicadas e resultarem em mudanças significativas nas operações das empresas, isso pode influenciar o cenário competitivo global de tecnologia. A decisão pode ser um precedente para outras regulações em mercados digitais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796748385.7739475,
+    "titulo": "Prefeito de NY propõe US$ 8 bilhões em impostos sobre ricos e Wall Street",
+    "titulo_original": "Prefeito de NY propõe US$ 8 bilhões em impostos sobre ricos e Wall Street",
+    "fonte": "InvestNews",
+    "publicado": "08/12 13:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A proposta de aumento de impostos em Nova York pode impactar o setor financeiro e investidores de alta renda. Se aprovada, pode levar a uma realocação de investimentos ou a uma maior pressão fiscal sobre determinados grupos. A decisão final do Legislativo estadual e da governadora determinará o alcance e o impacto dessa medida.",
+    "is_stocks": true
   }
 ]
