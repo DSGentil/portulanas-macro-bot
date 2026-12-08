@@ -1,191 +1,5 @@
 [
   {
-    "_timestamp": 1796641256.2858694,
-    "titulo": "Construtoras freiam lançamentos de imóveis para 2027 com juros altos, câmbio e falta de mão de obra",
-    "titulo_original": "Construtoras freiam lançamentos de imóveis para 2027 com juros altos, câmbio e falta de mão de obra",
-    "fonte": "Folha Mercado",
-    "publicado": "06/12 23:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A desaceleração projetada na construção civil, impulsionada por juros altos e outros fatores, sugere um cenário de menor atividade econômica. Se o Banco Central mantiver a política monetária restritiva, a pressão sobre o setor imobiliário e o consumo tende a continuar. Uma eventual queda nos juros, contudo, poderia reverter essa tendência.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796641261.272006,
-    "titulo": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
-    "titulo_original": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
-    "fonte": "Folha Mercado",
-    "publicado": "06/12 19:22",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A sinalização de que a PEC de ajuste fiscal não é a medida final e a preparação de um conselho fiscal indicam uma busca contínua por controle das contas públicas. Se as próximas medidas forem percebidas como eficazes para a redução da dívida, isso pode melhorar a confiança fiscal e reduzir a percepção de risco do país.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796641266.3000264,
-    "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
-    "titulo_original": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana - Money Times",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "06/12 11:45",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "As decisões do Copom e do Fed, juntamente com o dado de IPCA, são cruciais para definir os próximos passos da política monetária. Se o IPCA vier acima do esperado, o Copom e o Fed podem sinalizar uma postura mais dura, mantendo ou elevando juros. Caso contrário, a expectativa de cortes pode ganhar força.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796641271.247281,
-    "titulo": "Alta do dólar testa apetite de investidor por emergentes",
-    "titulo_original": "Alta do dólar testa apetite de investidor por emergentes - InvestNews",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "06/12 15:36",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "Se a alta do dólar persistir, isso pode levar a uma saída de capital de mercados emergentes, pressionando moedas locais e ativos de risco. Caso haja uma reversão na tendência de valorização do dólar, o apetite por emergentes pode ser reestabelecido.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796641280.3654072,
-    "titulo": "Ibovespa B3 recua e fecha semana com -3,56%, à espera do pacote fiscal; dólar vai a R$ 5,70",
-    "titulo_original": "Ibovespa B3 recua e fecha semana com -3,56%, à espera do pacote fiscal; dólar vai a R$ 5,70 - Bora Investir",
-    "fonte": "Google News Acoes",
-    "publicado": "04/12 18:42",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria",
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A expectativa em torno do pacote fiscal é um fator chave para a direção futura do mercado. Se o pacote for considerado positivo e capaz de melhorar a percepção de risco fiscal, o dólar pode ceder e a bolsa se recuperar. Caso contrário, a pressão sobre o câmbio e a renda variável pode se intensificar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796641280.3660598,
-    "titulo": "Gastos de Natal no Reino Unido vistos como estáveis em £22,7 bilhões, com contratações enfraquecendo pelo segundo mês",
-    "titulo_original": "UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month",
-    "fonte": "ForexLive",
-    "publicado": "06/12 21:45",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Se os dados de inflação subsequentes confirmarem essa tendência de desaceleração, o Banco da Inglaterra poderá ter mais espaço para considerar cortes nas taxas de juros. Caso contrário, a pressão sobre os orçamentos domésticos, exacerbada por possíveis aumentos nos preços de energia, pode complicar o quadro inflacionário.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796641280.3666224,
-    "titulo": "B3 e Fazenda iniciam estudos para mercado regulado de carbono",
-    "titulo_original": "B3 e Fazenda iniciam estudos para mercado regulado de carbono - Agência Brasil",
-    "fonte": "Google News Acoes",
-    "publicado": "04/12 18:49",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O início de estudos para um mercado regulado de carbono pode indicar futuras decisões regulatórias com impacto em setores específicos da economia. Se esses estudos evoluírem para uma proposta concreta e aprovada, isso poderá afetar custos e investimentos em empresas com alta emissão de carbono.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796641280.3671982,
-    "titulo": "Bolsa subiu no Lula 3, com pequenas sufocadas",
-    "titulo_original": "Bolsa subiu no Lula 3, com pequenas sufocadas",
-    "fonte": "Folha Mercado",
-    "publicado": "06/12 23:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A análise do desempenho da bolsa em um período específico, mesmo com juros altos, sugere que outros fatores podem ter impulsionado o mercado. Se a política de juros se mantiver restritiva, a sustentabilidade dessa alta pode ser questionada. Uma eventual queda nos juros, contudo, poderia reforçar o cenário positivo para a renda variável.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796643048.5168548,
-    "titulo": "Semana começa com previsão de Selic mantida em 13,75% - SBT News",
-    "titulo_original": "Semana começa com previsão de Selic mantida em 13,75% - SBT News",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "07/12 06:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A previsão de manutenção da Selic em 13,75% sugere que o Banco Central pode estar aguardando mais dados para avaliar a trajetória da inflação e da atividade econômica. Se a próxima decisão do Copom indicar uma mudança de tom, isso pode sinalizar um ajuste na política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796643054.710143,
-    "titulo": "Petróleo sobe com novos ataques que geram preocupações sobre abastecimento no Oriente Médio - Valor Econômico",
-    "titulo_original": "Petróleo sobe com novos ataques que geram preocupações sobre abastecimento no Oriente Médio - Valor Econômico",
-    "fonte": "Google News Commodities",
-    "publicado": "07/12 08:16",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O aumento do preço do petróleo, impulsionado por ataques no Oriente Médio, eleva o risco de interrupções no fornecimento. Se a escalada de tensões na região persistir, isso pode levar a um aumento sustentado nos preços do petróleo e impactar a inflação global.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796643060.1688166,
-    "titulo": "PIB da zona do euro sobe 0,4% no 3° trimestre, em linha com o esperado",
-    "titulo_original": "PIB da zona do euro sobe 0,4% no 3° trimestre, em linha com o esperado",
-    "fonte": "Valor Economico",
-    "publicado": "07/12 08:18",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O resultado em linha com o esperado para o PIB da zona do euro sugere estabilidade econômica, mas a contribuição dos estoques para o crescimento pode indicar uma demanda final menos robusta. Se os dados de estoques se normalizarem, o crescimento futuro pode ser mais moderado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796643065.0941951,
-    "titulo": "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
-    "titulo_original": "Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
-    "fonte": "ForexLive",
-    "publicado": "07/12 07:16",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Embora o PIB da zona do euro tenha se mantido estável, a leitura detalhada sugere que a economia pode não estar tão forte quanto o número principal indica, com a Irlanda sendo um destaque isolado. Se a demanda doméstica subjacente não acelerar, o Banco Central Europeu pode ter poucas razões para otimismo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796643070.920412,
-    "titulo": "What are the main events for today?",
-    "titulo_original": "What are the main events for today?",
-    "fonte": "ForexLive",
-    "publicado": "07/12 04:34",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "Os dados econômicos europeus e americanos de hoje, embora esperados, podem ter impacto limitado antes das decisões de juros do BCE e do Fed. Se as expectativas de inflação do consumidor nos EUA vierem significativamente acima do esperado, isso pode reforçar a postura mais hawkish do Fed. A ausência de surpresas nos dados europeus pode manter o BCE no caminho de um aperto monetário gradual.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796649341.608755,
     "titulo": "Dólar hoje oscila perto da estabilidade com mercado à espera de nova proposta fiscal",
     "titulo_original": "Dólar hoje oscila perto da estabilidade com mercado à espera de nova proposta fiscal - InfoMoney",
@@ -1102,6 +916,105 @@
     ],
     "origem": "externa",
     "leitura_critica": "A proposta de aumento de impostos em Nova York pode impactar o setor financeiro e investidores de alta renda. Se aprovada, pode levar a uma realocação de investimentos ou a uma maior pressão fiscal sobre determinados grupos. A decisão final do Legislativo estadual e da governadora determinará o alcance e o impacto dessa medida.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796754649.8339236,
+    "titulo": "Copom inicia última reunião de 2026 com Selic em 13,75% no radar. Inflação e dólar dificultam cortes de juros - ADVFN",
+    "titulo_original": "Copom inicia última reunião de 2026 com Selic em 13,75% no radar. Inflação e dólar dificultam cortes de juros - ADVFN",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "08/12 14:54",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A manutenção da Selic em patamares elevados, influenciada pela inflação e pelo câmbio, sugere um cenário de juros restritivos por mais tempo. Se os próximos dados de inflação vierem em desaceleração consistente, o Copom poderá sinalizar cortes futuros; caso contrário, a taxa pode permanecer estável por mais tempo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796754655.1935837,
+    "titulo": "Começa primeira etapa da reunião do Copom, de análise de conjuntura - UOL Economia",
+    "titulo_original": "Começa primeira etapa da reunião do Copom, de análise de conjuntura - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "08/12 10:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O início da reunião do Copom marca o início do processo decisório sobre a taxa de juros. A análise de conjuntura definirá os próximos passos da política monetária. Se os dados econômicos apresentados indicarem persistência inflacionária, a decisão tende a ser pela manutenção da Selic; se houver sinais de desaceleração, pode haver espaço para cortes.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796754660.5835156,
+    "titulo": "Copom começa reunião e deve manter Selic em 13,75%; decisão sai na quarta (9) - A Crítica de Campo Grande",
+    "titulo_original": "Copom começa reunião e deve manter Selic em 13,75%; decisão sai na quarta (9) - A Crítica de Campo Grande",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "08/12 13:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A expectativa de manutenção da Selic em 13,75% indica que o Copom pode estar priorizando o controle inflacionário. Se a decisão final confirmar essa manutenção, o cenário de juros altos se prolonga; se houver alguma surpresa com corte, isso pode indicar uma mudança na percepção de risco inflacionário.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796754667.1583002,
+    "titulo": "Quase 70% das empresas industriais preveem aumentar preços nos próximos 3 meses, aponta CNI",
+    "titulo_original": "Quase 70% das empresas industriais preveem aumentar preços nos próximos 3 meses, aponta CNI",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 14:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A expectativa generalizada de aumento de preços pelas empresas industriais sugere uma pressão inflacionária futura. Se essa tendência se confirmar e os repasses de custos forem mais fortes do que o esperado, o Banco Central pode ter que manter uma postura mais restritiva nos juros. Caso as empresas consigam absorver custos sem repassar integralmente, a pressão inflacionária pode ser menor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796754674.5680382,
+    "titulo": "PEC ficou confusa e não se sabe se o limite de 1,8% é para valer, diz Mansueto",
+    "titulo_original": "PEC ficou confusa e não se sabe se o limite de 1,8% é para valer, diz Mansueto",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 14:55",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A falta de clareza na PEC pode gerar ceticismo no mercado quanto à sustentabilidade fiscal. Se o governo não conseguir detalhar e aprovar regras claras para o controle da despesa, a aversão ao risco pode se intensificar. Caso a PEC seja revisada para incluir um limite mais explícito e crível, isso poderia sinalizar um compromisso maior com o ajuste fiscal.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796754674.5694504,
+    "titulo": "Pacote fiscal frustra mercado e amplia aversão ao risco; por quê?",
+    "titulo_original": "Pacote fiscal frustra mercado e amplia aversão ao risco; por quê?",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 14:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A frustração do mercado com o pacote fiscal pode levar a um aumento do prêmio de risco e pressionar taxas de juros de longo prazo. Se o Congresso aprovar o texto com desidratações significativas, a percepção de risco fiscal pode aumentar ainda mais; caso contrário, uma aprovação mais robusta poderia mitigar essa aversão.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796754674.570752,
+    "titulo": "Crise política na França e expectativa por juros pressionam bolsas europeias; Stoxx 600 cai",
+    "titulo_original": "Crise política na França e expectativa por juros pressionam bolsas europeias; Stoxx 600 cai",
+    "fonte": "Money Times",
+    "publicado": "08/12 14:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A instabilidade política na França e a perspectiva de juros mais altos na Europa podem afetar o apetite global por risco. Se o BCE sinalizar um ciclo de aperto monetário mais longo, isso pode pressionar ainda mais os mercados de ações globais; uma resolução rápida da crise política francesa poderia aliviar essa pressão.",
     "is_stocks": true
   }
 ]
