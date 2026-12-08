@@ -1,85 +1,5 @@
 [
   {
-    "_timestamp": 1796649341.608755,
-    "titulo": "Dólar hoje oscila perto da estabilidade com mercado à espera de nova proposta fiscal",
-    "titulo_original": "Dólar hoje oscila perto da estabilidade com mercado à espera de nova proposta fiscal - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "07/12 09:27",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A oscilação do dólar perto da estabilidade, aguardando uma nova proposta fiscal, demonstra a sensibilidade do câmbio a definições na política econômica do país. Se a nova proposta fiscal for apresentada e considerada positiva, pode haver valorização do real; se for vista como insuficiente, o dólar pode se desvalorizar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796649348.4742084,
-    "titulo": "Dólar no fim de 2026 segue em R$ 5,60, projeta Focus",
-    "titulo_original": "Dólar no fim de 2026 segue em R$ 5,60, projeta Focus - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "07/12 09:09",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A projeção do dólar em R$ 5,60 para o final de 2026, segundo a pesquisa Focus, oferece uma perspectiva de câmbio para o médio prazo. Se essa projeção se confirmar, pode indicar um cenário de relativa estabilidade cambial, impactando custos de importação e competitividade de exportações.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796649355.9190085,
-    "titulo": "Juros futuros se ajustam perto da estabilidade em espera de definição de equipe do governo",
-    "titulo_original": "Juros futuros se ajustam perto da estabilidade em espera de definição de equipe do governo",
-    "fonte": "Valor Economico",
-    "publicado": "07/12 09:45",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A estabilidade dos juros futuros, enquanto o mercado aguarda definições da equipe econômica do governo, indica que as expectativas de política monetária estão em compasso de espera. Se a nova equipe econômica apresentar um plano fiscal claro e crível, isso pode influenciar a trajetória futura dos juros; caso contrário, a incerteza pode persistir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796649368.1041179,
-    "titulo": "BC do Japão deve elevar juros em dezembro mas está cauteloso com aumento consecutivo, dizem fontes",
-    "titulo_original": "BC do Japão deve elevar juros em dezembro mas está cauteloso com aumento consecutivo, dizem fontes",
-    "fonte": "Money Times",
-    "publicado": "07/12 09:42",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A expectativa de elevação de juros pelo Banco do Japão, embora com cautela para aumentos futuros, sinaliza uma mudança na política monetária global. Se o Banco do Japão de fato elevar os juros, isso pode influenciar o fluxo de capital e as expectativas para outras moedas, incluindo o dólar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796649383.0970457,
-    "titulo": "Casas Bahia pede financiamento de até R$ 1 bilhão para manter operações",
-    "titulo_original": "Casas Bahia pede financiamento de até R$ 1 bilhão para manter operações",
-    "fonte": "Folha Mercado",
-    "publicado": "07/12 08:39",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O pedido de financiamento de R$ 1 bilhão pelas Casas Bahia em recuperação judicial indica dificuldades financeiras significativas para a empresa. Se o financiamento for aprovado, pode prover liquidez para a continuidade das operações; caso contrário, pode agravar a situação da companhia e impactar o setor varejista.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796649383.097779,
-    "titulo": "Mercados europeus fecham: Dólar recua, mas ações encontram pouco conforto",
-    "titulo_original": "investingLive European markets wrap: Dollar retreats but equities find little comfort",
-    "fonte": "ForexLive",
-    "publicado": "07/12 09:33",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A expectativa pela decisão do FOMC sugere um foco em política monetária, o que pode influenciar os juros globais e, consequentemente, o mercado brasileiro. O recuo do dólar e a compra de ouro pela China são fatores que podem ser acompanhados em relação ao apetite a risco global.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796656549.8769765,
     "titulo": "Tesouro Direto hoje: taxas dos prefixados sobem à espera do pacote fiscal",
     "titulo_original": "Tesouro Direto hoje: taxas dos prefixados sobem à espera do pacote fiscal",
@@ -1015,6 +935,115 @@
     ],
     "origem": "externa",
     "leitura_critica": "A instabilidade política na França e a perspectiva de juros mais altos na Europa podem afetar o apetite global por risco. Se o BCE sinalizar um ciclo de aperto monetário mais longo, isso pode pressionar ainda mais os mercados de ações globais; uma resolução rápida da crise política francesa poderia aliviar essa pressão.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796761851.0973046,
+    "titulo": "Motta diz que ajuste pode ser votado na quarta na Câmara, aceita reduzir emendas e cobra demais Poderes",
+    "titulo_original": "Motta diz que ajuste pode ser votado na quarta na Câmara, aceita reduzir emendas e cobra demais Poderes",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 17:21",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação do projeto de ajuste fiscal na Câmara é um passo crucial para a consolidação das contas públicas. Se o texto for aprovado com poucas alterações, pode trazer mais clareza fiscal; se houver muitas emendas, o impacto fiscal pode ser diluído ou alterado significativamente.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796761857.548548,
+    "titulo": "Dólar termina sessão em alta, mas se afasta da máxima de R$ 5,80",
+    "titulo_original": "Dólar termina sessão em alta, mas se afasta da máxima de R$ 5,80",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 17:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A desconfiança com o pacote fiscal continua a pressionar o real, apesar de um movimento de alívio no final da sessão. Se o governo conseguir transmitir mais segurança sobre a execução do ajuste fiscal, o real pode se valorizar; caso contrário, a pressão sobre a moeda deve persistir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796761865.033137,
+    "titulo": "O mercado como maestro",
+    "titulo_original": "O mercado como maestro",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 17:00",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Os leilões de armazenamento em baterias indicam investimentos em infraestrutura energética. Se o financiamento a juros reduzidos for um fator determinante para a viabilidade desses projetos, isso reforça a importância da política monetária; caso contrário, o impacto pode ser mais ligado à demanda por energia.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796761871.4475334,
+    "titulo": "The US treasury sells $39B of 10 year notes at a high yield of 4.977%",
+    "titulo_original": "The US treasury sells $39B of 10 year notes at a high yield of 4.977%",
+    "fonte": "ForexLive",
+    "publicado": "08/12 15:07",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A demanda por títulos do Tesouro americano é um indicador da confiança no mercado de renda fixa dos EUA. Se a demanda por títulos de longo prazo continuar forte, isso pode sinalizar expectativas de juros mais baixos no futuro; caso contrário, um rendimento mais alto pode indicar receio inflacionário ou necessidade de maior remuneração para atrair capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796761878.8243861,
+    "titulo": "Dólar sobe e vai a R$ 5,72 depois de ajuste que ‘não convence’ e antes de decisões sobre juros",
+    "titulo_original": "Dólar sobe e vai a R$ 5,72 depois de ajuste que ‘não convence’ e antes de decisões sobre juros",
+    "fonte": "InvestNews",
+    "publicado": "08/12 11:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A valorização do dólar e a queda do Ibovespa refletem a desconfiança do mercado com o ajuste fiscal e a expectativa sobre decisões de juros. Se as próximas decisões sobre juros forem mais restritivas do que o esperado, isso pode sustentar o dólar; se o ajuste fiscal apresentar resultados concretos, a moeda pode se desvalorizar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796761878.8260424,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa recua pelo sexto dia seguido; dólar sobe 1% - InfoMoney",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa recua pelo sexto dia seguido; dólar sobe 1% - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "08/12 15:18",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A continuidade da queda do Ibovespa e a alta do dólar indicam um cenário de aversão ao risco no mercado brasileiro. Se essa tendência se mantiver, pode sinalizar preocupações persistentes com o cenário econômico; se houver reversão, pode indicar melhora na confiança dos investidores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796761878.8276708,
+    "titulo": "Febraban diz ver com preocupação proposta de aumento da CSLL dos bancos",
+    "titulo_original": "Febraban diz ver com preocupação proposta de aumento da CSLL dos bancos",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 17:20",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento da CSLL para bancos pode afetar a rentabilidade do setor e o custo do crédito. Se a proposta for aprovada, pode haver repasse para os consumidores e empresas; caso contrário, a preocupação da Febraban se dissipará sem impacto prático.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796761878.829281,
+    "titulo": "XP projeta Ibovespa aos 205 mil pontos em 2027, mas mantém cautela com a Bolsa - Estadão",
+    "titulo_original": "XP projeta Ibovespa aos 205 mil pontos em 2027, mas mantém cautela com a Bolsa - Estadão",
+    "fonte": "Google News Acoes",
+    "publicado": "08/12 15:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "Projeções de mercado como a da XP oferecem uma perspectiva sobre o desempenho futuro da Bolsa. Se os fatores que sustentam essa projeção se concretizarem, o Ibovespa pode atingir o patamar; se houver eventos adversos, a cautela pode se justificar e o índice pode ficar aquém do esperado.",
     "is_stocks": true
   }
 ]
