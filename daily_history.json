@@ -1,102 +1,5 @@
 [
   {
-    "_timestamp": 1796661951.658922,
-    "titulo": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
-    "titulo_original": "Economistas aumentam previsão da inflação neste ano e reduzem a do PIB em 2027",
-    "fonte": "Folha Mercado",
-    "publicado": "07/12 08:52",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento da previsão de inflação e a redução da expectativa para o PIB indicam um cenário econômico desafiador. Se a inflação continuar em trajetória ascendente, isso pode forçar o Banco Central a manter uma política monetária mais restritiva, o que, por sua vez, pode frear ainda mais o crescimento econômico.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796661957.8695648,
-    "titulo": "Liquidação da BMP afeta 105 operações de CRI, CRA e debêntures que somam R$ 8,1 bilhões",
-    "titulo_original": "Liquidação da BMP afeta 105 operações de CRI, CRA e debêntures que somam R$ 8,1 bilhões",
-    "fonte": "Valor Economico",
-    "publicado": "07/12 13:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A extensão do impacto da liquidação da BMP em operações de crédito privado pode gerar incertezas no mercado de securitização. Se as securitizadoras conseguirem mitigar os riscos de forma eficiente, o efeito pode ser pontual; caso contrário, pode haver um aumento na aversão a esse tipo de ativo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796661963.998338,
-    "titulo": "Anatel levanta conflito de atribuições entre agências reguladoras e Cade, no PL das Big Techs",
-    "titulo_original": "Anatel levanta conflito de atribuições entre agências reguladoras e Cade, no PL das Big Techs",
-    "fonte": "Valor Economico",
-    "publicado": "07/12 13:31",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A discussão sobre conflitos de atribuições no PL das Big Techs indica a complexidade da regulação de mercados digitais. Se o projeto de lei não for aprimorado para resolver essas divergências, isso pode gerar insegurança jurídica e dificultar a implementação de novas regras para o setor.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796661972.663148,
-    "titulo": "Risco fiscal: ‘o apetite arrecadatório do governo é gigantesco’, diz sócio da Radar Investimentos",
-    "titulo_original": "Risco fiscal: ‘o apetite arrecadatório do governo é gigantesco’, diz sócio da Radar Investimentos",
-    "fonte": "Money Times",
-    "publicado": "07/12 13:21",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A declaração sobre o \"apetite arrecadatório\" do governo sugere que o novo pacote fiscal pode vir com foco em aumento de receitas. Se as medidas propostas forem excessivamente arrecadatórias, isso pode impactar a atividade econômica e a rentabilidade das empresas, gerando preocupação no mercado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796661981.59908,
-    "titulo": "Economistas preveem duas altas consecutivas de juros pelo Fed",
-    "titulo_original": "Economistas preveem duas altas consecutivas de juros pelo Fed",
-    "fonte": "Folha Mercado",
-    "publicado": "07/12 11:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A previsão de duas altas consecutivas de juros pelo Fed reforça a postura contracionista da política monetária americana. Se essas elevações se confirmarem, o custo do dinheiro tende a aumentar globalmente, o que pode pressionar ativos de risco e demandar uma reavaliação das estratégias de investimento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796661981.5999737,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe à espera de anúncio de medidas fiscais",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe à espera de anúncio de medidas fiscais - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "07/12 11:22",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta do Ibovespa, impulsionada pela expectativa de medidas fiscais, indica que o mercado está precificando um cenário de melhora nas contas públicas. Se as medidas anunciadas forem consideradas positivas e críveis, isso pode sustentar a valorização da bolsa; caso contrário, pode haver uma reversão do movimento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796661981.6011674,
-    "titulo": "Ibovespa inicia estável à espera de segundo pacote de ajuste fiscal do governo",
-    "titulo_original": "Ibovespa inicia estável à espera de segundo pacote de ajuste fiscal do governo - Valor Econômico",
-    "fonte": "Google News Acoes",
-    "publicado": "07/12 10:39",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A estabilidade do Ibovespa reflete a expectativa do mercado em relação ao segundo pacote de ajuste fiscal. Se as medidas propostas forem claras e eficazes na redução do déficit, isso pode impulsionar a bolsa; caso contrário, a incerteza pode prevalecer, limitando a valorização.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796668249.043598,
     "titulo": "Entenda 2ª fase do ajuste fiscal de Lula, que tem trava mais dura para gastos e corte de emendas",
     "titulo_original": "Entenda 2ª fase do ajuste fiscal de Lula, que tem trava mais dura para gastos e corte de emendas",
@@ -1061,6 +964,104 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "A mudança de rota para o contrabando de chips de IA pela Europa indica uma adaptação dos contrabandistas às restrições impostas pelos EUA. Se essa nova rota se consolidar, pode haver um impacto na disponibilidade e no controle de componentes de alta tecnologia.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796772642.216457,
+    "titulo": "Consumo de energia elétrica deve subir 4,5% ao ano entre 2027 e 2031, calcula o setor",
+    "titulo_original": "Consumo de energia elétrica deve subir 4,5% ao ano entre 2027 e 2031, calcula o setor",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 19:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de crescimento do consumo de energia elétrica é um indicador de atividade econômica futura. Se a expansão se concretizar, pode demandar investimentos significativos em infraestrutura de geração e transmissão de energia.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796772646.9032016,
+    "titulo": "Equipe econômica e Trabuco se reúnem com relatores de pautas econômicas no Senado",
+    "titulo_original": "Equipe econômica e Trabuco se reúnem com relatores de pautas econômicas no Senado",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 18:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A reunião indica a continuidade das discussões sobre a reforma tributária e o ajuste fiscal. A definição da alíquota da CBS e as medidas de ajuste fiscal são cruciais para a estabilidade das contas públicas; se houver divergências significativas, isso pode postergar a clareza sobre o cenário fiscal.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796772651.8361044,
+    "titulo": "Ibama multa em R$ 49,8 milhões empresário da soja por fogo no Pará em área do tamanho de Osasco - Brasil de Fato",
+    "titulo_original": "Ibama multa em R$ 49,8 milhões empresário da soja por fogo no Pará em área do tamanho de Osasco - Brasil de Fato",
+    "fonte": "Google News Commodities",
+    "publicado": "08/12 19:00",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A multa aplicada pelo Ibama a um empresário da soja por queimada em área significativa reforça a fiscalização ambiental no setor. Se a aplicação de multas se tornar mais rigorosa, isso pode incentivar práticas mais sustentáveis no agronegócio.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796772656.6161914,
+    "titulo": "China inflation preview: CPI seen slipping toward 0.5% as oil keeps factory prices hot",
+    "titulo_original": "China inflation preview: CPI seen slipping toward 0.5% as oil keeps factory prices hot",
+    "fonte": "ForexLive",
+    "publicado": "08/12 18:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A divergência entre CPI e PPI na China pode indicar margens de lucro apertadas para as indústrias, em vez de uma recuperação robusta da demanda. Se o PPI continuar aquecido e o CPI fraco, isso pode pressionar metais industriais e o dólar australiano, além de reforçar a necessidade de estímulos à demanda interna chinesa.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796772662.271704,
+    "titulo": "Alcolumbre adia para quarta-feira votação do projeto que pune bancos por 'discriminação' contra pessoas politicamente expostas",
+    "titulo_original": "Alcolumbre adia para quarta-feira votação do projeto que pune bancos por 'discriminação' contra pessoas politicamente expostas",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 19:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O adiamento da votação sugere que ainda há divergências sobre a extensão do conceito de 'pessoas politicamente expostas' e a necessidade de uma discussão mais aprofundada. Se o projeto for aprovado com o texto atual, pode gerar custos adicionais de conformidade para as instituições financeiras.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796772662.273642,
+    "titulo": "investingLive Americas market news wrap: US trade deficit swells",
+    "titulo_original": "investingLive Americas market news wrap: US trade deficit swells",
+    "fonte": "ForexLive",
+    "publicado": "08/12 18:09",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O aumento do déficit comercial dos EUA pode indicar uma demanda interna forte, mas também uma dependência de importações. Se o déficit orçamentário continuar a crescer, isso pode gerar preocupações sobre a dívida pública americana.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796772662.275316,
+    "titulo": "Cade aprova venda da CSN Cimentos para chinesa Huaxin sem restrições",
+    "titulo_original": "Cade aprova venda da CSN Cimentos para chinesa Huaxin sem restrições",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 19:20",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação da venda da CSN Cimentos pela Cade sem restrições indica que a operação não foi considerada anticompetitiva. Isso permite a conclusão do negócio, sem impactos macroeconômicos diretos.",
     "is_stocks": true
   }
 ]
