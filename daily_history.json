@@ -855,5 +855,73 @@
     "origem": "ambas",
     "leitura_critica": "A emissão de US$ 750 milhões em 'panda bonds' pelo Brasil representa uma estratégia de diversificação da dívida pública e de ampliação da base de investidores, buscando estabelecer um novo benchmark na curva de juros em renminbi. Se as condições de mercado para essa emissão se mantiverem favoráveis, o Brasil poderá explorar mais esse mercado, diversificando suas fontes de financiamento.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1796735748.5593445,
+    "titulo": "Tesouro Direto: taxas sobem após novo pacote fiscal, e prefixados passam de 14%",
+    "titulo_original": "Tesouro Direto: taxas sobem após novo pacote fiscal, e prefixados passam de 14%",
+    "fonte": "InvestNews",
+    "publicado": "08/12 09:47",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta nas taxas do Tesouro Direto após um novo pacote fiscal sugere que o mercado precifica um aumento no risco fiscal ou na expectativa de juros futuros. Se o pacote fiscal for percebido como sustentável, as taxas podem se estabilizar; se gerar mais incertezas, a pressão de alta pode continuar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796735756.1839366,
+    "titulo": "O dólar vai subir em 2027? Veja as projeções",
+    "titulo_original": "O dólar vai subir em 2027? Veja as projeções - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "08/12 10:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Projeções sobre a cotação do dólar em 2027 podem ser influenciadas por diversos fatores, incluindo a política monetária futura e o cenário econômico global. Se as projeções de alta se concretizarem, isso pode impactar o custo de importações e a competitividade das exportações brasileiras.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796735762.277136,
+    "titulo": "Imposto sobre LCI pode elevar juros do financiamento imobiliário",
+    "titulo_original": "Imposto sobre LCI pode elevar juros do financiamento imobiliário",
+    "fonte": "InvestNews",
+    "publicado": "08/12 08:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia sugere que uma mudança na tributação de LCIs pode ter um impacto direto no custo do financiamento imobiliário. Se o imposto for implementado e os bancos repassarem o aumento de custos, isso pode desacelerar o mercado imobiliário; caso contrário, o impacto será limitado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796735771.2667727,
+    "titulo": "Minidólar (WDOF27): dólar recua, mas mantém estrutura de alta no curto prazo",
+    "titulo_original": "Minidólar (WDOF27): dólar recua, mas mantém estrutura de alta no curto prazo - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "08/12 07:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia indica uma tendência de alta para o dólar no curto prazo, apesar de um recuo momentâneo. Se essa tendência se confirmar, pode impactar o custo de importações e a inflação; se o recuo se aprofundar, pode sinalizar uma reversão da tendência.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796735777.5015244,
+    "titulo": "Mercados europeus consolidam enquanto traders aguardam decisão do FOMC",
+    "titulo_original": "investingLive European news wrap: Markets consolidate as traders await the FOMC decision",
+    "fonte": "ForexLive",
+    "publicado": "08/12 09:31",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A expectativa pela decisão do FOMC sugere um período de cautela nos mercados globais. Se a decisão for mais dovish do que o esperado, pode impulsionar ativos de risco; se for mais hawkish, pode gerar pressão de venda. A performance das criptomoedas, embora mencionada, não é diretamente ligada a um canal específico nesta notícia.",
+    "is_stocks": true
   }
 ]
