@@ -780,5 +780,80 @@
     "origem": "externa",
     "leitura_critica": "A queda nas expectativas de inflação de um ano, conforme pesquisa do NY Fed, pode ser interpretada como um sinal de arrefecimento das pressões inflacionárias nos EUA. Se essa tendência se confirmar em outros indicadores, pode reforçar a expectativa de que o Fed não precise manter uma postura tão agressiva em relação aos juros.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796729457.4026709,
+    "titulo": "Manhã no mercado: Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
+    "titulo_original": "Manhã no mercado: Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 08:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Se as medidas fiscais apresentadas forem consideradas insuficientes pelo mercado, a desconfiança em relação à trajetória da dívida pública pode persistir, impactando a percepção de risco do país. Caso o governo apresente novas medidas estruturais em breve, a confiança do investidor pode ser gradualmente restaurada.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796729466.216343,
+    "titulo": "Juros futuros ainda refletem desconfiança do mercado sobre desafio fiscal de Trabuco; entenda",
+    "titulo_original": "Juros futuros ainda refletem desconfiança do mercado sobre desafio fiscal de Trabuco; entenda",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 08:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A persistência da desconfiança do mercado em relação ao ajuste fiscal pode manter os juros futuros em patamares elevados, dificultando a queda da taxa Selic. Se o governo conseguir apresentar um plano fiscal robusto e com credibilidade, a expectativa de queda nos juros pode se fortalecer.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796729472.8654487,
+    "titulo": "Investidores institucionais retiram R$ 48 bi da Bolsa em 2026 com juros altos e incertezas fiscais",
+    "titulo_original": "Investidores institucionais retiram R$ 48 bi da Bolsa em 2026 com juros altos e incertezas fiscais",
+    "fonte": "Folha Mercado",
+    "publicado": "08/12 08:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria",
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A retirada de R$ 48 bilhões por investidores institucionais da Bolsa brasileira, atribuída a juros altos e incertezas fiscais, indica uma aversão ao risco no mercado doméstico. Se as incertezas fiscais forem resolvidas e os juros começarem a cair, o fluxo de capital institucional para a bolsa pode se reverter.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796729481.2758954,
+    "titulo": "Copom deve manter Selic em 13,75% e volta dos cortes está condicionada à questão fiscal - Estadão",
+    "titulo_original": "Copom deve manter Selic em 13,75% e volta dos cortes está condicionada à questão fiscal - Estadão",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "08/12 05:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A manutenção da Selic em 13,75% e a condicionalidade dos cortes à questão fiscal indicam que a política monetária permanecerá restritiva enquanto houver incertezas fiscais. Se o governo apresentar um plano fiscal crível e eficaz, o Copom poderá iniciar o ciclo de cortes da Selic.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796729487.6736414,
+    "titulo": "Brasil anuncia emissão de US$ 750 milhões em 'panda bonds'",
+    "titulo_original": "Brasil anuncia emissão de US$ 750 milhões em 'panda bonds'",
+    "fonte": "Valor Economico",
+    "publicado": "08/12 08:09",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria",
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A emissão de US$ 750 milhões em 'panda bonds' pelo Brasil representa uma estratégia de diversificação da dívida pública e de ampliação da base de investidores, buscando estabelecer um novo benchmark na curva de juros em renminbi. Se as condições de mercado para essa emissão se mantiverem favoráveis, o Brasil poderá explorar mais esse mercado, diversificando suas fontes de financiamento.",
+    "is_stocks": false
   }
 ]
