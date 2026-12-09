@@ -1,80 +1,5 @@
 [
   {
-    "_timestamp": 1796729457.4026709,
-    "titulo": "Manhã no mercado: Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
-    "titulo_original": "Manhã no mercado: Pacote fiscal segue no radar na véspera das decisões do Copom e do Fed",
-    "fonte": "Valor Economico",
-    "publicado": "08/12 08:17",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Se as medidas fiscais apresentadas forem consideradas insuficientes pelo mercado, a desconfiança em relação à trajetória da dívida pública pode persistir, impactando a percepção de risco do país. Caso o governo apresente novas medidas estruturais em breve, a confiança do investidor pode ser gradualmente restaurada.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796729466.216343,
-    "titulo": "Juros futuros ainda refletem desconfiança do mercado sobre desafio fiscal de Trabuco; entenda",
-    "titulo_original": "Juros futuros ainda refletem desconfiança do mercado sobre desafio fiscal de Trabuco; entenda",
-    "fonte": "Folha Mercado",
-    "publicado": "08/12 08:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A persistência da desconfiança do mercado em relação ao ajuste fiscal pode manter os juros futuros em patamares elevados, dificultando a queda da taxa Selic. Se o governo conseguir apresentar um plano fiscal robusto e com credibilidade, a expectativa de queda nos juros pode se fortalecer.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796729472.8654487,
-    "titulo": "Investidores institucionais retiram R$ 48 bi da Bolsa em 2026 com juros altos e incertezas fiscais",
-    "titulo_original": "Investidores institucionais retiram R$ 48 bi da Bolsa em 2026 com juros altos e incertezas fiscais",
-    "fonte": "Folha Mercado",
-    "publicado": "08/12 08:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria",
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A retirada de R$ 48 bilhões por investidores institucionais da Bolsa brasileira, atribuída a juros altos e incertezas fiscais, indica uma aversão ao risco no mercado doméstico. Se as incertezas fiscais forem resolvidas e os juros começarem a cair, o fluxo de capital institucional para a bolsa pode se reverter.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796729481.2758954,
-    "titulo": "Copom deve manter Selic em 13,75% e volta dos cortes está condicionada à questão fiscal - Estadão",
-    "titulo_original": "Copom deve manter Selic em 13,75% e volta dos cortes está condicionada à questão fiscal - Estadão",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "08/12 05:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A manutenção da Selic em 13,75% e a condicionalidade dos cortes à questão fiscal indicam que a política monetária permanecerá restritiva enquanto houver incertezas fiscais. Se o governo apresentar um plano fiscal crível e eficaz, o Copom poderá iniciar o ciclo de cortes da Selic.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796729487.6736414,
-    "titulo": "Brasil anuncia emissão de US$ 750 milhões em 'panda bonds'",
-    "titulo_original": "Brasil anuncia emissão de US$ 750 milhões em 'panda bonds'",
-    "fonte": "Valor Economico",
-    "publicado": "08/12 08:09",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria",
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A emissão de US$ 750 milhões em 'panda bonds' pelo Brasil representa uma estratégia de diversificação da dívida pública e de ampliação da base de investidores, buscando estabelecer um novo benchmark na curva de juros em renminbi. Se as condições de mercado para essa emissão se mantiverem favoráveis, o Brasil poderá explorar mais esse mercado, diversificando suas fontes de financiamento.",
-    "is_stocks": false
-  },
-  {
     "_timestamp": 1796735748.5593445,
     "titulo": "Tesouro Direto: taxas sobem após novo pacote fiscal, e prefixados passam de 14%",
     "titulo_original": "Tesouro Direto: taxas sobem após novo pacote fiscal, e prefixados passam de 14%",
@@ -1180,6 +1105,98 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A informação sobre o 'risco moral' no agronegócio pode indicar um problema específico no setor que afeta a inadimplência. Se esse 'risco moral' se agravar, pode haver um impacto na saúde financeira do setor e, consequentemente, na economia como um todo, mas a notícia não detalha um impacto macroeconômico.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796841057.2825558,
+    "titulo": "Fluxo cambial registra saída de US$ 3,698 bi em novembro, diz BC",
+    "titulo_original": "Fluxo cambial registra saída de US$ 3,698 bi em novembro, diz BC",
+    "fonte": "Valor Economico",
+    "publicado": "09/12 15:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A saída de capital em novembro pode indicar uma menor atratividade de ativos brasileiros ou um movimento de realização de lucros. Se o fluxo se mantiver negativo nos próximos meses, isso pode pressionar a taxa de câmbio; um retorno a fluxos positivos, por outro lado, tenderia a trazer alívio para o dólar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796841064.5908835,
+    "titulo": "Trabuco entra em campo nas negociações pela aprovação do pacote fiscal",
+    "titulo_original": "Trabuco entra em campo nas negociações pela aprovação do pacote fiscal",
+    "fonte": "Folha Mercado",
+    "publicado": "09/12 13:53",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A participação ativa do futuro ministro indica a importância do pacote fiscal para a agenda econômica. Se o pacote for aprovado com as medidas esperadas, pode trazer mais clareza sobre a trajetória fiscal do país; se houver concessões significativas, o impacto nas contas públicas pode ser menor do que o planejado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796841071.9930193,
+    "titulo": "Poupança tem maior retirada em novembro desde 1995",
+    "titulo_original": "Poupança tem maior retirada em novembro desde 1995",
+    "fonte": "Folha Mercado",
+    "publicado": "09/12 13:24",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A expressiva retirada da poupança em novembro pode indicar uma busca por investimentos com maior rentabilidade ou uma necessidade de liquidez por parte dos poupadores. Se essa tendência se mantiver, pode haver uma realocação de capital para outros ativos; caso contrário, pode ser um movimento pontual.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796841079.464618,
+    "titulo": "Warren Investimentos comunica saída de Felipe Salto, que integra a equipe de transição da Fazenda",
+    "titulo_original": "Warren Investimentos comunica saída de Felipe Salto, que integra a equipe de transição da Fazenda",
+    "fonte": "Valor Economico",
+    "publicado": "09/12 14:50",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A ida de Felipe Salto para a equipe de transição da Fazenda indica a importância dada à área fiscal. Se ele puder implementar suas ideias de estratégia fiscal, isso pode trazer mais rigor e clareza para as políticas públicas; caso contrário, sua influência pode ser limitada.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796841088.974911,
+    "titulo": "A dívida aperta, os ativos estão à venda e o mercado quer saber: qual é o plano da CSN (CSNA3)?",
+    "titulo_original": "A dívida aperta, os ativos estão à venda e o mercado quer saber: qual é o plano da CSN (CSNA3)?",
+    "fonte": "Money Times",
+    "publicado": "09/12 14:17",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A necessidade de venda de ativos pela CSN sugere um cenário de pressão financeira para a companhia. Se a empresa conseguir vender ativos estratégicos sem perder o controle, isso pode melhorar sua estrutura de capital; caso contrário, pode haver um impacto na sua capacidade operacional futura.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796841088.9763427,
+    "titulo": "Índice de commodities do BC sobe 3,93% em novembro",
+    "titulo_original": "Índice de commodities do BC sobe 3,93% em novembro",
+    "fonte": "Valor Economico",
+    "publicado": "09/12 15:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta do índice de commodities em reais, especialmente no grupo agropecuário, pode ser um fator de pressão inflacionária futura. Se essa tendência de alta se mantiver, o Banco Central pode ter que considerar o impacto nos seus próximos anúncios de política monetária; uma reversão dessa tendência traria alívio para as expectativas de inflação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796841088.977557,
+    "titulo": "Vibra (VBBR3) sobe até 5% e ganha otimismo de bancos após Investidor Day; é hora de comprar?",
+    "titulo_original": "Vibra (VBBR3) sobe até 5% e ganha otimismo de bancos após Investidor Day; é hora de comprar?",
+    "fonte": "Money Times",
+    "publicado": "09/12 14:05",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A alta das ações da Vibra Energia reflete uma percepção positiva do mercado após o Investidor Day. Se os bancos mantiverem suas recomendações positivas, isso pode sustentar o preço das ações no curto prazo; uma mudança de sentimento ou a divulgação de resultados abaixo do esperado pode reverter essa tendência.",
     "is_stocks": true
   }
 ]
