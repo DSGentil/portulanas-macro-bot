@@ -1053,5 +1053,133 @@
     "origem": "externa",
     "leitura_critica": "A notícia indica uma reestruturação na Boeing com demissões, o que pode impactar a produção e a cadeia de suprimentos. Se os problemas de produção persistirem, isso pode afetar a entrega de aeronaves e, consequentemente, a demanda por componentes e serviços relacionados.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796834757.2578893,
+    "titulo": "Mercado bate o martelo sobre último Copom de 2026, mas diverge sobre juros em 2027; veja projeções",
+    "titulo_original": "Mercado bate o martelo sobre último Copom de 2026, mas diverge sobre juros em 2027; veja projeções",
+    "fonte": "Money Times",
+    "publicado": "09/12 12:54",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O consenso sobre a Selic em 13,75% ao ano para o fim de 2026 indica estabilidade na política monetária brasileira. A divergência sobre 2027 sugere que o mercado ainda está precificando incertezas futuras que podem afetar a trajetória dos juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796834764.707399,
+    "titulo": "Manhã no mercado: Copom e Fed decidem juros em meio à votação do pacote fiscal",
+    "titulo_original": "Manhã no mercado: Copom e Fed decidem juros em meio à votação do pacote fiscal - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "09/12 08:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A convergência de decisões de política monetária e a votação de um pacote fiscal criam um cenário de alta volatilidade. Se o pacote fiscal for aprovado e as decisões de juros forem alinhadas às expectativas, o mercado pode reagir positivamente; caso contrário, a incerteza pode aumentar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796834772.021188,
+    "titulo": "Dólar recua à espera de decisões de juros no Brasil e nos EUA; Bolsa avança",
+    "titulo_original": "Dólar recua à espera de decisões de juros no Brasil e nos EUA; Bolsa avança",
+    "fonte": "Folha Mercado",
+    "publicado": "09/12 09:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda do dólar e a alta da bolsa refletem um cenário de expectativa positiva antes das decisões de juros e da votação do pacote fiscal. Se as decisões forem favoráveis e o pacote fiscal aprovado, o real pode se fortalecer e a bolsa manter a tendência de alta; caso contrário, a reversão desses movimentos é possível.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796834779.503497,
+    "titulo": "Juros globais mais altos tornam ajuste fiscal brasileiro mais urgente, diz economista-chefe do Citi Brasil",
+    "titulo_original": "Juros globais mais altos tornam ajuste fiscal brasileiro mais urgente, diz economista-chefe do Citi Brasil",
+    "fonte": "Folha Mercado",
+    "publicado": "09/12 13:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A visão do economista-chefe do Citi ressalta a interconexão entre o cenário de juros globais e a necessidade de disciplina fiscal no Brasil. Se o Brasil não avançar em seu ajuste fiscal, o país pode enfrentar custos de financiamento ainda maiores, especialmente em um ambiente de juros globais altos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796834788.0619698,
+    "titulo": "Ibovespa tem leve alta com alívio nos juros futuros antes das decisões do Fed e do Copom",
+    "titulo_original": "Ibovespa tem leve alta com alívio nos juros futuros antes das decisões do Fed e do Copom - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "09/12 10:35",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O alívio nos juros futuros sugere que o mercado precifica um cenário menos agressivo nas decisões do Copom e do Fed. Se as decisões confirmarem essa expectativa, o Ibovespa pode manter a tendência de alta; caso contrário, uma postura mais dura pode gerar volatilidade.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796834788.0632772,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com pacote fiscal e decisões sobre juros em foco",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe com pacote fiscal e decisões sobre juros em foco - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "09/12 10:34",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta do Ibovespa reflete um otimismo cauteloso com o pacote fiscal e as iminentes decisões sobre juros. Se o pacote fiscal for aprovado e as decisões de juros forem favoráveis, a bolsa pode sustentar os ganhos; caso contrário, a volatilidade pode aumentar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796834788.0646353,
+    "titulo": "Estoques no atacado dos EUA 1,0% vs estimativa de 0,9%. Vendas 1,1% vs estimativa de 2,4%",
+    "titulo_original": "US Wholesale inventories 1.0% vs 0.9% estimate.  Sales 1.1% vs 2.4% estimate",
+    "fonte": "ForexLive",
+    "publicado": "09/12 12:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O aumento dos estoques no atacado, acima do esperado, pode indicar uma desaceleração na demanda futura. Se as vendas continuarem a crescer em um ritmo mais lento, isso pode sinalizar uma menor pressão inflacionária, mas também um ritmo de atividade econômica mais contido.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796834788.065879,
+    "titulo": "Sessão europeia investingLive wrap: Dólar se mantém estável, apreensões com tecnologia persistem enquanto o Fed se aproxima",
+    "titulo_original": "investingLive European session wrap: Dollar holds steady, tech jitters linger as Fed looms",
+    "fonte": "ForexLive",
+    "publicado": "09/12 09:51",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A estabilidade do dólar e as apreensões com tecnologia indicam um mercado cauteloso antes da decisão do Fed. Se o Fed sinalizar um aperto monetário mais forte, isso pode fortalecer o dólar e pressionar os ativos de risco; caso contrário, um tom mais dovish pode impulsionar os mercados.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796834788.0671139,
+    "titulo": "BB: Dos 10% de atraso no agro, um terço tem a ver com 'risco moral', diz Bittencourt",
+    "titulo_original": "BB: Dos 10% de atraso no agro, um terço tem a ver com 'risco moral', diz Bittencourt",
+    "fonte": "Valor Economico",
+    "publicado": "09/12 12:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A informação sobre o 'risco moral' no agronegócio pode indicar um problema específico no setor que afeta a inadimplência. Se esse 'risco moral' se agravar, pode haver um impacto na saúde financeira do setor e, consequentemente, na economia como um todo, mas a notícia não detalha um impacto macroeconômico.",
+    "is_stocks": true
   }
 ]
