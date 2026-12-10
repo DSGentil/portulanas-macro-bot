@@ -1,115 +1,5 @@
 [
   {
-    "_timestamp": 1796829345.0579927,
-    "titulo": "Tesouro Direto hoje: taxas recuam e prefixado 2029 cai abaixo de 14% na superquarta",
-    "titulo_original": "Tesouro Direto hoje: taxas recuam e prefixado 2029 cai abaixo de 14% na superquarta",
-    "fonte": "InvestNews",
-    "publicado": "09/12 10:47",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda nas taxas de juros do Tesouro Direto sugere uma possível mudança no sentimento do mercado em relação à política monetária. Se essa tendência de queda se confirmar nos próximos pregões, pode indicar expectativas de cortes futuros na Selic; caso contrário, a reversão pode sinalizar que o mercado precificou um cenário de juros mais altos por mais tempo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796829350.902884,
-    "titulo": "Banco Central deve manter Selic em 13,75% ao ano nesta quarta-feira",
-    "titulo_original": "Banco Central deve manter Selic em 13,75% ao ano nesta quarta-feira - Extra online",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "09/12 07:19",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A expectativa de manutenção da Selic em 13,75% ao ano indica que o Banco Central pode estar avaliando a necessidade de manter a política monetária restritiva para controlar a inflação. Se a decisão for de manutenção, o mercado continuará atento aos próximos comunicados do Copom para sinais sobre o futuro da taxa de juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796829356.6952333,
-    "titulo": "Economista-chefe da XP vê juros parados por um bom tempo e cobra nomeações no BC",
-    "titulo_original": "Economista-chefe da XP vê juros parados por um bom tempo e cobra nomeações no BC",
-    "fonte": "Money Times",
-    "publicado": "09/12 10:56",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva de juros parados por um bom tempo, segundo o economista-chefe da XP, sugere que o mercado pode estar precificando um cenário de inflação persistente ou de cautela por parte do Banco Central. A cobrança por nomeações no BC pode indicar preocupações com a governança e a continuidade da política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796829362.6074927,
-    "titulo": "Montagem de carros chineses impulsiona produção e preocupa Anfavea",
-    "titulo_original": "Montagem de carros chineses impulsiona produção e preocupa Anfavea",
-    "fonte": "Folha Mercado",
-    "publicado": "09/12 10:25",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento na produção de veículos, impulsionado pela montagem de carros chineses, levanta preocupações sobre a qualidade do crescimento e a dependência de componentes externos. Se a Anfavea conseguir influenciar políticas que priorizem a produção nacional, isso pode impactar o setor automotivo de forma mais sustentável; caso contrário, a dependência de montagens pode persistir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796829369.6147735,
-    "titulo": "Vendas de casas existentes nos EUA em novembro: 3,49 milhões vs. 3,65 milhões esperados",
-    "titulo_original": "US November existing home sales 3.49m vs 3.65m expected",
-    "fonte": "ForexLive",
-    "publicado": "09/12 12:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O dado de vendas de casas existentes abaixo do esperado reforça a visão de um setor imobiliário americano em dificuldades. Se o Federal Reserve mantiver uma postura mais hawkish, isso pode continuar a pressionar o mercado imobiliário. Uma melhora significativa no setor pode depender de uma mudança na política monetária ou de uma resolução das tensões geopolíticas.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796829369.616325,
-    "titulo": "Ajuste fiscal: CNA estima impacto sobre 537 mil produtores rurais",
-    "titulo_original": "Ajuste fiscal: CNA estima impacto sobre 537 mil produtores rurais",
-    "fonte": "Money Times",
-    "publicado": "09/12 11:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proposta de inclusão de produtores rurais no imposto de alta renda pode gerar reações significativas no setor agropecuário. Se a proposta for aprovada como está, o impacto sobre os produtores será direto; caso haja negociações e alterações no texto, o alcance e a magnitude do imposto podem mudar, afetando a previsibilidade do setor.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796829369.6176112,
-    "titulo": "Alemanha visa implantação mais rápida de veículos autônomos com projeto de reformas",
-    "titulo_original": "Alemanha visa implantação mais rápida de veículos autônomos com projeto de reformas",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 11:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A iniciativa da Alemanha para acelerar a implantação de veículos autônomos sinaliza um movimento regulatório e tecnológico importante. Se outras economias seguirem o exemplo, isso pode impulsionar a inovação e a adoção dessa tecnologia em escala global; caso contrário, a Alemanha pode se tornar um polo isolado de desenvolvimento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796829369.6186008,
-    "titulo": "Boeing planeja demitir cerca de 2,5 mil trabalhadores em meio a gargalos na produção do 737",
-    "titulo_original": "Boeing planeja demitir cerca de 2,5 mil trabalhadores em meio a gargalos na produção do 737",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 11:56",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A notícia indica uma reestruturação na Boeing com demissões, o que pode impactar a produção e a cadeia de suprimentos. Se os problemas de produção persistirem, isso pode afetar a entrega de aeronaves e, consequentemente, a demanda por componentes e serviços relacionados.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796834757.2578893,
     "titulo": "Mercado bate o martelo sobre último Copom de 2026, mas diverge sobre juros em 2027; veja projeções",
     "titulo_original": "Mercado bate o martelo sobre último Copom de 2026, mas diverge sobre juros em 2027; veja projeções",
@@ -1254,6 +1144,90 @@
     ],
     "origem": "domestica",
     "leitura_critica": "Este material educativo visa desmistificar o tema dos juros para o público em geral. Se a abordagem for clara e acessível, pode aumentar a compreensão financeira dos investidores; a complexidade excessiva ou a falta de exemplos práticos podem limitar sua eficácia.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796940050.5402195,
+    "titulo": "Emendas parlamentares deveriam ser reduzidas em 90%",
+    "titulo_original": "Emendas parlamentares deveriam ser reduzidas em 90%",
+    "fonte": "Folha Mercado",
+    "publicado": "10/12 18:38",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A proposta de redução drástica das emendas parlamentares visa otimizar o ajuste fiscal, liberando recursos significativos sem afetar benefícios sociais. Se essa redução for implementada, pode haver um impacto na capacidade de investimento discricionário dos parlamentares; caso contrário, a busca por outras fontes de ajuste fiscal se tornará mais complexa.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796940056.3441656,
+    "titulo": "Copom mantém a Selic e encerra 2026 em 13,75% a.a. - Fecomércio RS",
+    "titulo_original": "Copom mantém a Selic e encerra 2026 em 13,75% a.a. - Fecomércio RS",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "10/12 14:05",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A manutenção da Selic em 13,75% a.a. pelo Copom sinaliza uma postura de cautela na política monetária. Se a inflação apresentar sinais de arrefecimento nos próximos meses, o Copom pode iniciar um ciclo de cortes; caso contrário, a taxa pode permanecer neste patamar por mais tempo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796940062.2109814,
+    "titulo": "Empresários, banqueiros e economistas assinam manifesto contra desmonte nas agências regulatórias",
+    "titulo_original": "Empresários, banqueiros e economistas assinam manifesto contra desmonte nas agências regulatórias",
+    "fonte": "Folha Mercado",
+    "publicado": "10/12 18:26",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O manifesto contra o desmonte das agências regulatórias aponta para um debate sobre a independência e a qualificação técnica desses órgãos. Se o projeto de lei for aprovado como está, pode haver um aumento da influência política nas agências; caso contrário, a manutenção das regras atuais pode preservar a autonomia técnica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796940068.0585656,
+    "titulo": "Selic pode ficar em 13,75% durante todo 2027, projetam bancos - Suno - Investimentos Inteligentes",
+    "titulo_original": "Selic pode ficar em 13,75% durante todo 2027, projetam bancos - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "10/12 13:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de que a Selic se manterá em 13,75% durante todo 2027 sugere um cenário de juros altos por um período prolongado. Se a inflação se mostrar persistente, essa projeção pode se concretizar; caso contrário, surpresas positivas na inflação poderiam antecipar cortes nos juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796940074.9068801,
+    "titulo": "Senado restringe ao agro o uso de créditos tributários, e Banco do Brasil (BBAS3) deve ser principal beneficiado",
+    "titulo_original": "Senado restringe ao agro o uso de créditos tributários, e Banco do Brasil (BBAS3) deve ser principal beneficiado",
+    "fonte": "Money Times",
+    "publicado": "10/12 18:49",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A restrição do uso de créditos tributários ao setor agropecuário, com foco no Banco do Brasil, indica uma mudança na alocação de benefícios fiscais. Se essa medida for mantida, pode haver um impacto na rentabilidade de outros bancos que dependiam desse mecanismo; caso contrário, a discussão sobre a abrangência das regras fiscais pode se reabrir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796940074.9086695,
+    "titulo": "Fazenda confirma Anelize Lenzi na PGFN e Barreirinhas na Receita para gestão Trabuco",
+    "titulo_original": "Fazenda confirma Anelize Lenzi na PGFN e Barreirinhas na Receita para gestão Trabuco",
+    "fonte": "Valor Economico",
+    "publicado": "10/12 17:29",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A confirmação de Anelize Lenzi na PGFN e Robinson Barreirinhas na Receita Federal indica continuidade na gestão fiscal. Se a recuperação de créditos da dívida ativa mantiver o ritmo de crescimento, pode haver um impacto positivo nas contas públicas; caso contrário, a eficácia das políticas de cobrança pode ser questionada.",
     "is_stocks": true
   }
 ]
