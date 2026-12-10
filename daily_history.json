@@ -1009,5 +1009,119 @@
     "origem": "domestica",
     "leitura_critica": "A inclusão dos DTAs no pacote de ajuste fiscal pode ter implicações significativas para o setor bancário e o crédito. Se a regulamentação sobre DTAs for implementada de forma a restringir a capacidade dos bancos, isso pode afetar a disponibilidade de crédito na economia.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796915745.5156367,
+    "titulo": "Dólar abaixo de R$ 5,70 trava soja no país sob alerta climático - Agrolink",
+    "titulo_original": "Dólar abaixo de R$ 5,70 trava soja no país sob alerta climático - Agrolink",
+    "fonte": "Google News Commodities",
+    "publicado": "10/12 06:59",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A interação entre a cotação do dólar e o mercado de soja no Brasil, sob alerta climático, sugere um cenário de pressão sobre os produtores agrícolas. Se o dólar se mantiver em patamares baixos, isso pode afetar a competitividade das exportações de soja, com potenciais reflexos na balança comercial e, indiretamente, no fluxo de capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796915751.047587,
+    "titulo": "Soja sobe em Chicago pela terceira sessão seguida com demanda chinesa - Canal Rural",
+    "titulo_original": "Soja sobe em Chicago pela terceira sessão seguida com demanda chinesa - Canal Rural",
+    "fonte": "Google News Commodities",
+    "publicado": "10/12 12:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A alta da soja em Chicago, ligada à demanda chinesa, pode indicar um cenário de maior atividade econômica na China, o que pode ter reflexos em commodities e no fluxo de capital global. Se essa demanda se mantiver forte, pode sustentar os preços de commodities agrícolas, mas o impacto direto no WDO depende de como isso se traduz em decisões de política monetária ou fiscal no Brasil.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796915755.9629607,
+    "titulo": "Diretor do FBI fez visita não anunciada a Moscou, diz governo Trump - G1",
+    "titulo_original": "Diretor do FBI fez visita não anunciada a Moscou, diz governo Trump - G1",
+    "fonte": "Google News Geopolitica",
+    "publicado": "10/12 06:24",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "Uma visita não anunciada do diretor do FBI a Moscou pode indicar tensões diplomáticas ou tentativas de comunicação em um contexto geopolítico complexo. Se essa visita estiver relacionada a questões de segurança ou inteligência que afetem as relações entre EUA e Rússia, pode gerar volatilidade em mercados globais, mas o impacto direto no WDO dependerá de desdobramentos específicos não detalhados na notícia.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796915760.96917,
+    "titulo": "US initial jobless claims shows 193K vs 191K expected. Jobs market is solid.",
+    "titulo_original": "US initial jobless claims shows 193K vs 191K expected. Jobs market is solid.",
+    "fonte": "ForexLive",
+    "publicado": "10/12 10:31",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O dado de pedidos de seguro-desemprego, embora ligeiramente acima do esperado, continua a apontar para um mercado de trabalho americano sólido. Se a tendência de queda na média móvel de pedidos contínuos se mantiver, isso reforça a visão de que o Federal Reserve pode ter mais espaço para manter uma política monetária restritiva por mais tempo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796915767.032911,
+    "titulo": "Trump diz que estenderá trégua comercial com a China",
+    "titulo_original": "Trump diz que estenderá trégua comercial com a China",
+    "fonte": "Valor Economico",
+    "publicado": "10/12 11:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A extensão da trégua comercial pode aliviar temporariamente as tensões geopolíticas e os receios sobre o crescimento econômico global. Se a reunião entre Trump e Xi Jinping resultar em acordos concretos, isso pode impulsionar o sentimento de risco nos mercados; caso contrário, a incerteza pode retornar rapidamente.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796915767.034665,
+    "titulo": "US November core CPI +0.2% vs +0.2% expected",
+    "titulo_original": "US November core CPI +0.2% vs +0.2% expected",
+    "fonte": "ForexLive",
+    "publicado": "10/12 10:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O CPI subjacente dos EUA em linha com o esperado mensalmente, mas com a taxa anual ligeiramente acima do consenso, pode manter o Federal Reserve em alerta quanto à persistência inflacionária. Se a inflação anual continuar a mostrar resiliência, isso pode adiar expectativas de cortes de juros nos EUA, fortalecendo o dólar globalmente.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796915767.0362835,
+    "titulo": "Estrangeiros retiram R$ 1,4 bilhão na B3 em 8 de dezembro",
+    "titulo_original": "Estrangeiros retiram R$ 1,4 bilhão na B3 em 8 de dezembro",
+    "fonte": "Valor Economico",
+    "publicado": "10/12 10:55",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A retirada de recursos por investidores estrangeiros na B3 é um indicador direto de fluxo de capital para o mercado de ações brasileiro. Se essa tendência de saída se mantiver, pode pressionar o Ibovespa e, indiretamente, o câmbio. Acompanhar se essa saída é pontual ou se torna um padrão será crucial para avaliar o apetite de risco global em relação ao Brasil.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796915767.0379272,
+    "titulo": "BofA vê 2027 como um ano perdido e diz que mercado está errado sobre Trabuco",
+    "titulo_original": "BofA vê 2027 como um ano perdido e diz que mercado está errado sobre Trabuco",
+    "fonte": "Money Times",
+    "publicado": "10/12 11:26",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A projeção pessimista do BofA para 2027 e a crítica à percepção do mercado sobre o Ministério da Fazenda sinalizam um ceticismo quanto à capacidade de recuperação econômica do Brasil no médio prazo. Se as políticas econômicas implementadas não demonstrarem resultados concretos, essa visão pode se consolidar, impactando a confiança dos investidores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796915767.0399165,
+    "titulo": "Ações da Raízen disparam após companhia divulgar resultado de aumento de capital",
+    "titulo_original": "Ações da Raízen disparam após companhia divulgar resultado de aumento de capital",
+    "fonte": "Valor Economico",
+    "publicado": "10/12 11:46",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O forte desempenho das ações da Raízen após o aumento de capital demonstra a confiança do mercado na empresa, mas se trata de um evento corporativo específico. A notícia não conecta essa operação a decisões macroeconômicas ou fluxos de capital que impactem diretamente o mercado de WDO, sendo sua relevância limitada a um evento de mercado de ações.",
+    "is_stocks": true
   }
 ]
