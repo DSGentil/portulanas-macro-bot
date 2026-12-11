@@ -941,5 +941,88 @@
     "origem": "ambas",
     "leitura_critica": "A agenda econômica desta sexta-feira, com dados de inflação, atividade e falas do Fed, pode gerar volatilidade no Ibovespa. Se os dados de inflação e PIB vierem acima do esperado e o Fed sinalizar juros mais altos por mais tempo, o índice pode sofrer pressão de baixa; caso contrário, uma leitura positiva pode impulsionar o mercado.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1796994966.6653352,
+    "titulo": "Juros futuros caem em dia de alívio no câmbio",
+    "titulo_original": "Juros futuros caem em dia de alívio no câmbio",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 09:42",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda nos juros futuros, apesar de um dado de inflação de serviços acima do esperado, sugere que o alívio no câmbio e o fluxo de capitais estão exercendo maior influência no mercado. Se o fluxo de capitais se mantiver positivo, pode sustentar a queda dos juros; caso contrário, a pressão inflacionária pode voltar a dominar o cenário e reverter essa tendência.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796994971.870891,
+    "titulo": "Confiança da indústria sobe dois pontos em dezembro, mas segue pessimista, alerta CNI",
+    "titulo_original": "Confiança da indústria sobe dois pontos em dezembro, mas segue pessimista, alerta CNI",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 10:07",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A persistência do pessimismo na indústria, mesmo com uma leve alta na confiança, sugere que os fatores estruturais como juros elevados continuam a pesar sobre o setor. Se a taxa de juros apresentar uma queda significativa nos próximos meses, poderíamos observar uma melhora mais consistente na confiança industrial; caso contrário, o cenário de cautela tende a se manter.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796994977.261312,
+    "titulo": "Entidades propõem comissão externa e fim de brechas em regulamentação de supersalários",
+    "titulo_original": "Entidades propõem comissão externa e fim de brechas em regulamentação de supersalários",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 10:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A proposta de regulamentação de supersalários por especialistas e entidades sugere uma tentativa de maior controle sobre gastos públicos. Se o Congresso aprovar a criação de uma comissão externa e o fechamento de brechas, isso pode levar a uma maior transparência e contenção fiscal; caso contrário, as brechas podem persistir, impactando o orçamento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796994982.5128894,
+    "titulo": "Índice de atividade econômica do BC sobe 0,1% em outubro",
+    "titulo_original": "Índice de atividade econômica do BC sobe 0,1% em outubro",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 09:49",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A leve alta de 0,1% no IBC-Br em outubro indica uma atividade econômica modesta, mas com sinal positivo. Se essa tendência de crescimento se mantiver nos próximos meses, pode sinalizar uma recuperação mais robusta da economia brasileira; caso contrário, a fragilidade demonstrada pode persistir, limitando o potencial de crescimento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796994990.7450066,
+    "titulo": "Sessão europeia: futuros dos EUA lutam para se recuperar enquanto preços do petróleo caem",
+    "titulo_original": "investingLive European session wrap: US futures fight back as oil prices tumble",
+    "fonte": "ForexLive",
+    "publicado": "11/12 09:42",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A recuperação dos futuros dos EUA em meio à queda do petróleo sugere uma dinâmica complexa no mercado global, onde temores de crescimento coexistem com esperanças de desescalada. A menção a mudanças nas expectativas de juros indica que a política monetária continua sendo um fator chave para a direção dos mercados, e qualquer sinal de aperto ou afrouxamento pode gerar volatilidade.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796994990.7469597,
+    "titulo": "B3 quer se reaproximar do mercado e evitar êxodo para NY",
+    "titulo_original": "B3 quer se reaproximar do mercado e evitar êxodo para NY - Brazil Journal",
+    "fonte": "Google News Acoes",
+    "publicado": "11/12 06:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O objetivo da B3 de evitar a migração de empresas para Nova York sugere uma preocupação com a competitividade do mercado brasileiro. Se a B3 conseguir implementar medidas eficazes para atrair e reter listadas, isso pode fortalecer o mercado de capitais doméstico; caso contrário, a tendência de êxodo pode se intensificar.",
+    "is_stocks": true
   }
 ]
