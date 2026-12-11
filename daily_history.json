@@ -1,373 +1,5 @@
 [
   {
-    "_timestamp": 1796841057.2825558,
-    "titulo": "Fluxo cambial registra saída de US$ 3,698 bi em novembro, diz BC",
-    "titulo_original": "Fluxo cambial registra saída de US$ 3,698 bi em novembro, diz BC",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 15:17",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A saída de capital em novembro pode indicar uma menor atratividade de ativos brasileiros ou um movimento de realização de lucros. Se o fluxo se mantiver negativo nos próximos meses, isso pode pressionar a taxa de câmbio; um retorno a fluxos positivos, por outro lado, tenderia a trazer alívio para o dólar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796841064.5908835,
-    "titulo": "Trabuco entra em campo nas negociações pela aprovação do pacote fiscal",
-    "titulo_original": "Trabuco entra em campo nas negociações pela aprovação do pacote fiscal",
-    "fonte": "Folha Mercado",
-    "publicado": "09/12 13:53",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A participação ativa do futuro ministro indica a importância do pacote fiscal para a agenda econômica. Se o pacote for aprovado com as medidas esperadas, pode trazer mais clareza sobre a trajetória fiscal do país; se houver concessões significativas, o impacto nas contas públicas pode ser menor do que o planejado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796841071.9930193,
-    "titulo": "Poupança tem maior retirada em novembro desde 1995",
-    "titulo_original": "Poupança tem maior retirada em novembro desde 1995",
-    "fonte": "Folha Mercado",
-    "publicado": "09/12 13:24",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A expressiva retirada da poupança em novembro pode indicar uma busca por investimentos com maior rentabilidade ou uma necessidade de liquidez por parte dos poupadores. Se essa tendência se mantiver, pode haver uma realocação de capital para outros ativos; caso contrário, pode ser um movimento pontual.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796841079.464618,
-    "titulo": "Warren Investimentos comunica saída de Felipe Salto, que integra a equipe de transição da Fazenda",
-    "titulo_original": "Warren Investimentos comunica saída de Felipe Salto, que integra a equipe de transição da Fazenda",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 14:50",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A ida de Felipe Salto para a equipe de transição da Fazenda indica a importância dada à área fiscal. Se ele puder implementar suas ideias de estratégia fiscal, isso pode trazer mais rigor e clareza para as políticas públicas; caso contrário, sua influência pode ser limitada.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796841088.974911,
-    "titulo": "A dívida aperta, os ativos estão à venda e o mercado quer saber: qual é o plano da CSN (CSNA3)?",
-    "titulo_original": "A dívida aperta, os ativos estão à venda e o mercado quer saber: qual é o plano da CSN (CSNA3)?",
-    "fonte": "Money Times",
-    "publicado": "09/12 14:17",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A necessidade de venda de ativos pela CSN sugere um cenário de pressão financeira para a companhia. Se a empresa conseguir vender ativos estratégicos sem perder o controle, isso pode melhorar sua estrutura de capital; caso contrário, pode haver um impacto na sua capacidade operacional futura.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796841088.9763427,
-    "titulo": "Índice de commodities do BC sobe 3,93% em novembro",
-    "titulo_original": "Índice de commodities do BC sobe 3,93% em novembro",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 15:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta do índice de commodities em reais, especialmente no grupo agropecuário, pode ser um fator de pressão inflacionária futura. Se essa tendência de alta se mantiver, o Banco Central pode ter que considerar o impacto nos seus próximos anúncios de política monetária; uma reversão dessa tendência traria alívio para as expectativas de inflação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796841088.977557,
-    "titulo": "Vibra (VBBR3) sobe até 5% e ganha otimismo de bancos após Investidor Day; é hora de comprar?",
-    "titulo_original": "Vibra (VBBR3) sobe até 5% e ganha otimismo de bancos após Investidor Day; é hora de comprar?",
-    "fonte": "Money Times",
-    "publicado": "09/12 14:05",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A alta das ações da Vibra Energia reflete uma percepção positiva do mercado após o Investidor Day. Se os bancos mantiverem suas recomendações positivas, isso pode sustentar o preço das ações no curto prazo; uma mudança de sentimento ou a divulgação de resultados abaixo do esperado pode reverter essa tendência.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796848252.133691,
-    "titulo": "Alcolumbre diz que vai 'tentar' votar hoje em plenário PEC do ajuste fiscal",
-    "titulo_original": "Alcolumbre diz que vai 'tentar' votar hoje em plenário PEC do ajuste fiscal",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 16:59",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A incerteza sobre a votação da PEC do ajuste fiscal no Senado, com o presidente da Casa expressando a intenção de votar mas com ressalvas, gera volatilidade no cenário fiscal. Se a PEC for aprovada com a redução do limite de despesa primária, isso pode indicar um aperto fiscal mais efetivo; caso contrário, pode haver pressão por novas medidas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796848258.5375855,
-    "titulo": "Relator da LDO blinda despesas de agências reguladoras das regras de contingenciamento",
-    "titulo_original": "Relator da LDO blinda despesas de agências reguladoras das regras de contingenciamento",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 16:33",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A blindagem de despesas de agências reguladoras e outras entidades contra o contingenciamento, conforme proposto pelo relator da LDO, pode impactar a flexibilidade orçamentária do governo. Se essa medida for aprovada, pode garantir a continuidade de certas operações, mas também limitar a capacidade de ajuste fiscal em cenários de queda de arrecadação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796848265.197044,
-    "titulo": "PEC de ajuste de Lula trava repasses a estados e municípios mesmo que a arrecadação suba",
-    "titulo_original": "PEC de ajuste de Lula trava repasses a estados e municípios mesmo que a arrecadação suba",
-    "fonte": "Folha Mercado",
-    "publicado": "09/12 15:31",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A PEC de ajuste fiscal proposta pelo governo Lula, ao travar repasses a estados e municípios independentemente do aumento da arrecadação, pode gerar tensões federativas. Se essa medida for aprovada, pode significar um controle mais rígido das contas públicas federais, mas também pode limitar a capacidade de investimento e gestão dos entes subnacionais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796848272.0973217,
-    "titulo": "Grupo asiático Ant recebe autorização do BC para criar sociedade de crédito",
-    "titulo_original": "Grupo asiático Ant recebe autorização do BC para criar sociedade de crédito",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 17:26",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A autorização do Banco Central para a criação de uma sociedade de crédito pelo Ant Group indica uma abertura regulatória para novos players no mercado financeiro brasileiro. Se essa iniciativa for acompanhada por outras permissões a grupos estrangeiros, pode intensificar a concorrência e a oferta de produtos financeiros no país.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796848279.4388683,
-    "titulo": "Petróleo cai após aumento nos estoques americanos",
-    "titulo_original": "Petróleo cai após aumento nos estoques americanos",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 17:19",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A queda nos preços do petróleo, impulsionada pelo aumento de estoques nos EUA, pode sinalizar uma desaceleração na demanda global. Se os estoques continuarem a subir, isso pode pressionar ainda mais os preços para baixo, impactando países produtores e o custo de insumos para diversas indústrias.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796848279.4403486,
-    "titulo": "Contrabandistas abrem novas rotas para levar chips da Nvidia à China",
-    "titulo_original": "Contrabandistas abrem novas rotas para levar chips da Nvidia à China",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 17:05",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "O contrabando de chips da Nvidia para a China, revelado em meio a escândalos na empresa, expõe as complexidades da disputa tecnológica global. Se as rotas de contrabando se consolidarem, isso pode contornar restrições de exportação e impactar o equilíbrio tecnológico entre as nações.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796848279.4416432,
-    "titulo": "Metas de longo prazo do Nubank (ROXO34) animam analistas, mas crédito em 2027 segura otimismo; veja recomendações",
-    "titulo_original": "Metas de longo prazo do Nubank (ROXO34) animam analistas, mas crédito em 2027 segura otimismo; veja recomendações",
-    "fonte": "Money Times",
-    "publicado": "09/12 16:41",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "As metas de longo prazo do Nubank geraram otimismo entre analistas, indicando uma perspectiva positiva para o crescimento futuro da fintech. No entanto, a cautela com o crédito em 2027 sugere que os investidores estarão atentos aos riscos de curto e médio prazo que podem afetar a rentabilidade da empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796853677.0137076,
-    "titulo": "BC mantém a Selic em 13,75% ao ano na última reunião de 2026",
-    "titulo_original": "BC mantém a Selic em 13,75% ao ano na última reunião de 2026",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 18:54",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A manutenção da Selic em patamar elevado sugere que o Banco Central segue focado no controle inflacionário. Se os próximos dados de inflação mostrarem persistência na alta, o BC pode manter o ciclo de juros altos por mais tempo; caso contrário, a porta para futuras reduções pode se abrir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796853684.2222626,
-    "titulo": "Veja como ficam os investimentos após manutenção da Selic em 13,75%",
-    "titulo_original": "Veja como ficam os investimentos após manutenção da Selic em 13,75%",
-    "fonte": "Folha Mercado",
-    "publicado": "09/12 18:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A manutenção da Selic em patamar elevado continua a favorecer a renda fixa. Se a inflação ceder mais rapidamente do que o esperado, a atratividade da renda fixa pode diminuir em comparação com outras classes de ativos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796853691.431683,
-    "titulo": "Construção prevê alta de 1,2% em 2027 puxada pelo Minha Casa, Minha Vida",
-    "titulo_original": "Construção prevê alta de 1,2% em 2027 puxada pelo Minha Casa, Minha Vida",
-    "fonte": "Folha Mercado",
-    "publicado": "09/12 18:39",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O crescimento previsto para a construção civil em 2027 indica uma recuperação do setor. Se o programa Minha Casa, Minha Vida continuar a ter forte demanda e obras de infraestrutura avançarem, o setor pode superar essa projeção.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796853698.6884403,
-    "titulo": "Brasil cai para terceiro lugar em ranking global de juros reais",
-    "titulo_original": "Brasil cai para terceiro lugar em ranking global de juros reais",
-    "fonte": "Folha Mercado",
-    "publicado": "09/12 18:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A posição do Brasil no ranking de juros reais reflete o cenário doméstico de inflação e política monetária. Se a inflação global ceder mais rapidamente que a brasileira, o país pode perder posições no ranking, mesmo com a Selic estável.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796853707.0473409,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa vira para queda com decisão do Fed",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa vira para queda com decisão do Fed - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "09/12 16:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A reação da bolsa brasileira à decisão do Fed indica a sensibilidade do mercado local a movimentos de política monetária externa. Se o Fed sinalizar um aperto monetário mais agressivo, o Ibovespa pode continuar sob pressão.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796853707.0490007,
-    "titulo": "Mansueto Almeida diz que está mais fácil resolver os problemas da economia e vê juros de um dígito em 2028",
-    "titulo_original": "Mansueto Almeida diz que está mais fácil resolver os problemas da economia e vê juros de um dígito em 2028",
-    "fonte": "Money Times",
-    "publicado": "09/12 18:17",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva de juros de um dígito em 2028 sugere um cenário de maior estabilidade econômica. Se as reformas necessárias forem implementadas e a inflação controlada, essa projeção pode se concretizar; caso contrário, os juros podem permanecer mais altos por mais tempo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796853707.0505693,
-    "titulo": "Ibovespa sobe após seis quedas com sinais positivos sobre pacote fiscal e fala de Warsh",
-    "titulo_original": "Ibovespa sobe após seis quedas com sinais positivos sobre pacote fiscal e fala de Warsh",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 18:20",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A recuperação do Ibovespa sugere que o mercado reagiu bem às sinalizações sobre o pacote fiscal e à fala de Warsh. Se o pacote fiscal for aprovado sem grandes alterações e o tom de Warsh se mantiver moderado, a bolsa pode continuar a subir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796853707.0520556,
-    "titulo": "Estrangeiros só tiram dinheiro da bolsa em dezembro - mas XP vê Ibovespa a 205 mil pontos",
-    "titulo_original": "Estrangeiros só tiram dinheiro da bolsa em dezembro - mas XP vê Ibovespa a 205 mil pontos - Valor Investe",
-    "fonte": "Google News Acoes",
-    "publicado": "09/12 16:35",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A saída de estrangeiros da bolsa em dezembro pode ser um movimento sazonal, mas a projeção otimista da XP sugere confiança no mercado brasileiro. Se os fluxos de capital estrangeiro retornarem no início do ano, o Ibovespa pode atingir os níveis projetados.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1796859051.1716595,
-    "titulo": "Novo acordo entre Congresso e governo reduz corte de emendas para R$ 5,7 bilhões, dizem fontes",
-    "titulo_original": "Novo acordo entre Congresso e governo reduz corte de emendas para R$ 5,7 bilhões, dizem fontes",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 20:05",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A redução no corte das emendas parlamentares representa uma negociação fiscal entre os poderes. Se aprovado, o impacto no orçamento será menor do que o inicialmente proposto; caso haja alterações que aumentem o corte, a pressão fiscal pode ser maior.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796859056.0509655,
-    "titulo": "Plenário do Senado aprova, em votação simbólica, alíquota de 10,5% da CBS",
-    "titulo_original": "Plenário do Senado aprova, em votação simbólica, alíquota de 10,5% da CBS",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 19:36",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação da alíquota da CBS é uma decisão concreta sobre a política tributária. Se a alíquota aprovada for inferior à meta de arrecadação, pode haver necessidade de ajustes orçamentários; se a meta for mantida, o impacto na arrecadação será o esperado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796859060.922512,
-    "titulo": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6%",
-    "titulo_original": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6%",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 19:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A elevação na projeção de inflação pelo Copom sugere um cenário de maior pressão inflacionária futura. Se as próximas divulgações de inflação vierem acima do esperado, o Banco Central pode manter um tom mais restritivo; se os dados mostrarem arrefecimento, pode haver espaço para flexibilização.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796859065.7622385,
-    "titulo": "CMO rejeita destaques e aprova projeto de Lei de Diretrizes Orçamentárias 2027",
-    "titulo_original": "CMO rejeita destaques e aprova projeto de Lei de Diretrizes Orçamentárias 2027",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 18:04",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação do PLDO pela CMO é um passo importante na definição das diretrizes orçamentárias. A blindagem de certas despesas contra contingenciamento pode impactar a flexibilidade fiscal do governo; se o projeto for aprovado sem alterações significativas, a alocação de recursos seguirá o planejado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796859071.537425,
-    "titulo": "Mudança em regra de ativos diferidos gera tensão entre bancos",
-    "titulo_original": "Mudança em regra de ativos diferidos gera tensão entre bancos",
-    "fonte": "Valor Economico",
-    "publicado": "09/12 19:05",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alteração nas regras de DTAs é uma decisão fiscal com potencial impacto no setor bancário. Se a mudança for mantida e gerar os efeitos temidos por um dos grupos, pode haver repercussões no crédito e na arrecadação; se a alteração for revertida ou mitigada, o impacto será menor.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796902281.8011496,
     "titulo": "BC foi inconsistente com seu próprio modelo ao manter a Selic, diz Fabio Kanczuk",
     "titulo_original": "BC foi inconsistente com seu próprio modelo ao manter a Selic, diz Fabio Kanczuk",
@@ -1197,6 +829,117 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "O anúncio de proventos pela Petrobras representa uma distribuição de lucros aos acionistas. Se a empresa mantiver sua política de dividendos, isso pode indicar estabilidade em sua geração de caixa, mas o impacto direto em canais macroeconômicos não é explicitado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796988650.9923637,
+    "titulo": "Exterior pesa sobre câmbio e bolsa, mas juros recuam após Copom",
+    "titulo_original": "Exterior pesa sobre câmbio e bolsa, mas juros recuam após Copom - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "11/12 05:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A notícia indica uma dicotomia entre o cenário externo e a política monetária doméstica. Se o exterior continuar a pressionar o câmbio e a bolsa, o Banco Central pode ter que reavaliar sua política de juros. Caso a pressão externa diminua, a tendência de queda nos juros pode se manter.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796988655.9739583,
+    "titulo": "Selic Parada e Fed em Alta: o Dólar Já Olha para Brasília",
+    "titulo_original": "Selic Parada e Fed em Alta: o Dólar Já Olha para Brasília - Forbes Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "11/12 05:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A divergência entre a política de juros do Brasil e dos EUA pode estar gerando volatilidade no câmbio. Se o Banco Central do Brasil mantiver a Selic em patamares elevados, isso pode atrair capital estrangeiro e fortalecer o real; caso contrário, a pressão sobre o dólar pode aumentar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796988660.8772466,
+    "titulo": "Taxas dos Treasuries rondam os ajustes, com viés de queda em meio a ‘sell-off’ nas bolsas globais",
+    "titulo_original": "Taxas dos Treasuries rondam os ajustes, com viés de queda em meio a ‘sell-off’ nas bolsas globais",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 08:20",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A busca por ativos de proteção em meio a um sell-off global tende a pressionar as taxas de juros para baixo. Se o cenário de aversão ao risco persistir, podemos ver uma continuidade dessa tendência nos Treasuries; caso contrário, uma recuperação nas bolsas pode reverter esse movimento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796988665.9447236,
+    "titulo": "Gadi Eisenkot é confirmado como novo primeiro-ministro de Israel",
+    "titulo_original": "Gadi Eisenkot foi confirmado nesta quinta-feira (10) como o novo primeiro-ministro de Israel, o 15º a assumir a liderança do governo do país. Com a aprovação do Parlamento e após semanas de duras negociações, o ex-chefe das Forças Armadas encerra a - Instagram",
+    "fonte": "Google News Geopolitica",
+    "publicado": "11/12 05:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A confirmação de Gadi Eisenkot como primeiro-ministro de Israel marca uma mudança política no país. Se sua gestão for marcada por estabilidade e foco em questões econômicas, isso pode ter um impacto positivo na região; caso contrário, a instabilidade política pode persistir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1796988675.338819,
+    "titulo": "O sell-off do mercado se aprofunda, mas há uma reviravolta hoje",
+    "titulo_original": "The market selloff deepens but there's a bit of a twist today",
+    "fonte": "ForexLive",
+    "publicado": "11/12 05:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A dinâmica atual do mercado, com ações em queda, títulos em alta e dólar em baixa, sugere uma busca por segurança. Se essa tendência de aversão ao risco se mantiver, os juros de longo prazo podem continuar em queda; caso contrário, uma recuperação nas bolsas pode reverter esse cenário.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796988675.3781524,
+    "titulo": "Dow Jones Futuro cai com cautela sobre IA e petróleo desaba 4%",
+    "titulo_original": "Dow Jones Futuro cai com cautela sobre IA e petróleo desaba 4% - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "11/12 05:39",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda no Dow Jones Futuro e no petróleo reflete preocupações com o setor de tecnologia e a dinâmica de oferta/demanda de energia. Se a cautela com IA se dissipar e a oferta de petróleo se estabilizar, podemos ver uma recuperação nesses mercados; caso contrário, a tendência de baixa pode persistir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796988675.3797197,
+    "titulo": "FIIs e Fiagros entram na taxação de 5% sobre títulos antes isentos; veja o que muda",
+    "titulo_original": "FIIs e Fiagros entram na taxação de 5% sobre títulos antes isentos; veja o que muda",
+    "fonte": "Money Times",
+    "publicado": "11/12 07:47",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A nova taxação sobre FIIs e Fiagros pode alterar a atratividade desses investimentos. Se a taxação impactar significativamente a rentabilidade líquida, investidores podem buscar alternativas; caso contrário, o efeito pode ser mais contido, dependendo da performance dos fundos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1796988675.3895178,
+    "titulo": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11",
+    "titulo_original": "Ibovespa hoje acompanha IPCA, prévia do PIB e discursos do Fed nesta sexta, 11 - Exame",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "11/12 05:06",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego",
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A agenda econômica desta sexta-feira, com dados de inflação, atividade e falas do Fed, pode gerar volatilidade no Ibovespa. Se os dados de inflação e PIB vierem acima do esperado e o Fed sinalizar juros mais altos por mais tempo, o índice pode sofrer pressão de baixa; caso contrário, uma leitura positiva pode impulsionar o mercado.",
     "is_stocks": true
   }
 ]
