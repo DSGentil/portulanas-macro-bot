@@ -1,75 +1,5 @@
 [
   {
-    "_timestamp": 1796908559.695091,
-    "titulo": "Camilo Santana volta atrás e avisa que vai tirar mudança sobre folga na escala 5x2 da PEC do ajuste fiscal",
-    "titulo_original": "Camilo Santana volta atrás e avisa que vai tirar mudança sobre folga na escala 5x2 da PEC do ajuste fiscal",
-    "fonte": "Folha Mercado",
-    "publicado": "10/12 08:51",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A retirada da mudança sobre a folga na escala 5x2 da PEC do ajuste fiscal indica uma negociação e possível concessão do governo em relação a pontos sensíveis da proposta. Se a PEC for aprovada sem essa alteração, o impacto sobre os trabalhadores e o mercado de trabalho será menor do que o previsto inicialmente.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796908564.892902,
-    "titulo": "Produção de óleo no pré-sal deve ficar entre 1,8 milhão e 2 milhões de barris por dia, diz PPSA",
-    "titulo_original": "Produção de óleo no pré-sal deve ficar entre 1,8 milhão e 2 milhões de barris por dia, diz PPSA",
-    "fonte": "Valor Economico",
-    "publicado": "10/12 09:49",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de produção de óleo no pré-sal pela PPSA indica uma continuidade na exploração e potencial de arrecadação fiscal. Se a produção se mantiver nesse patamar, o governo poderá contar com receitas significativas para financiar políticas públicas ou reduzir o déficit fiscal.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796908572.435179,
-    "titulo": "Relator da PEC fiscal deve retirar repasse direto de receitas do pré-sal a fundo privado",
-    "titulo_original": "Relator da PEC fiscal deve retirar repasse direto de receitas do pré-sal a fundo privado",
-    "fonte": "Valor Economico",
-    "publicado": "10/12 09:43",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A retirada do dispositivo de repasse direto de receitas do pré-sal a um fundo privado na PEC do ajuste fiscal pode indicar uma mudança na estratégia fiscal do governo. Se essa alteração for confirmada, as receitas do pré-sal voltarão a passar pelo Orçamento federal, com possíveis impactos na alocação de recursos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796908577.6432488,
-    "titulo": "Ouro ronda estabilidade enquanto investidores avaliam sinais do Fed para próximo ano",
-    "titulo_original": "Ouro ronda estabilidade enquanto investidores avaliam sinais do Fed para próximo ano",
-    "fonte": "Valor Economico",
-    "publicado": "10/12 10:06",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A decisão do Fed de elevar juros e sinalizar aperto futuro tende a manter o ouro sob pressão, pois taxas mais altas tornam ativos de renda fixa mais atrativos. Se as próximas comunicações do Fed indicarem uma pausa ou reversão nesse ciclo de aperto, o ouro pode encontrar espaço para recuperação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1796908650.0933785,
-    "titulo": "Entenda o que são DTAs e como esses ativos fiscais afetam os bancos e ameaçam o crédito em 2027",
-    "titulo_original": "Entenda o que são DTAs e como esses ativos fiscais afetam os bancos e ameaçam o crédito em 2027",
-    "fonte": "Valor Economico",
-    "publicado": "10/12 10:02",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A inclusão dos DTAs no pacote de ajuste fiscal pode ter implicações significativas para o setor bancário e o crédito. Se a regulamentação sobre DTAs for implementada de forma a restringir a capacidade dos bancos, isso pode afetar a disponibilidade de crédito na economia.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1796915745.5156367,
     "titulo": "Dólar abaixo de R$ 5,70 trava soja no país sob alerta climático - Agrolink",
     "titulo_original": "Dólar abaixo de R$ 5,70 trava soja no país sob alerta climático - Agrolink",
@@ -1205,5 +1135,112 @@
     "origem": "externa",
     "leitura_critica": "A declaração de Trump sobre um cessar-fogo na Ucrânia, se confirmada e respeitada por ambas as partes, poderia trazer um alívio temporário no conflito. No entanto, a ausência de confirmação por parte da Ucrânia e a natureza das declarações de Trump indicam que a situação permanece volátil e sujeita a mudanças.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1797021045.5083783,
+    "titulo": "Governo confirma novo salário mínimo de 2027; confira valor",
+    "titulo_original": "Governo confirma novo salário mínimo de 2027; confira valor",
+    "fonte": "Money Times",
+    "publicado": "11/12 17:28",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O reajuste do salário mínimo para 2027, atrelado à inflação, busca manter o poder de compra da população. Se a inflação nos próximos anos se mantiver controlada, o aumento real do salário mínimo poderá impulsionar o consumo; caso contrário, o poder de compra pode ser corroído.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797021050.789249,
+    "titulo": "Ata do Copom e decisões de juros marcam a última semana cheia do ano - VEJA",
+    "titulo_original": "Ata do Copom e decisões de juros marcam a última semana cheia do ano - VEJA",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "11/12 16:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A divulgação da ata do Copom é crucial para entender os próximos passos da política monetária brasileira. Se a ata indicar um tom mais cauteloso, pode sinalizar uma pausa ou desaceleração no ciclo de cortes de juros; se for mais assertiva, pode reforçar expectativas de continuidade.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797021056.018852,
+    "titulo": "Tomate dispara 43% em novembro e tem maior alta desde 2018; veja o que mais subiu ou baixou",
+    "titulo_original": "Tomate dispara 43% em novembro e tem maior alta desde 2018; veja o que mais subiu ou baixou",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 13:56",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A forte alta no preço do tomate em novembro, a maior desde 2018, é um indicador de pressão inflacionária em alimentos. Se esse tipo de volatilidade se estender a outros produtos essenciais, pode impactar o poder de compra das famílias e exigir atenção da política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797021061.0307317,
+    "titulo": "BCE considera “criptografia ágil” para proteger euro digital",
+    "titulo_original": "BCE considera “criptografia ágil” para proteger euro digital",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 16:44",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A busca do BCE por \"criptografia ágil\" para o euro digital demonstra a preocupação com a segurança em um cenário de avanços tecnológicos rápidos. Se a implementação for bem-sucedida, pode servir de modelo para outros bancos centrais na proteção de moedas digitais contra ameaças futuras.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797021067.4649081,
+    "titulo": "Uber diz que Cide e reforma vão elevar em 95% a carga de impostos da empresa",
+    "titulo_original": "Uber diz que Cide e reforma vão elevar em 95% a carga de impostos da empresa",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 17:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento expressivo na carga tributária para empresas de tecnologia, como o Uber, pode impactar diretamente os custos dos serviços oferecidos aos consumidores. Se essa elevação se concretizar, é provável que vejamos repasses de preços ou uma reavaliação dos modelos de negócio no país.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797021067.4665658,
+    "titulo": "Veja como cada deputado votou na PEC do ajuste fiscal",
+    "titulo_original": "Veja como cada deputado votou na PEC do ajuste fiscal",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 14:11",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação da PEC do ajuste fiscal pela Câmara dos Deputados representa um passo importante na consolidação das contas públicas. Se o texto for mantido em sua forma atual e aprovado no Senado, pode sinalizar um cenário de maior controle fiscal, o que tende a ser positivo para a confiança dos investidores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797021067.4681451,
+    "titulo": "S&P rebaixa ‘perfil de crédito individual’ do Banco do Brasil, mas reafirma rating",
+    "titulo_original": "S&P rebaixa ‘perfil de crédito individual’ do Banco do Brasil, mas reafirma rating",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 17:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O rebaixamento do perfil de crédito individual do Banco do Brasil pela S&P, apesar da manutenção do rating geral, sinaliza preocupações com a rentabilidade futura devido a problemas no agronegócio. Se os desafios no setor persistirem, o banco pode enfrentar maior dificuldade em acessar capital ou ter custos de captação elevados.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797021067.4697044,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa volta a subir, com VALE3 e ITUB4; dólar cai - InfoMoney",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa volta a subir, com VALE3 e ITUB4; dólar cai - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "11/12 16:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A alta do Ibovespa, com destaque para VALE3 e ITUB4, e a queda do dólar indicam um movimento de maior apetite ao risco no mercado doméstico. Se essa tendência se mantiver, pode favorecer a entrada de capital estrangeiro em renda variável e pressionar o dólar para baixo.",
+    "is_stocks": true
   }
 ]
