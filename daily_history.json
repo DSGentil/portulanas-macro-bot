@@ -1024,5 +1024,148 @@
     "origem": "domestica",
     "leitura_critica": "O objetivo da B3 de evitar a migração de empresas para Nova York sugere uma preocupação com a competitividade do mercado brasileiro. Se a B3 conseguir implementar medidas eficazes para atrair e reter listadas, isso pode fortalecer o mercado de capitais doméstico; caso contrário, a tendência de êxodo pode se intensificar.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797002152.8095448,
+    "titulo": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022 sob efeito do El Niño",
+    "titulo_original": "Inflação acelera a 0,36% em novembro, e alimentos têm maior alta desde 2022 sob efeito do El Niño",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 09:01",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aceleração da inflação em novembro, impulsionada por alimentos, reforça a pressão sobre o poder de compra e pode influenciar as decisões futuras do Banco Central. Se o El Niño continuar a afetar as safras, a pressão sobre os preços de alimentos pode persistir; caso contrário, uma melhora nas condições climáticas pode aliviar essa pressão.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797002160.7755442,
+    "titulo": "Da Black Friday a El Niño: por que a inflação deve ganhar ainda mais força em dezembro",
+    "titulo_original": "Da Black Friday a El Niño: por que a inflação deve ganhar ainda mais força em dezembro",
+    "fonte": "Money Times",
+    "publicado": "11/12 11:05",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva de inflação mais forte em dezembro, combinada com a manutenção da Selic em <b>13,75%</b>, indica um cenário de juros elevados por mais tempo. Se os riscos inflacionários se materializarem, o Banco Central pode adiar cortes na Selic; caso contrário, a convergência para as metas pode permitir uma redução antecipada.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797002167.8251436,
+    "titulo": "LCI e LCA vão pagar 5% de IR a partir de 2027; veja o que muda e o que continua isento",
+    "titulo_original": "LCI e LCA vão pagar 5% de IR a partir de 2027; veja o que muda e o que continua isento",
+    "fonte": "Money Times",
+    "publicado": "11/12 10:44",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A tributação de <b>5%</b> sobre rendimentos de LCIs e LCAs a partir de 2027 altera a rentabilidade desses investimentos de renda fixa. Se a alíquota for mantida, os investidores precisarão recalcular suas estratégias; caso haja alguma alteração no projeto de lei, o impacto pode ser diferente.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797002175.9740362,
+    "titulo": "PEC do ajuste fiscal: Câmara derruba limite para doações de empresas a campanhas eleitorais",
+    "titulo_original": "PEC do ajuste fiscal: Câmara derruba limite para doações de empresas a campanhas eleitorais",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 11:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A derrubada do limite para doações empresariais em campanhas eleitorais pela Câmara pode alterar o cenário político-financeiro. Se essa decisão for mantida, pode haver um aumento no financiamento de campanhas por empresas; caso contrário, a volta das restrições pode impactar a dinâmica eleitoral.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797002186.693786,
+    "titulo": "Estresse com IA vai além das bolsas e eleva risco de crédito das big techs",
+    "titulo_original": "Estresse com IA vai além das bolsas e eleva risco de crédito das big techs",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 12:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Se as preocupações com o endividamento das big techs persistirem, o custo de capital para essas empresas pode aumentar. Caso a narrativa de IA se mostre sustentável e gere lucros consistentes, a percepção de risco de crédito pode diminuir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797002186.6957154,
+    "titulo": "Wall Street opera sem direção única após derrocada da véspera com temor sobre IA",
+    "titulo_original": "Wall Street opera sem direção única após derrocada da véspera com temor sobre IA",
+    "fonte": "Money Times",
+    "publicado": "11/12 11:45",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A falta de direção em Wall Street reflete a cautela dos investidores diante das incertezas no setor de IA e a volatilidade do petróleo. Se os resultados corporativos do setor de tecnologia superarem as expectativas, isso pode impulsionar os índices para cima; caso contrário, a pressão vendedora pode continuar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797002186.6974366,
+    "titulo": "É hora de comprar: BTG inicia cobertura da Anthropic (ANT) e enxerga potencial de alta de 40%; veja o porquê",
+    "titulo_original": "É hora de comprar: BTG inicia cobertura da Anthropic (ANT) e enxerga potencial de alta de 40%; veja o porquê",
+    "fonte": "Money Times",
+    "publicado": "11/12 11:42",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recomendação do BTG Pactual sobre a Anthropic sugere otimismo com o setor de IA. Se a empresa entregar os resultados esperados, a projeção de alta pode se concretizar; caso contrário, a recomendação pode ser revista.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797002186.6992044,
+    "titulo": "Bolsas rondam a estabilidade e operam voláteis após o estresse da véspera",
+    "titulo_original": "Bolsas rondam a estabilidade e operam voláteis após o estresse da véspera",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 11:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A volatilidade nas bolsas americanas reflete a incerteza sobre o impacto dos juros altos no financiamento de IA. Se os discursos do Fed indicarem manutenção da política monetária restritiva, a pressão sobre o setor de tecnologia pode persistir; se houver sinais de flexibilização, o mercado pode reagir positivamente.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797002186.7009346,
+    "titulo": "B3 prevê elevar investimentos em até 77% em 2027, para R$ 460 milhões - InfoMoney",
+    "titulo_original": "B3 prevê elevar investimentos em até 77% em 2027, para R$ 460 milhões - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "11/12 10:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O aumento previsto nos investimentos da B3 indica uma estratégia de expansão e desenvolvimento. Se os investimentos se concretizarem e gerarem os retornos esperados, isso pode fortalecer a infraestrutura do mercado financeiro brasileiro; caso contrário, pode representar um custo adicional sem o devido retorno.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797002186.7026103,
+    "titulo": "Com ações em queda, Nvidia zera ganhos após retorno de Huang ao comando",
+    "titulo_original": "Com ações em queda, Nvidia zera ganhos após retorno de Huang ao comando",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 08:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nas ações da Nvidia após o retorno de Jensen Huang ao comando sugere que o mercado pode estar reavaliando as perspectivas da empresa. Se a liderança de Huang trouxer novas estratégias bem-sucedidas, as ações podem se recuperar; caso contrário, a tendência de queda pode persistir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797002186.7043316,
+    "titulo": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
+    "titulo_original": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2% - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "11/12 11:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda das petroleiras na Bolsa acompanha o tombo do petróleo, indicando sensibilidade do setor às variações do preço da commodity. Se o petróleo se recuperar, as ações das petroleiras podem apresentar uma recuperação; caso contrário, a pressão vendedora pode continuar.",
+    "is_stocks": true
   }
 ]
