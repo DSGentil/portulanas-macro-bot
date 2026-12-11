@@ -1167,5 +1167,91 @@
     "origem": "externa",
     "leitura_critica": "A queda das petroleiras na Bolsa acompanha o tombo do petróleo, indicando sensibilidade do setor às variações do preço da commodity. Se o petróleo se recuperar, as ações das petroleiras podem apresentar uma recuperação; caso contrário, a pressão vendedora pode continuar.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797007548.5075116,
+    "titulo": "Para não esquecer",
+    "titulo_original": "Para não esquecer",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 13:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A crítica ao fundo de investimentos sugere que a medida pode não atingir seus objetivos de ajuste fiscal e produtividade. Se a PEC for aprovada com essa estrutura, pode haver um impacto negativo na percepção de credibilidade fiscal do país; caso contrário, uma revisão da proposta poderia sinalizar um compromisso mais forte com o ajuste.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797007557.3215554,
+    "titulo": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar",
+    "titulo_original": "Dólar hoje devolve parte dos ganhos da véspera com IPCA e fiscal no radar - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "11/12 10:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "decisao_fiscal_regulatoria",
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A influência do IPCA e do cenário fiscal na cotação do dólar demonstra a sensibilidade do mercado a esses indicadores. Se os dados de inflação vierem acima do esperado ou se houver novas incertezas fiscais, o dólar pode retomar sua alta; por outro lado, dados de inflação controlada e avanços na agenda fiscal poderiam sustentar uma desvalorização da moeda.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797007564.0103745,
+    "titulo": "Nova equipe econômica terá que construir credibilidade, diz CEO da SulAmérica Investimentos",
+    "titulo_original": "Nova equipe econômica terá que construir credibilidade, diz CEO da SulAmérica Investimentos",
+    "fonte": "Folha Mercado",
+    "publicado": "11/12 12:14",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A necessidade de construir credibilidade na gestão fiscal é um ponto crucial para a confiança dos investidores. Se a nova equipe econômica conseguir apresentar e implementar medidas eficazes para controle da dívida pública, isso pode melhorar a percepção de risco do país e atrair investimentos; caso contrário, a falta de credibilidade pode gerar pressões sobre os juros e o câmbio.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797007570.4147372,
+    "titulo": "STF analisa proposta para vetar delegados da PF em gabinetes de ministros na segunda-feira",
+    "titulo_original": "STF analisa proposta para vetar delegados da PF em gabinetes de ministros na segunda-feira",
+    "fonte": "Valor Economico",
+    "publicado": "11/12 13:15",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão do STF sobre a atuação de policiais em gabinetes ministeriais pode ter implicações na governança e na relação entre as instituições. Se a proposta for aprovada, pode sinalizar uma maior autonomia do Judiciário em relação a órgãos de investigação; caso contrário, a manutenção do status quo pode gerar debates sobre a influência de forças de segurança em decisões judiciais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797007577.7582483,
+    "titulo": "Estrangeiros retiram R$ 1,9 bilhão na B3 em 9 de dezembro",
+    "titulo_original": "Estrangeiros retiram R$ 1,9 bilhão na B3 em 9 de dezembro - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "11/12 11:40",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A retirada de capital estrangeiro da bolsa brasileira é um sinal de aversão ao risco ou de busca por melhores oportunidades em outros mercados. Se essa tendência de saída de capital se mantiver, pode pressionar o mercado acionário local; caso contrário, uma reversão no fluxo poderia indicar um aumento da confiança dos investidores estrangeiros no Brasil.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797007577.7599335,
+    "titulo": "B3 (B3SA3) permite negociar cenários de inflação com contratos a partir de R$ 0,01",
+    "titulo_original": "B3 (B3SA3) permite negociar cenários de inflação com contratos a partir de R$ 0,01 - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Acoes",
+    "publicado": "11/12 13:30",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A iniciativa da B3 de permitir a negociação de cenários de inflação com contratos de baixo valor pode democratizar o acesso a instrumentos de hedge e especulação relacionados à inflação. Se essa ferramenta for amplamente utilizada, pode aumentar a liquidez e a eficiência na precificação de riscos inflacionários, embora o impacto direto na inflação em si seja indireto.",
+    "is_stocks": true
   }
 ]
