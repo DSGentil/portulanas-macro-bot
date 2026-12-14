@@ -753,5 +753,97 @@
     "origem": "domestica",
     "leitura_critica": "O balanço positivo das ações contra a sonegação fiscal pela CIRA indica um esforço contínuo na fiscalização tributária. Se essas ações resultarem em aumento da arrecadação e em maior conformidade fiscal, isso pode beneficiar as contas públicas; caso contrário, a eficácia dessas medidas precisará ser avaliada em longo prazo.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797286027.866518,
+    "titulo": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
+    "titulo_original": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 18:47",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Se o adiamento for aprovado, o setor imobiliário terá mais tempo para se adaptar às novas regulamentações. Caso contrário, a entrada em vigor das regras em 2027 poderá gerar impactos no mercado de crédito imobiliário.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797286033.1247118,
+    "titulo": "Avenia planeja compra da Woovi para integrar Pix a pagamentos internacionais",
+    "titulo_original": "Avenia planeja compra da Woovi para integrar Pix a pagamentos internacionais",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 18:29",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A potencial aquisição da Woovi pela Avenia visa expandir a atuação do Pix para o mercado internacional. Se aprovada pelo Banco Central, a operação pode impulsionar a internacionalização dos pagamentos brasileiros e criar novas oportunidades de negócio.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797286038.4522603,
+    "titulo": "Dólar à vista avança em linha com exterior e perspectiva de juros altos nos EUA",
+    "titulo_original": "Dólar à vista avança em linha com exterior e perspectiva de juros altos nos EUA",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 17:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A valorização do dólar, atrelada à política monetária restritiva dos EUA, tende a pressionar outras moedas e commodities. Se o Federal Reserve mantiver sua postura de juros altos, o dólar pode continuar forte, impactando o fluxo de capitais e o custo de importações.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797286043.7956593,
+    "titulo": "Soja intensifica baixas em Chicago com colheita mais próxima no Brasil e pressão sobre os prêmios",
+    "titulo_original": "Soja intensifica baixas em Chicago com colheita mais próxima no Brasil e pressão sobre os prêmios - Notícias Agrícolas",
+    "fonte": "Google News Commodities",
+    "publicado": "14/12 13:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A expectativa de uma safra brasileira robusta e a pressão sobre os prêmios indicam um cenário de oferta favorável para a soja. Se a colheita brasileira se confirmar forte, isso pode manter os preços sob pressão no mercado internacional.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797286090.2002695,
+    "titulo": "FT: Negócios de dívida com IA lastreada em chips ultrapassam US$ 200 bilhões",
+    "titulo_original": "FT: Negócios de dívida com IA lastreada em chips ultrapassam US$ 200 bilhões",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 18:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O volume expressivo de dívidas lastreadas em chips para IA indica um forte investimento no setor. Se a demanda por esses componentes se mantiver alta e os retornos dos investimentos em IA se concretizarem, o mercado de dívida corporativa pode continuar aquecido.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797286090.201736,
+    "titulo": "Goldman Sachs reduz previsão de PIB dos EUA para 2027 para 2,0% de 2,3%",
+    "titulo_original": "Goldman Sachs trims 2027 US GDP forecast to 2.0% from 2.3%",
+    "fonte": "ForexLive",
+    "publicado": "14/12 17:05",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A revisão para baixo do PIB e o aumento da probabilidade de recessão nos EUA pelo Goldman Sachs sugerem um cenário econômico mais desafiador. Se as condições financeiras apertadas persistirem, o impacto no crescimento econômico pode ser mais acentuado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797286090.2030513,
+    "titulo": "Ações da Vale fecham em queda de mais de 4% com terceira baixa seguida do minério",
+    "titulo_original": "Ações da Vale fecham em queda de mais de 4% com terceira baixa seguida do minério - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "14/12 18:28",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda nas ações da Vale está diretamente ligada à desvalorização do minério de ferro. Se os preços do minério continuarem em trajetória de baixa, isso pode pressionar ainda mais o desempenho das ações da mineradora.",
+    "is_stocks": true
   }
 ]
