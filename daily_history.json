@@ -361,5 +361,83 @@
     "origem": "externa",
     "leitura_critica": "A notícia descreve ataques cibernéticos em agências governamentais dos EUA, aproveitando uma vulnerabilidade em software. Embora represente um risco de segurança cibernética, a notícia não estabelece uma conexão direta com os canais macroeconômicos de interesse para o WDO.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797261341.2352526,
+    "titulo": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
+    "titulo_original": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 11:42",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A redução nas projeções de déficit primário para 2026 e 2027, embora ainda apresentem saldos negativos, pode ser interpretada como um sinal de melhora na percepção fiscal. Se o governo conseguir cumprir as metas de superávit estabelecidas para os anos seguintes, isso pode contribuir para a estabilização da dívida bruta.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797261347.6267025,
+    "titulo": "Maioria das empresas prevê alta no investimento em automação com o fim da escala 6x1, aponta pesquisa do BC",
+    "titulo_original": "Maioria das empresas prevê alta no investimento em automação com o fim da escala 6x1, aponta pesquisa do BC",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 11:27",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A expectativa de aumento no investimento em automação, motivada pela mudança na jornada de trabalho, pode impulsionar a produtividade no longo prazo. Contudo, o aumento previsto no custo da folha salarial pode pressionar os custos das empresas no curto e médio prazo; o impacto final dependerá da capacidade de repasse desses custos ou de ganhos de eficiência.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797261353.0522332,
+    "titulo": "Soja atinge R$ 161,34 e comercialização trava",
+    "titulo_original": "Soja atinge R$ 161,34 e comercialização trava - Agrolink",
+    "fonte": "Google News Commodities",
+    "publicado": "14/12 11:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O preço da soja a R$ 161,34 indica um patamar elevado, mas o travamento da comercialização sugere que fatores como expectativas de safra futura ou custos de armazenamento podem estar influenciando a decisão dos produtores. Se a comercialização não avançar, isso pode gerar pressão sobre os preços no futuro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797261358.2947843,
+    "titulo": "Soja: Exportações de farelo registram um recorde",
+    "titulo_original": "Soja: Exportações de farelo registram um recorde - Sociedade Nacional de Agricultura",
+    "fonte": "Google News Commodities",
+    "publicado": "14/12 10:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O recorde nas exportações de farelo de soja é um indicador positivo para o setor agropecuário brasileiro. Se essa demanda se mantiver, pode impulsionar a produção e a rentabilidade dos produtores de soja.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797261365.5007176,
+    "titulo": "Bolsas de NY sobem após estresse em ativos de inteligência artificial",
+    "titulo_original": "Bolsas de NY sobem após estresse em ativos de inteligência artificial",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 11:49",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A recuperação das bolsas de NY, impulsionada pelo setor de tecnologia, sugere uma possível diminuição do estresse em ativos de IA. No entanto, a persistência da perspectiva de juros mais altos pelo Fed pode limitar o ímpeto de alta no curto prazo; se os próximos dados de inflação e atividade econômica indicarem desaceleração, o Fed pode rever sua postura.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797261365.5016446,
+    "titulo": "Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério",
+    "titulo_original": "Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "14/12 10:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda nas ações da Vale e siderúrgicas, atrelada à desvalorização do minério de ferro, indica uma pressão negativa sobre o setor. Se o preço do minério continuar a cair, isso pode afetar os resultados financeiros dessas empresas; uma recuperação no preço do minério seria necessária para reverter essa tendência.",
+    "is_stocks": true
   }
 ]
