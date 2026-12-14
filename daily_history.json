@@ -439,5 +439,126 @@
     "origem": "domestica",
     "leitura_critica": "A queda nas ações da Vale e siderúrgicas, atrelada à desvalorização do minério de ferro, indica uma pressão negativa sobre o setor. Se o preço do minério continuar a cair, isso pode afetar os resultados financeiros dessas empresas; uma recuperação no preço do minério seria necessária para reverter essa tendência.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797266759.792863,
+    "titulo": "Boletim Cambial (14/12): Euro e Dólar PTAX - TradeMap",
+    "titulo_original": "Boletim Cambial (14/12): Euro e Dólar PTAX - TradeMap",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "14/12 13:13",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O boletim cambial fornece informações sobre as taxas de câmbio do Euro e Dólar PTAX. Acompanhar essas taxas é fundamental para entender a dinâmica do mercado de câmbio, mas a notícia em si não detalha os fatores que influenciaram essas cotações.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797266767.4555285,
+    "titulo": "Mercados hoje: ata do Copom no Brasil e reunião do G20 ficam no radar - Bora Investir",
+    "titulo_original": "Mercados hoje: ata do Copom no Brasil e reunião do G20 ficam no radar - Bora Investir",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "14/12 09:24",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A divulgação da ata do Copom e as discussões no G20 são eventos de alta relevância para os mercados. A ata pode trazer nuances sobre a política monetária futura, enquanto o G20 pode influenciar o cenário econômico global e brasileiro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797266776.2533543,
+    "titulo": "A aposta da mesa do Itaú nos juros de médio prazo",
+    "titulo_original": "A aposta da mesa do Itaú nos juros de médio prazo",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 13:18",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva de melhora fiscal e cortes de juros em 2027 sugere um cenário de maior previsibilidade para a renda fixa. Se a política fiscal se mostrar mais robusta do que o esperado, os títulos prefixados de médio prazo podem apresentar um desempenho ainda mais atrativo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797266776.2541234,
+    "titulo": "Dólar opera em alta, com investidores de olho na cúpula do G20 e quadro fiscal brasileiro; Ibovespa cai - G1",
+    "titulo_original": "Dólar opera em alta, com investidores de olho na cúpula do G20 e quadro fiscal brasileiro; Ibovespa cai - G1",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "14/12 09:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A alta do dólar e a queda do Ibovespa refletem a cautela dos investidores diante do quadro fiscal brasileiro e das discussões na cúpula do G20. Se as decisões fiscais anunciadas no G20 forem percebidas como negativas, a pressão sobre o real pode aumentar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797266776.2547534,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação - InfoMoney",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "14/12 10:07",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda do Ibovespa, influenciada por preocupações com a inflação, sugere que o cenário inflacionário pode estar pesando sobre o apetite a risco. Se os próximos dados de inflação vierem acima do esperado, a pressão sobre a bolsa pode se intensificar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797266776.2554173,
+    "titulo": "Agora é o melhor momento para comprar a bolsa brasileira? Saiba o que diz sócia-fundadora da Elitte Capital",
+    "titulo_original": "Agora é o melhor momento para comprar a bolsa brasileira? Saiba o que diz sócia-fundadora da Elitte Capital",
+    "fonte": "Money Times",
+    "publicado": "14/12 12:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A incerteza fiscal é apontada como principal fator de pessimismo na bolsa brasileira. Se o novo governo conseguir apresentar um plano fiscal crível e eficaz, isso pode reverter o cenário de pessimismo e impulsionar o mercado de ações.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797266776.2560608,
+    "titulo": "Wall Street avança com G20 e Fed em foco; Nasdaq sobe 1% em recuperação",
+    "titulo_original": "Wall Street avança com G20 e Fed em foco; Nasdaq sobe 1% em recuperação",
+    "fonte": "Money Times",
+    "publicado": "14/12 11:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O avanço de Wall Street, impulsionado pela recuperação do Nasdaq, sugere um otimismo cauteloso nos mercados globais, influenciado pelas discussões no G20 e pela política monetária do Fed. Se a ata do Copom indicar um aperto monetário mais prolongado, isso pode gerar volatilidade nos mercados brasileiros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797266776.256701,
+    "titulo": "Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas",
+    "titulo_original": "Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 13:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A retomada da produção em Albacora e os investimentos em plataformas pela Petrobras indicam uma expansão da atividade em um setor chave da economia. Se a produção adicional for concretizada e os investimentos gerarem o retorno esperado, isso pode ter um impacto positivo na atividade econômica e nas contas da empresa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797266776.257437,
+    "titulo": "Petrobras lidera lista das 10 empresas mais valiosas da América Latina ao fim de 2026 - Bloomberg Línea Brasil",
+    "titulo_original": "Petrobras lidera lista das 10 empresas mais valiosas da América Latina ao fim de 2026 - Bloomberg Línea Brasil",
+    "fonte": "Google News Acoes",
+    "publicado": "14/12 09:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A liderança da Petrobras entre as empresas mais valiosas da América Latina reflete seu porte e importância no cenário regional. Este é um indicador de valor de mercado corporativo e não afeta diretamente os canais macroeconômicos.",
+    "is_stocks": true
   }
 ]
