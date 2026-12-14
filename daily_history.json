@@ -560,5 +560,86 @@
     "origem": "externa",
     "leitura_critica": "A liderança da Petrobras entre as empresas mais valiosas da América Latina reflete seu porte e importância no cenário regional. Este é um indicador de valor de mercado corporativo e não afeta diretamente os canais macroeconômicos.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797273065.0505953,
+    "titulo": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
+    "titulo_original": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
+    "fonte": "Folha Mercado",
+    "publicado": "14/12 15:21",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A diferença entre o valor arrecadado e o previsto pelo governo com o pacote fiscal pode indicar uma menor eficácia das medidas ou uma projeção inicial mais otimista. Se a arrecadação continuar abaixo do esperado, o governo pode precisar buscar novas fontes de receita ou cortar despesas para cumprir as metas fiscais; se as medidas se mostrarem mais eficazes com o tempo, a diferença pode diminuir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797273072.4867675,
+    "titulo": "Ajuste fiscal não admite exceções",
+    "titulo_original": "Ajuste fiscal não admite exceções",
+    "fonte": "Folha Mercado",
+    "publicado": "14/12 14:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A resistência do Judiciário e do Senado à PEC do ajuste fiscal, apesar do impacto modesto previsto, indica um possível impasse na implementação das medidas de contenção de gastos. Se essa resistência se mantiver, o governo pode ter dificuldades em atingir suas metas fiscais; caso contrário, um acordo pode ser alcançado para viabilizar o ajuste.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797273080.140393,
+    "titulo": "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029 - Estadão",
+    "titulo_original": "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029 - Estadão",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "14/12 13:46",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A elevação da previsão de inflação e a aposta em juros de dois dígitos até 2029 indicam um cenário de persistência inflacionária e política monetária restritiva por mais tempo. Se a inflação continuar em trajetória ascendente, o Banco Central pode ser forçado a manter os juros elevados; caso contrário, uma desaceleração da inflação pode abrir espaço para cortes antecipados.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797273087.5712936,
+    "titulo": "Da controvérsia à uniformização: A taxa Selic nas dívidas civis - Migalhas",
+    "titulo_original": "Da controvérsia à uniformização: A taxa Selic nas dívidas civis - Migalhas",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "14/12 13:40",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A discussão sobre a uniformização da taxa Selic em dívidas civis pode levar a uma maior previsibilidade e padronização nos cálculos de juros. Se houver uma decisão oficial para uniformizar a aplicação da taxa, isso pode simplificar processos judiciais e contratuais; caso contrário, a controvérsia pode persistir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797273098.1838417,
+    "titulo": "Cautela, mas oportunidade: o que as maiores gestoras esperam dos FIIs em 2027, segundo o BTG Pactual",
+    "titulo_original": "Cautela, mas oportunidade: o que as maiores gestoras esperam dos FIIs em 2027, segundo o BTG Pactual",
+    "fonte": "Money Times",
+    "publicado": "14/12 14:29",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva de cautela dos gestores em relação aos FIIs em 2027, devido à deterioração do mercado imobiliário, sugere um cenário de menor apetite por risco neste segmento. Se as condições do mercado imobiliário continuarem a se deteriorar, os FIIs podem apresentar retornos mais modestos; caso contrário, uma melhora nas perspectivas pode reverter essa tendência.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797273098.1846666,
+    "titulo": "Interrupções nos serviços da Meta e da Microsoft colocam cibersegurança e IA novamente em alerta",
+    "titulo_original": "Interrupções nos serviços da Meta e da Microsoft colocam cibersegurança e IA novamente em alerta",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 14:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "As interrupções nos serviços da Meta e Microsoft, em um contexto de crescente uso de IA, destacam a vulnerabilidade de grandes plataformas tecnológicas. Se as empresas não reforçarem suas defesas cibernéticas, incidentes semelhantes podem se repetir, afetando a confiança dos usuários; caso contrário, investimentos em segurança podem mitigar esses riscos.",
+    "is_stocks": true
   }
 ]
