@@ -275,5 +275,91 @@
     "origem": "domestica",
     "leitura_critica": "A ameaça ao suporte dos 164 mil pontos no Ibovespa sugere um momento de fragilidade para o índice. Se esse nível for rompido, pode haver uma aceleração das quedas, refletindo um sentimento de aversão ao risco no mercado ou preocupações com o cenário econômico.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797254177.0561798,
+    "titulo": "Economistas aumentam previsão da inflação no ano e reduzem a do PIB em 2027",
+    "titulo_original": "Economistas aumentam previsão da inflação no ano e reduzem a do PIB em 2027",
+    "fonte": "Folha Mercado",
+    "publicado": "14/12 08:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A revisão para cima da inflação esperada sugere que o Banco Central pode manter uma postura mais cautelosa em relação à política monetária. A redução da projeção do PIB para 2027 indica uma perspectiva de crescimento econômico mais fraca no médio prazo, o que pode influenciar decisões de investimento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797254184.8296783,
+    "titulo": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
+    "titulo_original": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
+    "fonte": "Money Times",
+    "publicado": "14/12 08:39",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A nova alta na projeção da inflação para 2026 sugere que as pressões inflacionárias podem persistir por mais tempo do que o esperado. Isso pode levar o Banco Central a manter uma postura mais restritiva na política monetária, impactando a trajetória dos juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797254199.7697759,
+    "titulo": "Tesouro Direto hoje: prefixados sobem e IPCA+ cai no 1º pregão pós-pacote fiscal",
+    "titulo_original": "Tesouro Direto hoje: prefixados sobem e IPCA+ cai no 1º pregão pós-pacote fiscal",
+    "fonte": "InvestNews",
+    "publicado": "14/12 09:56",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A movimentação nos juros futuros após o anúncio de um pacote fiscal sugere que o mercado está precificando possíveis impactos na trajetória da dívida pública e na política monetária. Se o pacote fiscal não for suficiente para conter a trajetória da dívida, pode haver pressão contínua sobre os juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797254210.9537058,
+    "titulo": "Juros futuros iniciam sessão em alta com risco fiscal e dólar mais forte no radar",
+    "titulo_original": "Juros futuros iniciam sessão em alta com risco fiscal e dólar mais forte no radar",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 09:44",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A alta nos juros futuros, impulsionada pelo risco fiscal e pela força do dólar, indica que o mercado está precificando um cenário de juros mais altos por mais tempo. Se a pauta fiscal não apresentar avanços claros, a pressão sobre os juros pode continuar, impactando a inflação e a atividade econômica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797254225.3032734,
+    "titulo": "Notícias europeias do investingLive: Sentimento de risco se deteriora; nenhum catalisador claro além das falas duras de Trump sobre o Irã",
+    "titulo_original": "investingLive European news wrap: Risk sentiment deteriorates; no clear catalyst except Trump's hawkish Iran remarks",
+    "fonte": "ForexLive",
+    "publicado": "14/12 09:31",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "As falas de Trump sobre o Irã e a postura mais dura do Fed (mencionada em relação a criptomoedas) podem aumentar a aversão ao risco globalmente. Se a tensão geopolítica se intensificar, isso pode pressionar a inflação de commodities e afetar o apetite por ativos de risco, impactando indiretamente o mercado brasileiro.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797254225.3040502,
+    "titulo": "Agências de energia, espacial e de patentes dos EUA são atingidas por nova onda de ataques hackers com IA, mostram dados",
+    "titulo_original": "Agências de energia, espacial e de patentes dos EUA são atingidas por nova onda de ataques hackers com IA, mostram dados",
+    "fonte": "Valor Economico",
+    "publicado": "14/12 09:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A notícia descreve ataques cibernéticos em agências governamentais dos EUA, aproveitando uma vulnerabilidade em software. Embora represente um risco de segurança cibernética, a notícia não estabelece uma conexão direta com os canais macroeconômicos de interesse para o WDO.",
+    "is_stocks": true
   }
 ]
