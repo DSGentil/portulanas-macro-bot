@@ -66,5 +66,72 @@
     "origem": "domestica",
     "leitura_critica": "O crescimento no número de investidores em ETFs indica um aumento do interesse por investimentos em renda variável. Se essa tendência se mantiver, pode sinalizar um maior fluxo de capital para a bolsa, mas a notícia em si não especifica a origem ou destino desse capital de forma a configurar o canal 'fluxo_capital'.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797246048.675597,
+    "titulo": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques",
+    "titulo_original": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "13/12 17:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A divulgação da ata do Copom e do Relatório de Política Monetária fornecerá mais detalhes sobre as justificativas e o cenário prospectivo para a política monetária brasileira. A leitura atenta desses documentos pode indicar os próximos passos do Banco Central em relação à taxa Selic.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797246058.9542468,
+    "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+    "titulo_original": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana - Agência Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "11/12 19:49",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A volatilidade do dólar reflete movimentos de mercado que podem ser influenciados por diversos fatores. A alta semanal, apesar da queda diária, sugere uma tendência de valorização da moeda americana no período.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797246070.8177106,
+    "titulo": "Em meio ao ajuste fiscal, Lula diz que enviará ao Congresso projeto contra supersalários",
+    "titulo_original": "Em meio ao ajuste fiscal, Lula diz que enviará ao Congresso projeto contra supersalários",
+    "fonte": "InvestNews",
+    "publicado": "12/12 13:40",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O envio de um projeto contra supersalários ao Congresso, no contexto de ajuste fiscal, pode representar uma medida de controle de gastos públicos. A aprovação e os detalhes do projeto serão importantes para avaliar seu impacto fiscal efetivo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797246081.5221622,
+    "titulo": "Presidente Lula se reúne com o presidente do Irã, Masoud Pezeshkian — Planalto",
+    "titulo_original": "Presidente Lula se reúne com o presidente do Irã, Masoud Pezeshkian — Planalto - www.gov.br",
+    "fonte": "Google News Geopolitica",
+    "publicado": "12/12 04:09",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "O encontro entre os presidentes do Brasil e do Irã pode ter implicações diplomáticas e comerciais. Se a reunião resultar em acordos ou declarações sobre comércio bilateral, isso poderá ser monitorado quanto a potenciais impactos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797246089.6151423,
+    "titulo": "notícias de câmbio e FX das Américas da investingLive em 11 de dezembro: É um Wrap: Fed fala em altas enquanto petróleo cai 6%",
+    "titulo_original": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
+    "fonte": "ForexLive",
+    "publicado": "11/12 19:19",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "As falas de membros do Fed indicando mais altas de juros reforçam a perspectiva de aperto monetário nos EUA. Se o petróleo continuar em queda, isso pode ter um efeito desinflacionário, mas as decisões de juros do Fed tendem a ter um impacto mais direto no mercado.",
+    "is_stocks": true
   }
 ]
