@@ -1,91 +1,5 @@
 [
   {
-    "_timestamp": 1797254177.0561798,
-    "titulo": "Economistas aumentam previsão da inflação no ano e reduzem a do PIB em 2027",
-    "titulo_original": "Economistas aumentam previsão da inflação no ano e reduzem a do PIB em 2027",
-    "fonte": "Folha Mercado",
-    "publicado": "14/12 08:51",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A revisão para cima da inflação esperada sugere que o Banco Central pode manter uma postura mais cautelosa em relação à política monetária. A redução da projeção do PIB para 2027 indica uma perspectiva de crescimento econômico mais fraca no médio prazo, o que pode influenciar decisões de investimento.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797254184.8296783,
-    "titulo": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
-    "titulo_original": "Economistas projetam nova alta para inflação em 2026; confira o Focus desta segunda-feira (14)",
-    "fonte": "Money Times",
-    "publicado": "14/12 08:39",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A nova alta na projeção da inflação para 2026 sugere que as pressões inflacionárias podem persistir por mais tempo do que o esperado. Isso pode levar o Banco Central a manter uma postura mais restritiva na política monetária, impactando a trajetória dos juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797254199.7697759,
-    "titulo": "Tesouro Direto hoje: prefixados sobem e IPCA+ cai no 1º pregão pós-pacote fiscal",
-    "titulo_original": "Tesouro Direto hoje: prefixados sobem e IPCA+ cai no 1º pregão pós-pacote fiscal",
-    "fonte": "InvestNews",
-    "publicado": "14/12 09:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A movimentação nos juros futuros após o anúncio de um pacote fiscal sugere que o mercado está precificando possíveis impactos na trajetória da dívida pública e na política monetária. Se o pacote fiscal não for suficiente para conter a trajetória da dívida, pode haver pressão contínua sobre os juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797254210.9537058,
-    "titulo": "Juros futuros iniciam sessão em alta com risco fiscal e dólar mais forte no radar",
-    "titulo_original": "Juros futuros iniciam sessão em alta com risco fiscal e dólar mais forte no radar",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 09:44",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A alta nos juros futuros, impulsionada pelo risco fiscal e pela força do dólar, indica que o mercado está precificando um cenário de juros mais altos por mais tempo. Se a pauta fiscal não apresentar avanços claros, a pressão sobre os juros pode continuar, impactando a inflação e a atividade econômica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797254225.3032734,
-    "titulo": "Notícias europeias do investingLive: Sentimento de risco se deteriora; nenhum catalisador claro além das falas duras de Trump sobre o Irã",
-    "titulo_original": "investingLive European news wrap: Risk sentiment deteriorates; no clear catalyst except Trump's hawkish Iran remarks",
-    "fonte": "ForexLive",
-    "publicado": "14/12 09:31",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "As falas de Trump sobre o Irã e a postura mais dura do Fed (mencionada em relação a criptomoedas) podem aumentar a aversão ao risco globalmente. Se a tensão geopolítica se intensificar, isso pode pressionar a inflação de commodities e afetar o apetite por ativos de risco, impactando indiretamente o mercado brasileiro.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797254225.3040502,
-    "titulo": "Agências de energia, espacial e de patentes dos EUA são atingidas por nova onda de ataques hackers com IA, mostram dados",
-    "titulo_original": "Agências de energia, espacial e de patentes dos EUA são atingidas por nova onda de ataques hackers com IA, mostram dados",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 09:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A notícia descreve ataques cibernéticos em agências governamentais dos EUA, aproveitando uma vulnerabilidade em software. Embora represente um risco de segurança cibernética, a notícia não estabelece uma conexão direta com os canais macroeconômicos de interesse para o WDO.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797261341.2352526,
     "titulo": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
     "titulo_original": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
@@ -1209,6 +1123,137 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "O caso de desvio de chips da Nvidia e a renúncia do executivo chinês indicam tensões comerciais e tecnológicas entre EUA e China. Se as restrições à exportação de chips se intensificarem, isso pode afetar a cadeia de suprimentos global e empresas de tecnologia.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797366647.1060843,
+    "titulo": "Dólar fecha quase estável após superar R$ 5,80; Bolsa recua",
+    "titulo_original": "Dólar fecha quase estável após superar R$ 5,80; Bolsa recua - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "15/12 17:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A estabilidade do dólar após superar R$ 5,80 pode indicar um alívio temporário na pressão de alta da moeda, mas a queda da bolsa sugere persistência da aversão ao risco. Se o cenário fiscal brasileiro continuar sob pressão, o dólar pode voltar a testar níveis mais altos, impactando negativamente a bolsa.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797366652.455316,
+    "titulo": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel",
+    "titulo_original": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel - Migalhas",
+    "fonte": "Google News Commodities",
+    "publicado": "15/12 17:21",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão do STJ sobre a alíquota zero de PIS/Cofins para óleo de soja usado em biodiesel representa uma decisão fiscal com impacto direto no setor. Se essa decisão for amplamente aplicada, pode reduzir custos de produção para o setor de biocombustíveis, potencialmente afetando os preços de energia e a inflação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797366657.756784,
+    "titulo": "Exportações agrícolas do Brasil atingem US$ 15,4 bi e batem recorde em novembro",
+    "titulo_original": "Exportações agrícolas do Brasil atingem US$ 15,4 bi e batem recorde em novembro",
+    "fonte": "Folha Mercado",
+    "publicado": "15/12 14:29",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O recorde nas exportações agrícolas brasileiras em novembro, impulsionado por commodities chave, é um indicador positivo para a balança comercial. Se a demanda global por esses produtos se mantiver forte, isso pode sustentar o fluxo de capital para o país e contribuir para o crescimento do PIB.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797366664.1248174,
+    "titulo": "Shell prepara pedido de incentivos de Milei para explorar petróleo na Argentina",
+    "titulo_original": "Shell prepara pedido de incentivos de Milei para explorar petróleo na Argentina",
+    "fonte": "InvestNews",
+    "publicado": "15/12 17:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A busca da Shell por incentivos na Argentina pode indicar um movimento de atração de investimentos estrangeiros para o setor de energia do país. Se as políticas de Milei forem eficazes em atrair capital, isso pode impulsionar a produção de petróleo na região, com potenciais reflexos no mercado global de commodities.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797366671.028921,
+    "titulo": "Em sessão volátil, Ibovespa ronda estabilidade e dólar volta a subir; juros têm leve recuo",
+    "titulo_original": "Em sessão volátil, Ibovespa ronda estabilidade e dólar volta a subir; juros têm leve recuo",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 17:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A volatilidade observada no mercado brasileiro reflete a cautela com o cenário fiscal e a saída de investidores estrangeiros. Se os dados de inflação globais continuarem acima do esperado, isso pode pressionar o Banco Central a manter uma postura mais restritiva, limitando o espaço para cortes de juros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797366671.0308418,
+    "titulo": "Ações para 2027: Santander escala 7 papéis na bolsa brasileira, mas mantém pé atrás com Brasil",
+    "titulo_original": "Ações para 2027: Santander escala 7 papéis na bolsa brasileira, mas mantém pé atrás com Brasil",
+    "fonte": "Money Times",
+    "publicado": "15/12 17:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A seleção de ações pelo Santander sugere que o banco vê oportunidades em empresas resilientes, mesmo diante de incertezas na economia brasileira. Se o cenário macroeconômico doméstico apresentar melhora consistente, o apetite por ações mais cíclicas pode aumentar, alterando o foco das recomendações.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797366671.0326338,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "15/12 14:44",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A oscilação do Ibovespa reflete a reação do mercado à ata do Banco Central e aos dados de inflação, que são cruciais para a definição da política monetária. Se a ata sinalizar um tom mais cauteloso em relação à inflação, isso pode adiar expectativas de cortes de juros, pressionando a bolsa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797366671.0343118,
+    "titulo": "O que impede a Bolsa de decolar? Citi aponta o vilão por trás do desconto do Ibovespa",
+    "titulo_original": "O que impede a Bolsa de decolar? Citi aponta o vilão por trás do desconto do Ibovespa",
+    "fonte": "Money Times",
+    "publicado": "15/12 15:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A visão do Citi de que a Bolsa brasileira está descontada, mas com projeção modesta de valorização, sugere que incertezas macroeconômicas continuam a limitar o potencial de alta. Se o cenário fiscal e de juros domésticos se mostrar mais favorável, a recomendação do Citi pode se tornar mais otimista.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797366671.0359893,
+    "titulo": "Após sobretaxar o aço chinês, governo investiga importações da Coreia do Sul",
+    "titulo_original": "Após sobretaxar o aço chinês, governo investiga importações da Coreia do Sul",
+    "fonte": "InvestNews",
+    "publicado": "15/12 11:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A investigação sobre importações de aço da Coreia do Sul, após sobretaxação do produto chinês, indica uma ação regulatória do governo para proteger a indústria nacional. Se a investigação confirmar práticas de dumping, o governo pode impor novas tarifas, impactando o comércio internacional e a inflação de bens específicos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797366671.0376825,
+    "titulo": "Gringos reduzem apetite por bancos brasileiros, mas Itaú e BTG seguem no radar; confira as preferidas",
+    "titulo_original": "Gringos reduzem apetite por bancos brasileiros, mas Itaú e BTG seguem no radar; confira as preferidas",
+    "fonte": "Money Times",
+    "publicado": "15/12 15:42",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A redução do apetite de investidores estrangeiros por bancos brasileiros, com migração para outros mercados latino-americanos, sinaliza uma aversão ao risco no Brasil. Se as incertezas macroeconômicas persistirem, o fluxo de capital para o país pode continuar restrito, impactando a liquidez e o valuation de ativos.",
     "is_stocks": true
   }
 ]
