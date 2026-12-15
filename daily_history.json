@@ -1,73 +1,5 @@
 [
   {
-    "_timestamp": 1797222085.762326,
-    "titulo": "Com R$ 550 bilhões em dívidas a vencer até 2028, empresas enfrentarão crédito mais caro e restrito",
-    "titulo_original": "Com R$ 550 bilhões em dívidas a vencer até 2028, empresas enfrentarão crédito mais caro e restrito",
-    "fonte": "Folha Mercado",
-    "publicado": "13/12 23:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O volume expressivo de dívidas a vencer em um cenário de juros elevados pode pressionar o fluxo de caixa das empresas. Se a taxa Selic iniciar um ciclo de queda mais acentuado antes de 2027, o custo de rolagem dessas dívidas poderia diminuir, aliviando a pressão sobre o setor corporativo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797222091.2591069,
-    "titulo": "Mercado busca pistas sobre juros em 2027 na última ata do Copom do ano",
-    "titulo_original": "Mercado busca pistas sobre juros em 2027 na última ata do Copom do ano - brazileconomy.com.br",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "13/12 23:08",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A ata do Copom é crucial para entender as expectativas do Banco Central sobre a inflação e o crescimento, influenciando diretamente as projeções de juros. Se a ata sinalizar um viés mais dovish, com foco na convergência da inflação para a meta, isso pode reforçar expectativas de cortes adicionais; caso contrário, um tom mais cauteloso pode indicar a manutenção de juros em patamares mais elevados por mais tempo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797222097.256385,
-    "titulo": "Saída de jovens do mercado de trabalho para estudar pode elevar produtividade, diz economista",
-    "titulo_original": "Saída de jovens do mercado de trabalho para estudar pode elevar produtividade, diz economista",
-    "fonte": "Folha Mercado",
-    "publicado": "13/12 23:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia sugere um impacto futuro na produtividade, o que é um componente da atividade econômica. Se essa tendência de maior qualificação se consolidar, pode haver um efeito positivo de longo prazo na capacidade produtiva do país, mas o impacto imediato no mercado de trabalho é de menor participação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797222102.7117565,
-    "titulo": "Confiança de grandes indústrias do Japão sobe pelo 7º trimestre, puxada pela IA",
-    "titulo_original": "Confiança de grandes indústrias do Japão sobe pelo 7º trimestre, puxada pela IA",
-    "fonte": "Valor Economico",
-    "publicado": "13/12 22:05",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O aumento da confiança industrial no Japão, especialmente em um contexto de demanda por IA, pode indicar uma recuperação da atividade econômica no país. Se essa tendência se mantiver e se refletir em outros indicadores globais, pode haver um impacto indireto no apetite por risco global, mas a notícia em si não detalha essa conexão.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797222102.712045,
-    "titulo": "Número de investidores em ETFs na B3 chega a 1 milhão e quase dobra em quatro anos",
-    "titulo_original": "Número de investidores em ETFs na B3 chega a 1 milhão e quase dobra em quatro anos",
-    "fonte": "Folha Mercado",
-    "publicado": "13/12 23:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O crescimento no número de investidores em ETFs indica um aumento do interesse por investimentos em renda variável. Se essa tendência se mantiver, pode sinalizar um maior fluxo de capital para a bolsa, mas a notícia em si não especifica a origem ou destino desse capital de forma a configurar o canal 'fluxo_capital'.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797246048.675597,
     "titulo": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques",
     "titulo_original": "Calendário econômico: ata do Copom e Relatório de Política Monetária são destaques - InfoMoney",
@@ -985,6 +917,97 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A queda do Ibovespa, influenciada pelas blue chips, sugere que os principais componentes do índice estão sob pressão. Se as razões para essa pressão persistirem, como incertezas macroeconômicas ou resultados corporativos fracos, o índice pode ter dificuldade em se recuperar no curto prazo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797334250.873905,
+    "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata",
+    "titulo_original": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata",
+    "fonte": "Folha Mercado",
+    "publicado": "15/12 08:26",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A percepção de aceleração da inflação, mesmo com a desaceleração da atividade, sugere que o Copom pode manter uma postura mais restritiva na política monetária. Se a percepção negativa sobre a atividade se intensificar, isso pode pressionar o Banco Central a reavaliar o ritmo de cortes de juros no futuro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797334256.1293519,
+    "titulo": "Economia esfria, mas inflação não dá trégua: o recado do Copom sobre a Selic",
+    "titulo_original": "Economia esfria, mas inflação não da trégua: o recado do Copom sobre a Selic",
+    "fonte": "Money Times",
+    "publicado": "15/12 08:21",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O recado do Copom é claro: a desaceleração econômica não é suficiente para aliviar as pressões inflacionárias, exigindo a manutenção de juros elevados. Se os dados de inflação futuros continuarem persistentes, o ciclo de cortes de juros pode ser adiado ainda mais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797334261.443973,
+    "titulo": "BC divulga ata do Copom que explica manutenção da Selic em 13,75% pela 2ª vez seguida - O GLOBO",
+    "titulo_original": "BC divulga ata do Copom que explica manutenção da Selic em 13,75% pela 2ª vez seguida - O GLOBO",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "15/12 08:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A ata do Copom detalha os motivos por trás da manutenção da Selic, indicando que o cenário atual ainda não permite a retomada do ciclo de cortes. Se a inflação persistir acima da meta, a taxa Selic pode permanecer elevada por mais tempo, impactando o custo do crédito.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797334266.6455567,
+    "titulo": "Ata do Copom cita desaceleração econômica insuficiente para corte de juros - UOL Economia",
+    "titulo_original": "Ata do Copom cita desaceleração econômica insuficiente para corte de juros - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "15/12 08:16",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A ata do Copom sinaliza que a atual desaceleração econômica não é um fator determinante para a redução da taxa de juros. Se a inflação continuar a surpreender para cima, o Banco Central pode adiar ainda mais o início do ciclo de cortes.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797334273.9919267,
+    "titulo": "Quais são os principais eventos para hoje?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "15/12 04:24",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "inflacao",
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Os dados do mercado de trabalho do Reino Unido e o PPI dos EUA podem influenciar as decisões de política monetária de seus respectivos bancos centrais. Se o PPI americano vier abaixo do esperado, isso pode reforçar a expectativa de cortes de juros pelo Fed, enquanto no Reino Unido, a persistência de inflação pode levar o BoE a manter juros altos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797334273.993545,
+    "titulo": "Mercado de trabalho do Reino Unido continua a esfriar, mas preocupações com dados persistem",
+    "titulo_original": "UK labour market continues to cool but data concerns linger",
+    "fonte": "ForexLive",
+    "publicado": "15/12 04:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "Os dados do mercado de trabalho do Reino Unido indicam um esfriamento, com desemprego em alta e criação de vagas abaixo do esperado. Se a pressão salarial se mantiver controlada, isso pode dar ao Banco da Inglaterra mais margem para considerar cortes de juros no futuro, mas preocupações com a qualidade dos dados persistem.",
     "is_stocks": true
   }
 ]
