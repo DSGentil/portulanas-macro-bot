@@ -1226,5 +1226,118 @@
     "origem": "domestica",
     "leitura_critica": "A volatilidade do Ibovespa, influenciada pela queda do petróleo e pelas preocupações fiscais, reflete a sensibilidade do mercado a fatores externos e domésticos. Se as incertezas fiscais se intensificarem, isso pode pressionar ainda mais o índice; por outro lado, uma melhora no cenário internacional de commodities poderia oferecer algum suporte.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797353153.5281756,
+    "titulo": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
+    "titulo_original": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 13:34",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Se o projeto for aprovado como está, o impacto fiscal pode ser significativo, pressionando a arrecadação. Caso haja negociação para reduzir o impacto, a ampliação do teto pode ser menor do que o proposto inicialmente.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797353161.0143275,
+    "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata",
+    "titulo_original": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata - Folha de S.Paulo",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "15/12 08:26",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A percepção de aceleração da inflação e de deterioração da atividade econômica pelo Copom sugere um cenário de maior cautela para a política monetária. Se os próximos dados de inflação confirmarem essa tendência, o Banco Central pode manter uma postura mais restritiva por mais tempo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797353171.0432596,
+    "titulo": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo",
+    "titulo_original": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo - Congresso em Foco",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "15/12 09:45",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A indicação de juros altos por mais tempo, com a menção ao fim da regra 6x1, reforça a postura mais cautelosa do Banco Central. Se a inflação não ceder conforme o esperado, o ciclo de aperto monetário pode se estender, impactando o custo do crédito e a atividade econômica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797353178.4786143,
+    "titulo": "Tesouro Direto hoje: taxas sobem levemente, e RendA+ 2065 lidera alta",
+    "titulo_original": "Tesouro Direto hoje: taxas sobem levemente, e RendA+ 2065 lidera alta",
+    "fonte": "InvestNews",
+    "publicado": "15/12 10:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A leve alta nas taxas do Tesouro Direto indica um movimento de ajuste no mercado de renda fixa. Se essa tendência de alta nas taxas se mantiver, pode refletir expectativas de juros mais persistentes ou maior aversão ao risco no curto prazo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797353186.699076,
+    "titulo": "Nova regra tributária pode reduzir caixa de Vibra e Ultrapar",
+    "titulo_original": "Nova regra tributária pode reduzir caixa de Vibra e Ultrapar",
+    "fonte": "InvestNews",
+    "publicado": "15/12 10:21",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A limitação no uso de créditos tributários representa uma alteração nas regras fiscais com impacto direto no fluxo de caixa de empresas específicas. Se a interpretação sobre a limitação for confirmada, pode haver necessidade de ajustes nas projeções financeiras dessas companhias.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797353186.7005715,
+    "titulo": "PETR3: Petrobras recebe R$ 9,7 bi de subvenção do diesel e da gasolina",
+    "titulo_original": "PETR3: Petrobras recebe R$ 9,7 bi de subvenção do diesel e da gasolina - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Acoes",
+    "publicado": "15/12 11:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O recebimento de subvenção governamental pela Petrobras impacta diretamente o caixa da empresa e pode ter implicações fiscais. Se essa subvenção for recorrente, pode afetar a necessidade de recursos públicos ou a forma como o governo lida com os preços dos combustíveis.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797353186.7019005,
+    "titulo": "Índices prefixados de longo prazo lideram valorização da renda fixa na B3 em novembro",
+    "titulo_original": "Índices prefixados de longo prazo lideram valorização da renda fixa na B3 em novembro - Bora Investir",
+    "fonte": "Google News Acoes",
+    "publicado": "15/12 11:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A liderança dos índices prefixados de longo prazo na valorização da renda fixa sugere um movimento de precificação de juros futuros. Se essa tendência se mantiver, pode indicar expectativas de que as taxas de juros permaneçam em patamares elevados por mais tempo ou que o mercado esteja antecipando cortes futuros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797353186.703193,
+    "titulo": "Mercados locais têm baixa liquidez e volatilidade mais elevada",
+    "titulo_original": "Mercados locais têm baixa liquidez e volatilidade mais elevada",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 12:46",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A baixa liquidez e a volatilidade elevada nos mercados locais podem ser reflexo de incertezas quanto ao cenário de juros e atividade econômica. Se a volatilidade persistir, pode dificultar a tomada de decisões de investimento e aumentar a percepção de risco no curto prazo.",
+    "is_stocks": true
   }
 ]
