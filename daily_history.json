@@ -1009,5 +1009,95 @@
     "origem": "externa",
     "leitura_critica": "Os dados do mercado de trabalho do Reino Unido indicam um esfriamento, com desemprego em alta e criação de vagas abaixo do esperado. Se a pressão salarial se mantiver controlada, isso pode dar ao Banco da Inglaterra mais margem para considerar cortes de juros no futuro, mas preocupações com a qualidade dos dados persistem.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797340549.5723615,
+    "titulo": "Dólar ganha força no exterior e Vale pesa sobre a bolsa local",
+    "titulo_original": "Dólar ganha força no exterior e Vale pesa sobre a bolsa local - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "15/12 05:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A força do dólar no exterior pode indicar um movimento de busca por ativos mais seguros, o que tende a pressionar moedas de países emergentes. Se a Vale apresentar resultados positivos ou notícias favoráveis em relação à produção de minério de ferro, isso poderia aliviar o peso sobre a bolsa brasileira.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797340556.993267,
+    "titulo": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
+    "titulo_original": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA - BBC",
+    "fonte": "Google News Geopolitica",
+    "publicado": "15/12 05:45",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "As negociações diplomáticas podem resultar em acordos comerciais que aliviem o impacto das tarifas americanas. Se essas negociações forem bem-sucedidas e resultarem em novas tarifas ou barreiras comerciais para os produtos brasileiros, isso pode gerar um efeito contrário ao esperado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797340564.2861066,
+    "titulo": "Acompanhe a cotação do dólar nesta terça-feira (15)",
+    "titulo_original": "Acompanhe a cotação do dólar nesta terça-feira (15)",
+    "fonte": "Folha Mercado",
+    "publicado": "15/12 09:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A ata do Copom pode fornecer pistas sobre a futura trajetória da política monetária brasileira, influenciando a cotação do dólar. Se a ata indicar um viés mais dovish do que o esperado, isso pode pressionar o real para baixo; se o tom for mais hawkish, o real pode se fortalecer.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797340572.4074078,
+    "titulo": "Conab reduz estimativa de exportações de soja; China está comprando mais dos EUA",
+    "titulo_original": "Conab reduz estimativa de exportações de soja; China está comprando mais dos EUA - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "15/12 10:09",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A redução nas exportações de soja do Brasil pode impactar a oferta global e os preços da commodity. Se a demanda chinesa por soja brasileira se recuperar nos próximos meses, isso pode compensar a redução atual nas estimativas de exportação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797340580.7939825,
+    "titulo": "Possível restrição dos EUA a exportações de chips deve ter impacto limitado para Nvidia",
+    "titulo_original": "Possível restrição dos EUA a exportações de chips deve ter impacto limitado para Nvidia",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 10:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Se as restrições forem aprovadas, o mercado observará a capacidade da Nvidia de mitigar os efeitos negativos. Caso a empresa apresente estratégias eficazes para contornar as limitações, o impacto em suas ações pode ser menor do que o inicialmente temido.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797340580.7955635,
+    "titulo": "Governo quer classificar extração de ouro e outros minérios como atividade de proteção ambiental",
+    "titulo_original": "Governo quer classificar extração de ouro e outros minérios como atividade de proteção ambiental",
+    "fonte": "Folha Mercado",
+    "publicado": "15/12 09:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A proposta de classificar a mineração como atividade de proteção ambiental pode gerar debates sobre regulamentação e licenciamento. Se a proposta for aprovada, isso pode incentivar práticas mais sustentáveis na mineração, mas também pode gerar custos adicionais para as empresas do setor.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797340580.7969909,
+    "titulo": "Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair?",
+    "titulo_original": "Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair? - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "15/12 09:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda do preço do minério de ferro pressiona diretamente os resultados da Vale. Se a demanda chinesa por aço se recuperar e impulsionar o preço do minério de ferro, as ações da Vale podem apresentar uma recuperação significativa.",
+    "is_stocks": true
   }
 ]
