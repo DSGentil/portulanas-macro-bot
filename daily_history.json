@@ -1,83 +1,5 @@
 [
   {
-    "_timestamp": 1797261341.2352526,
-    "titulo": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
-    "titulo_original": "Mercado prevê déficit primário de R$ 52,79 bilhões em 2026, segundo Prisma Fiscal",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 11:42",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A redução nas projeções de déficit primário para 2026 e 2027, embora ainda apresentem saldos negativos, pode ser interpretada como um sinal de melhora na percepção fiscal. Se o governo conseguir cumprir as metas de superávit estabelecidas para os anos seguintes, isso pode contribuir para a estabilização da dívida bruta.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797261347.6267025,
-    "titulo": "Maioria das empresas prevê alta no investimento em automação com o fim da escala 6x1, aponta pesquisa do BC",
-    "titulo_original": "Maioria das empresas prevê alta no investimento em automação com o fim da escala 6x1, aponta pesquisa do BC",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 11:27",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A expectativa de aumento no investimento em automação, motivada pela mudança na jornada de trabalho, pode impulsionar a produtividade no longo prazo. Contudo, o aumento previsto no custo da folha salarial pode pressionar os custos das empresas no curto e médio prazo; o impacto final dependerá da capacidade de repasse desses custos ou de ganhos de eficiência.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797261353.0522332,
-    "titulo": "Soja atinge R$ 161,34 e comercialização trava",
-    "titulo_original": "Soja atinge R$ 161,34 e comercialização trava - Agrolink",
-    "fonte": "Google News Commodities",
-    "publicado": "14/12 11:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O preço da soja a R$ 161,34 indica um patamar elevado, mas o travamento da comercialização sugere que fatores como expectativas de safra futura ou custos de armazenamento podem estar influenciando a decisão dos produtores. Se a comercialização não avançar, isso pode gerar pressão sobre os preços no futuro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797261358.2947843,
-    "titulo": "Soja: Exportações de farelo registram um recorde",
-    "titulo_original": "Soja: Exportações de farelo registram um recorde - Sociedade Nacional de Agricultura",
-    "fonte": "Google News Commodities",
-    "publicado": "14/12 10:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O recorde nas exportações de farelo de soja é um indicador positivo para o setor agropecuário brasileiro. Se essa demanda se mantiver, pode impulsionar a produção e a rentabilidade dos produtores de soja.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797261365.5007176,
-    "titulo": "Bolsas de NY sobem após estresse em ativos de inteligência artificial",
-    "titulo_original": "Bolsas de NY sobem após estresse em ativos de inteligência artificial",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 11:49",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A recuperação das bolsas de NY, impulsionada pelo setor de tecnologia, sugere uma possível diminuição do estresse em ativos de IA. No entanto, a persistência da perspectiva de juros mais altos pelo Fed pode limitar o ímpeto de alta no curto prazo; se os próximos dados de inflação e atividade econômica indicarem desaceleração, o Fed pode rever sua postura.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797261365.5016446,
-    "titulo": "Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério",
-    "titulo_original": "Ações de Vale (VALE3) e siderúrgicas caem com terceira baixa seguida do minério - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 10:52",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A queda nas ações da Vale e siderúrgicas, atrelada à desvalorização do minério de ferro, indica uma pressão negativa sobre o setor. Se o preço do minério continuar a cair, isso pode afetar os resultados financeiros dessas empresas; uma recuperação no preço do minério seria necessária para reverter essa tendência.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797266759.792863,
     "titulo": "Boletim Cambial (14/12): Euro e Dólar PTAX - TradeMap",
     "titulo_original": "Boletim Cambial (14/12): Euro e Dólar PTAX - TradeMap",
@@ -1254,6 +1176,84 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A redução do apetite de investidores estrangeiros por bancos brasileiros, com migração para outros mercados latino-americanos, sinaliza uma aversão ao risco no Brasil. Se as incertezas macroeconômicas persistirem, o fluxo de capital para o país pode continuar restrito, impactando a liquidez e o valuation de ativos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797372052.9729114,
+    "titulo": "Americanas fecha acordo com Fisco e pagará R$ 1,2 bilhão de passivo tributário, 16% do total",
+    "titulo_original": "Americanas fecha acordo com Fisco e pagará R$ 1,2 bilhão de passivo tributário, 16% do total",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 18:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Este acordo representa uma redução significativa do passivo tributário da Americanas, o que pode aliviar a pressão financeira da empresa. Se a empresa conseguir cumprir os prazos de pagamento e gerar caixa suficiente, isso pode ser um passo importante para sua recuperação; caso contrário, o impacto de longo prazo pode ser limitado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797372058.9583735,
+    "titulo": "‘Se você não tem R$ 3 milhões para investir em cibersegurança, é melhor sair do mercado’, diz presidente da Febraban",
+    "titulo_original": "‘Se você não tem R$ 3 milhões para investir em cibersegurança, é melhor sair do mercado’, diz presidente da Febraban",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 17:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A declaração do presidente da Febraban sinaliza um aumento significativo nos custos e na complexidade da cibersegurança para o setor financeiro. Se as instituições não conseguirem acompanhar o ritmo de investimento necessário, isso pode levar a uma consolidação do mercado, com as menores saindo ou sendo adquiridas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797372064.9302125,
+    "titulo": "Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa",
+    "titulo_original": "Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 18:10",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A queda nos juros futuros, impulsionada pela ata do Copom e pela melhora externa, indica uma expectativa de continuidade do ciclo de afrouxamento monetário. Se o Banco Central mantiver o tom sinalizado na ata, isso pode sustentar a trajetória de queda das taxas; contudo, qualquer alteração na comunicação futura pode gerar volatilidade.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797372070.9950178,
+    "titulo": "Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries - InfoMoney",
+    "titulo_original": "Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "15/12 17:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A queda nas taxas dos DIs, em linha com a ata do Copom e o movimento externo, sugere uma consolidação da expectativa de juros mais baixos no Brasil. Se o Banco Central mantiver a comunicação atual, as taxas podem continuar a ceder; no entanto, dados de inflação futuros podem alterar essa trajetória.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797372077.7592847,
+    "titulo": "Dow Jones apaga ganhos do ano com perda de fôlego em ‘techs’ e recuo de financeiras",
+    "titulo_original": "Dow Jones apaga ganhos do ano com perda de fôlego em ‘techs’ e recuo de financeiras",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 18:25",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A perda de fôlego nos mercados americanos, com o Dow Jones apagando os ganhos do ano, sugere um aumento da aversão ao risco entre os investidores. Se essa tendência de queda se mantiver, pode haver um reflexo nos mercados globais, incluindo o brasileiro, com maior volatilidade e busca por ativos de menor risco.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797372077.7610404,
+    "titulo": "Campo de Búzios supera a marca de 1 milhão e 300 mil barris/dia - Agência Petrobras de Notícias",
+    "titulo_original": "Campo de Búzios supera a marca de 1 milhão e 300 mil barris/dia - Agência Petrobras de Notícias",
+    "fonte": "Google News Acoes",
+    "publicado": "15/12 16:58",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A superação da marca de produção no Campo de Búzios é um indicador positivo para a Petrobras e para a produção de petróleo do Brasil. Se a produção se mantiver nesse patamar elevado, pode impactar positivamente os resultados da empresa e a balança comercial do país.",
     "is_stocks": true
   }
 ]
