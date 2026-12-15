@@ -1,126 +1,5 @@
 [
   {
-    "_timestamp": 1797266759.792863,
-    "titulo": "Boletim Cambial (14/12): Euro e Dólar PTAX - TradeMap",
-    "titulo_original": "Boletim Cambial (14/12): Euro e Dólar PTAX - TradeMap",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "14/12 13:13",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O boletim cambial fornece informações sobre as taxas de câmbio do Euro e Dólar PTAX. Acompanhar essas taxas é fundamental para entender a dinâmica do mercado de câmbio, mas a notícia em si não detalha os fatores que influenciaram essas cotações.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797266767.4555285,
-    "titulo": "Mercados hoje: ata do Copom no Brasil e reunião do G20 ficam no radar - Bora Investir",
-    "titulo_original": "Mercados hoje: ata do Copom no Brasil e reunião do G20 ficam no radar - Bora Investir",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "14/12 09:24",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A divulgação da ata do Copom e as discussões no G20 são eventos de alta relevância para os mercados. A ata pode trazer nuances sobre a política monetária futura, enquanto o G20 pode influenciar o cenário econômico global e brasileiro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797266776.2533543,
-    "titulo": "A aposta da mesa do Itaú nos juros de médio prazo",
-    "titulo_original": "A aposta da mesa do Itaú nos juros de médio prazo",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 13:18",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva de melhora fiscal e cortes de juros em 2027 sugere um cenário de maior previsibilidade para a renda fixa. Se a política fiscal se mostrar mais robusta do que o esperado, os títulos prefixados de médio prazo podem apresentar um desempenho ainda mais atrativo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797266776.2541234,
-    "titulo": "Dólar opera em alta, com investidores de olho na cúpula do G20 e quadro fiscal brasileiro; Ibovespa cai - G1",
-    "titulo_original": "Dólar opera em alta, com investidores de olho na cúpula do G20 e quadro fiscal brasileiro; Ibovespa cai - G1",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "14/12 09:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A alta do dólar e a queda do Ibovespa refletem a cautela dos investidores diante do quadro fiscal brasileiro e das discussões na cúpula do G20. Se as decisões fiscais anunciadas no G20 forem percebidas como negativas, a pressão sobre o real pode aumentar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797266776.2547534,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação - InfoMoney",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa cai com pressão de VALE3 e preocupações com inflação - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 10:07",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda do Ibovespa, influenciada por preocupações com a inflação, sugere que o cenário inflacionário pode estar pesando sobre o apetite a risco. Se os próximos dados de inflação vierem acima do esperado, a pressão sobre a bolsa pode se intensificar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797266776.2554173,
-    "titulo": "Agora é o melhor momento para comprar a bolsa brasileira? Saiba o que diz sócia-fundadora da Elitte Capital",
-    "titulo_original": "Agora é o melhor momento para comprar a bolsa brasileira? Saiba o que diz sócia-fundadora da Elitte Capital",
-    "fonte": "Money Times",
-    "publicado": "14/12 12:43",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A incerteza fiscal é apontada como principal fator de pessimismo na bolsa brasileira. Se o novo governo conseguir apresentar um plano fiscal crível e eficaz, isso pode reverter o cenário de pessimismo e impulsionar o mercado de ações.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797266776.2560608,
-    "titulo": "Wall Street avança com G20 e Fed em foco; Nasdaq sobe 1% em recuperação",
-    "titulo_original": "Wall Street avança com G20 e Fed em foco; Nasdaq sobe 1% em recuperação",
-    "fonte": "Money Times",
-    "publicado": "14/12 11:43",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O avanço de Wall Street, impulsionado pela recuperação do Nasdaq, sugere um otimismo cauteloso nos mercados globais, influenciado pelas discussões no G20 e pela política monetária do Fed. Se a ata do Copom indicar um aperto monetário mais prolongado, isso pode gerar volatilidade nos mercados brasileiros.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797266776.256701,
-    "titulo": "Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas",
-    "titulo_original": "Petrobras retoma produção em Albacora e prevê investir US$ 400 milhões em plataformas",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 13:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A retomada da produção em Albacora e os investimentos em plataformas pela Petrobras indicam uma expansão da atividade em um setor chave da economia. Se a produção adicional for concretizada e os investimentos gerarem o retorno esperado, isso pode ter um impacto positivo na atividade econômica e nas contas da empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797266776.257437,
-    "titulo": "Petrobras lidera lista das 10 empresas mais valiosas da América Latina ao fim de 2026 - Bloomberg Línea Brasil",
-    "titulo_original": "Petrobras lidera lista das 10 empresas mais valiosas da América Latina ao fim de 2026 - Bloomberg Línea Brasil",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 09:06",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A liderança da Petrobras entre as empresas mais valiosas da América Latina reflete seu porte e importância no cenário regional. Este é um indicador de valor de mercado corporativo e não afeta diretamente os canais macroeconômicos.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797273065.0505953,
     "titulo": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
     "titulo_original": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
@@ -1254,6 +1133,106 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A superação da marca de produção no Campo de Búzios é um indicador positivo para a Petrobras e para a produção de petróleo do Brasil. Se a produção se mantiver nesse patamar elevado, pode impactar positivamente os resultados da empresa e a balança comercial do país.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797377442.6476521,
+    "titulo": "Programa de exportação de calçados movimentou R$ 936,7 milhões em 2026",
+    "titulo_original": "Programa de exportação de calçados movimentou R$ 936,7 milhões em 2026",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 19:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O programa Brazilian Footwear demonstrou resiliência ao alcançar um alto retorno sobre o investimento em um cenário internacional desafiador para o setor de calçados. Se as estratégias de diversificação de mercado continuarem eficazes, o setor pode mitigar os impactos negativos de barreiras comerciais e crises em mercados tradicionais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797377447.6986105,
+    "titulo": "Trump rejeita regras globais para IA no G20, enquanto Xi e europeus pedem cooperação",
+    "titulo_original": "Trump rejeita regras globais para IA no G20, enquanto Xi e europeus pedem cooperação",
+    "fonte": "Folha Mercado",
+    "publicado": "15/12 20:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A divergência entre Trump e outros líderes globais sobre a regulamentação da IA no G20 pode atrasar a criação de um consenso internacional sobre o tema. Se os EUA mantiverem essa postura, a ausência de regras globais unificadas pode gerar incertezas para o desenvolvimento e a adoção da tecnologia em escala mundial.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797377452.8408415,
+    "titulo": "Trump aos líderes do G20: 'Não gosto de alguns de vocês'",
+    "titulo_original": "Trump aos líderes do G20: 'Não gosto de alguns de vocês' - BBC",
+    "fonte": "Google News Geopolitica",
+    "publicado": "15/12 20:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração de Trump aos líderes do G20, expressando antipatia por alguns deles, pode indicar tensões nas relações diplomáticas e dificultar a cooperação em temas globais. Se essa postura se mantiver, pode haver um impacto na capacidade de negociação e na coesão de acordos internacionais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797377458.0554314,
+    "titulo": "Trump diz que amizade com Putin é 'positiva' e sugere que ela evitou '3ª guerra mundial'",
+    "titulo_original": "Trump diz que amizade com Putin é 'positiva' e sugere que ela evitou '3ª guerra mundial' - G1",
+    "fonte": "Google News Geopolitica",
+    "publicado": "15/12 19:35",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração de Trump sobre a amizade com Putin e sua suposta influência na prevenção de uma guerra mundial pode ser interpretada como uma tentativa de reforçar sua imagem de negociador. Se essa visão for compartilhada por outros líderes, pode haver um impacto nas dinâmicas geopolíticas e nas relações internacionais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797377464.5641248,
+    "titulo": "Atividade empresarial australiana cai no ritmo mais rápido desde maio de 2020, com PMI flash em 42,4",
+    "titulo_original": "Australian business activity falls at fastest pace since May 2020 as flash PMI hits 42.4",
+    "fonte": "ForexLive",
+    "publicado": "15/12 19:12",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A forte queda na atividade empresarial australiana sugere um cenário de desaceleração econômica que pode levar o Reserve Bank of Australia (RBA) a considerar medidas de estímulo. Se os dados de emprego divulgados na quinta-feira confirmarem a fraqueza apontada pela pesquisa, isso reforçaria a pressão sobre o RBA para suavizar sua postura monetária.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797377464.5662506,
+    "titulo": "Gol identifica acesso não autorizado a dados pessoais de passageiros, como CPF e passaporte",
+    "titulo_original": "Gol identifica acesso não autorizado a dados pessoais de passageiros, como CPF e passaporte",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 20:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O incidente de segurança de dados na Gol pode gerar desconfiança entre os passageiros e potencialmente levar a um aumento na procura por outras companhias aéreas. Se a investigação confirmar falhas graves nos sistemas de segurança, a empresa pode enfrentar multas e ações judiciais, impactando sua reputação e custos operacionais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797377464.568071,
+    "titulo": "Parceria entre Edge e Orizon, OneBio emite primeiros certificados de biometano da planta de Paulínia",
+    "titulo_original": "Parceria entre Edge e Orizon, OneBio emite primeiros certificados de biometano da planta de Paulínia",
+    "fonte": "Valor Economico",
+    "publicado": "15/12 19:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A emissão dos certificados de biometano pela OneBio demonstra o avanço na regulamentação e comercialização de biocombustíveis no Brasil, conforme estabelecido pela lei do programa Combustível do Futuro. Se a demanda por biometano continuar crescendo e a produção se expandir, isso pode impulsionar investimentos no setor e contribuir para as metas de descarbonização do país.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797377464.5698988,
+    "titulo": "Empresas da B3 perdem R$ 179 bi em valor de mercado em 2026",
+    "titulo_original": "Empresas da B3 perdem R$ 179 bi em valor de mercado em 2026 - Poder360",
+    "fonte": "Google News Acoes",
+    "publicado": "15/12 17:56",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A perda de R$ 179 bilhões no valor de mercado das empresas da B3 em 2026 indica um desempenho negativo para a bolsa brasileira no período. Se os fatores que levaram a essa desvalorização persistirem, o cenário para o mercado de ações doméstico pode continuar desafiador no curto prazo.",
     "is_stocks": true
   }
 ]
