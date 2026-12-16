@@ -1,118 +1,5 @@
 [
   {
-    "_timestamp": 1797353153.5281756,
-    "titulo": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
-    "titulo_original": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 13:34",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Se o projeto for aprovado como está, o impacto fiscal pode ser significativo, pressionando a arrecadação. Caso haja negociação para reduzir o impacto, a ampliação do teto pode ser menor do que o proposto inicialmente.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797353161.0143275,
-    "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata",
-    "titulo_original": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata - Folha de S.Paulo",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "15/12 08:26",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A percepção de aceleração da inflação e de deterioração da atividade econômica pelo Copom sugere um cenário de maior cautela para a política monetária. Se os próximos dados de inflação confirmarem essa tendência, o Banco Central pode manter uma postura mais restritiva por mais tempo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797353171.0432596,
-    "titulo": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo",
-    "titulo_original": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo - Congresso em Foco",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "15/12 09:45",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A indicação de juros altos por mais tempo, com a menção ao fim da regra 6x1, reforça a postura mais cautelosa do Banco Central. Se a inflação não ceder conforme o esperado, o ciclo de aperto monetário pode se estender, impactando o custo do crédito e a atividade econômica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797353178.4786143,
-    "titulo": "Tesouro Direto hoje: taxas sobem levemente, e RendA+ 2065 lidera alta",
-    "titulo_original": "Tesouro Direto hoje: taxas sobem levemente, e RendA+ 2065 lidera alta",
-    "fonte": "InvestNews",
-    "publicado": "15/12 10:03",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A leve alta nas taxas do Tesouro Direto indica um movimento de ajuste no mercado de renda fixa. Se essa tendência de alta nas taxas se mantiver, pode refletir expectativas de juros mais persistentes ou maior aversão ao risco no curto prazo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797353186.699076,
-    "titulo": "Nova regra tributária pode reduzir caixa de Vibra e Ultrapar",
-    "titulo_original": "Nova regra tributária pode reduzir caixa de Vibra e Ultrapar",
-    "fonte": "InvestNews",
-    "publicado": "15/12 10:21",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A limitação no uso de créditos tributários representa uma alteração nas regras fiscais com impacto direto no fluxo de caixa de empresas específicas. Se a interpretação sobre a limitação for confirmada, pode haver necessidade de ajustes nas projeções financeiras dessas companhias.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797353186.7005715,
-    "titulo": "PETR3: Petrobras recebe R$ 9,7 bi de subvenção do diesel e da gasolina",
-    "titulo_original": "PETR3: Petrobras recebe R$ 9,7 bi de subvenção do diesel e da gasolina - Suno - Investimentos Inteligentes",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 11:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O recebimento de subvenção governamental pela Petrobras impacta diretamente o caixa da empresa e pode ter implicações fiscais. Se essa subvenção for recorrente, pode afetar a necessidade de recursos públicos ou a forma como o governo lida com os preços dos combustíveis.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797353186.7019005,
-    "titulo": "Índices prefixados de longo prazo lideram valorização da renda fixa na B3 em novembro",
-    "titulo_original": "Índices prefixados de longo prazo lideram valorização da renda fixa na B3 em novembro - Bora Investir",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 11:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A liderança dos índices prefixados de longo prazo na valorização da renda fixa sugere um movimento de precificação de juros futuros. Se essa tendência se mantiver, pode indicar expectativas de que as taxas de juros permaneçam em patamares elevados por mais tempo ou que o mercado esteja antecipando cortes futuros.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797353186.703193,
-    "titulo": "Mercados locais têm baixa liquidez e volatilidade mais elevada",
-    "titulo_original": "Mercados locais têm baixa liquidez e volatilidade mais elevada",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 12:46",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A baixa liquidez e a volatilidade elevada nos mercados locais podem ser reflexo de incertezas quanto ao cenário de juros e atividade econômica. Se a volatilidade persistir, pode dificultar a tomada de decisões de investimento e aumentar a percepção de risco no curto prazo.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797359457.94618,
     "titulo": "Ruas afirma que vai implementar teto de gastos no Rio a partir de 2027",
     "titulo_original": "Ruas afirma que vai implementar teto de gastos no Rio a partir de 2027",
@@ -1269,6 +1156,76 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A interrupção da sequência de quedas do Ibovespa e a segunda alta do mês indicam uma possível reversão de tendência ou um alívio temporário no mercado. Se os fatores que impulsionaram essa alta se mantiverem, o índice pode apresentar um desempenho mais positivo no curto prazo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797463841.4974625,
+    "titulo": "Na mira do ajuste fiscal, gastos tributários devem ganhar nova governança",
+    "titulo_original": "Na mira do ajuste fiscal, gastos tributários devem ganhar nova governança",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 19:25",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A implementação de uma nova governança para os gastos tributários, com potencial corte de benefícios, pode impactar a arrecadação e o resultado fiscal do governo. Se o corte for efetivado, pode sinalizar um esforço para o ajuste das contas públicas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797463846.6580837,
+    "titulo": "Câmara aprova projeto que pune bancos por negar serviços a políticos investigados",
+    "titulo_original": "Câmara aprova projeto que pune bancos por negar serviços a políticos investigados",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 19:16",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação deste projeto de lei representa uma mudança regulatória significativa para o setor bancário no Brasil. Se sancionada, a lei pode alterar a forma como os bancos gerenciam o risco e a concessão de serviços a determinados perfis de clientes.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797463851.9079936,
+    "titulo": "Lei de segregação avança, mas deixa lacuna para corretoras em crise, dizem especialistas",
+    "titulo_original": "Lei de segregação avança, mas deixa lacuna para corretoras em crise, dizem especialistas",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 18:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação da lei de segregação de ativos virtuais representa um passo importante na regulamentação do mercado de criptoativos no Brasil. A existência de lacunas para empresas em crise pode gerar incertezas sobre a efetividade da proteção ao investidor em cenários extremos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797463856.9772756,
+    "titulo": "Bitcoin cai com probabilidade reforçada de alta de juros nos EUA compensando o sentimento positivo de risco",
+    "titulo_original": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
+    "fonte": "Investing.com",
+    "publicado": "16/12 19:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A probabilidade de juros mais altos nos EUA tende a pressionar ativos de risco como o Bitcoin. Se as próximas divulgações econômicas americanas indicarem desaceleração, o cenário para o Bitcoin pode mudar, mas por ora, o foco está na política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797463862.7729483,
+    "titulo": "Notícias de FX das Américas da investingLive em 16 de dezembro: Nasdaq se recupera com dólar, rendimentos e petróleo em alta",
+    "titulo_original": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb",
+    "fonte": "ForexLive",
+    "publicado": "16/12 18:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A alta do dólar e dos rendimentos nos EUA, em conjunto com a recuperação do Nasdaq, sugere um cenário de maior cautela com ativos de risco, mas com fluxo para ativos considerados mais seguros. A dinâmica entre esses ativos pode indicar o apetite a risco global.",
     "is_stocks": true
   }
 ]
