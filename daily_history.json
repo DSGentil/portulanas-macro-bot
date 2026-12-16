@@ -1125,5 +1125,109 @@
     "origem": "domestica",
     "leitura_critica": "A continuidade da retirada de capital estrangeiro da bolsa brasileira, com um déficit de R$ 14,6 bilhões em dezembro, pode indicar uma percepção de risco elevada ou a busca por melhores oportunidades em outros mercados. Se essa tendência persistir, pode pressionar o Ibovespa e o câmbio.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797439546.386349,
+    "titulo": "Tesouro Direto: taxas sobem e títulos longos têm maiores altas",
+    "titulo_original": "Tesouro Direto: taxas sobem e títulos longos têm maiores altas",
+    "fonte": "InvestNews",
+    "publicado": "16/12 09:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento das taxas de juros no Tesouro Direto, especialmente em títulos de longo prazo, pode refletir expectativas de juros futuros mais elevados ou maior aversão ao risco no mercado. Se essa tendência de alta nas taxas se consolidar, isso pode tornar a renda fixa mais atrativa em detrimento de outras classes de ativos; caso contrário, uma eventual queda nas taxas pode indicar uma melhora no apetite por risco ou expectativas de cortes de juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797439552.481479,
+    "titulo": "Dólar hoje sobe 0,44% e chega a R$ 5,797 às 9h10",
+    "titulo_original": "Dólar hoje sobe 0,44% e chega a R$ 5,797 às 9h10 - ISTOÉ DINHEIRO",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 09:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A valorização do dólar frente ao real, mesmo que em um dia de movimentações diversas, pode ser influenciada por fatores externos ou pela percepção de risco doméstico. Se a pressão de alta sobre o dólar persistir, isso pode aumentar os custos de importação e pressionar a inflação; caso contrário, uma reversão dessa tendência pode indicar um fluxo de capital mais favorável ao Brasil.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797439559.2012029,
+    "titulo": "Saldo comercial do Brasil soma R$ 78,5 bi até novembro; petróleo é destaque, diz FGV",
+    "titulo_original": "Saldo comercial do Brasil soma RS$ 78,5 bi até novembro; petróleo é destaque, diz FGV - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "16/12 12:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "Um saldo comercial positivo e robusto, impulsionado por commodities como o petróleo, é geralmente um fator favorável para a balança de pagamentos do país. Se o desempenho do petróleo continuar forte, isso pode sustentar o saldo comercial e ter um impacto positivo indireto na moeda; caso contrário, uma queda nos preços do petróleo pode reduzir o superávit comercial.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797439565.3961205,
+    "titulo": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal",
+    "titulo_original": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal",
+    "fonte": "Folha Mercado",
+    "publicado": "16/12 12:20",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A possibilidade de retaliação do Brasil contra os EUA, com foco em setores como tecnologia e minerais, pode gerar incertezas nas relações comerciais e impactar fluxos de investimento. Se as medidas de retaliação forem efetivamente implementadas, isso pode levar a um aumento da volatilidade no câmbio e afetar a atratividade de investimentos em setores específicos; caso as negociações diplomáticas prevaleçam, o cenário de risco pode diminuir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797439572.9263148,
+    "titulo": "Ibovespa volta a subir e dólar à vista ronda estabilidade em dia de fortalecimento da moeda americana no exterior",
+    "titulo_original": "Ibovespa volta a subir e dólar à vista ronda estabilidade em dia de fortalecimento da moeda americana no exterior",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 13:35",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A volatilidade do Ibovespa, influenciada por fatores internos como incertezas fiscais e externos como as apostas em altas de juros pelo Fed, sugere que o mercado está precificando um cenário de maior cautela. Se as incertezas fiscais no Brasil se intensificarem, o fluxo de capital para a bolsa pode ser afetado negativamente; caso contrário, a melhora no cenário externo pode impulsionar o índice.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797439572.9277105,
+    "titulo": "Índice de mercado imobiliário NAHB para dezembro 24 contra estimativa de 25. Mês passado 25.",
+    "titulo_original": "NAHB housing market index for December 24 versus 25 estimate. Last month 25.",
+    "fonte": "ForexLive",
+    "publicado": "16/12 12:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda no índice de confiança dos construtores americanos, embora modesta, pode indicar um arrefecimento na atividade do setor imobiliário. Se essa tendência de desaceleração se mantiver nos próximos relatórios, isso pode reforçar as expectativas de que o Federal Reserve possa considerar cortes de juros no futuro; caso contrário, uma recuperação rápida do índice pode sinalizar resiliência econômica e manter a pressão por juros mais altos por mais tempo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797439572.9289417,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe e busca manter os 163 mil pontos",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe e busca manter os 163 mil pontos - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "16/12 11:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A tentativa do Ibovespa de se manter acima dos 163 mil pontos indica uma busca por recuperação após possíveis quedas recentes. Se o índice conseguir sustentar esse nível, isso pode sinalizar um otimismo renovado no mercado acionário; caso contrário, uma perda desse patamar pode indicar a persistência de pressões vendedoras.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797439572.9301977,
+    "titulo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76",
+    "titulo_original": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76 - Exame",
+    "fonte": "Google News Acoes",
+    "publicado": "16/12 11:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A tentativa de recuperação do Ibovespa, impulsionada pela Petrobras, e a queda do dólar indicam um movimento de melhora no sentimento do mercado doméstico. Se a Petrobras continuar a apresentar resultados positivos e o dólar mantiver a tendência de queda, isso pode sustentar a bolsa brasileira; caso contrário, uma reversão desses movimentos pode indicar a persistência de incertezas.",
+    "is_stocks": true
   }
 ]
