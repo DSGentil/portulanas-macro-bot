@@ -1,95 +1,5 @@
 [
   {
-    "_timestamp": 1797340549.5723615,
-    "titulo": "Dólar ganha força no exterior e Vale pesa sobre a bolsa local",
-    "titulo_original": "Dólar ganha força no exterior e Vale pesa sobre a bolsa local - Valor Econômico",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 05:08",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A força do dólar no exterior pode indicar um movimento de busca por ativos mais seguros, o que tende a pressionar moedas de países emergentes. Se a Vale apresentar resultados positivos ou notícias favoráveis em relação à produção de minério de ferro, isso poderia aliviar o peso sobre a bolsa brasileira.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797340556.993267,
-    "titulo": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
-    "titulo_original": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA - BBC",
-    "fonte": "Google News Geopolitica",
-    "publicado": "15/12 05:45",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "As negociações diplomáticas podem resultar em acordos comerciais que aliviem o impacto das tarifas americanas. Se essas negociações forem bem-sucedidas e resultarem em novas tarifas ou barreiras comerciais para os produtos brasileiros, isso pode gerar um efeito contrário ao esperado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797340564.2861066,
-    "titulo": "Acompanhe a cotação do dólar nesta terça-feira (15)",
-    "titulo_original": "Acompanhe a cotação do dólar nesta terça-feira (15)",
-    "fonte": "Folha Mercado",
-    "publicado": "15/12 09:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A ata do Copom pode fornecer pistas sobre a futura trajetória da política monetária brasileira, influenciando a cotação do dólar. Se a ata indicar um viés mais dovish do que o esperado, isso pode pressionar o real para baixo; se o tom for mais hawkish, o real pode se fortalecer.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797340572.4074078,
-    "titulo": "Conab reduz estimativa de exportações de soja; China está comprando mais dos EUA",
-    "titulo_original": "Conab reduz estimativa de exportações de soja; China está comprando mais dos EUA - InfoMoney",
-    "fonte": "Google News Commodities",
-    "publicado": "15/12 10:09",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A redução nas exportações de soja do Brasil pode impactar a oferta global e os preços da commodity. Se a demanda chinesa por soja brasileira se recuperar nos próximos meses, isso pode compensar a redução atual nas estimativas de exportação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797340580.7939825,
-    "titulo": "Possível restrição dos EUA a exportações de chips deve ter impacto limitado para Nvidia",
-    "titulo_original": "Possível restrição dos EUA a exportações de chips deve ter impacto limitado para Nvidia",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 10:08",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "Se as restrições forem aprovadas, o mercado observará a capacidade da Nvidia de mitigar os efeitos negativos. Caso a empresa apresente estratégias eficazes para contornar as limitações, o impacto em suas ações pode ser menor do que o inicialmente temido.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797340580.7955635,
-    "titulo": "Governo quer classificar extração de ouro e outros minérios como atividade de proteção ambiental",
-    "titulo_original": "Governo quer classificar extração de ouro e outros minérios como atividade de proteção ambiental",
-    "fonte": "Folha Mercado",
-    "publicado": "15/12 09:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proposta de classificar a mineração como atividade de proteção ambiental pode gerar debates sobre regulamentação e licenciamento. Se a proposta for aprovada, isso pode incentivar práticas mais sustentáveis na mineração, mas também pode gerar custos adicionais para as empresas do setor.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797340580.7969909,
-    "titulo": "Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair?",
-    "titulo_original": "Com minério de ferro na mínima em quatro anos, até onde a Vale (VALE3) pode cair? - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 09:23",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A queda do preço do minério de ferro pressiona diretamente os resultados da Vale. Se a demanda chinesa por aço se recuperar e impulsionar o preço do minério de ferro, as ações da Vale podem apresentar uma recuperação significativa.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797347751.6354282,
     "titulo": "Caminhos do Brasil: Ajuste fiscal é condição básica para retomar crescimento, apontam especialistas",
     "titulo_original": "Caminhos do Brasil: Ajuste fiscal é condição básica para retomar crescimento, apontam especialistas",
@@ -1220,6 +1130,146 @@
     ],
     "origem": "externa",
     "leitura_critica": "A alta das ações de tecnologia e o aumento dos rendimentos dos Treasuries nos EUA indicam um cenário de otimismo no setor tech, mas também de maior custo de capital. Se os rendimentos dos Treasuries continuarem a subir, isso pode pressionar as ações de tecnologia, que se beneficiam de juros baixos para expansão.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797453045.7223067,
+    "titulo": "Relator defende combater 'pejotização' como compensação a aumento do limite do Simples Nacional",
+    "titulo_original": "Relator defende combater 'pejotização' como compensação a aumento do limite do Simples Nacional",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 17:04",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A proposta de combater a 'pejotização' para compensar a renúncia fiscal do Simples Nacional levanta um debate sobre a arrecadação e o impacto fiscal. Se a medida for aprovada e efetiva, pode gerar receitas significativas para o governo; caso contrário, o governo pode vetar a ampliação dos limites, mantendo a arrecadação atual.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797453050.8935556,
+    "titulo": "ANP aprova regras para certificação de biocombustível para aviação",
+    "titulo_original": "ANP aprova regras para certificação de biocombustível para aviação",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 17:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação das regras para o SAF representa um avanço na regulamentação de combustíveis sustentáveis no Brasil. Se a implementação for ágil, pode impulsionar o mercado de biocombustíveis para aviação; caso contrário, a falta de clareza ou burocracia excessiva pode atrasar a adoção.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797453055.9871533,
+    "titulo": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel",
+    "titulo_original": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel - TAGD Advogados",
+    "fonte": "Google News Commodities",
+    "publicado": "16/12 16:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão do STJ sobre a alíquota zero de PIS/Cofins para óleo de soja para biodiesel pode reduzir custos para produtores do setor. Se a decisão for amplamente aplicada, pode tornar a produção de biodiesel mais competitiva; caso contrário, o impacto será restrito a casos específicos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797453061.1577907,
+    "titulo": "Senado aprova projeto que permite reaproveitar plataformas de petróleo desativadas",
+    "titulo_original": "Senado aprova projeto que permite reaproveitar plataformas de petróleo desativadas - PT no Senado",
+    "fonte": "Google News Commodities",
+    "publicado": "16/12 15:58",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação do projeto que permite o reaproveitamento de plataformas de petróleo desativadas pelo Senado pode gerar novas oportunidades econômicas e ambientais. Se a lei for sancionada e implementada efetivamente, pode impulsionar a economia circular no setor de petróleo e gás; a viabilidade econômica e ambiental das novas aplicações será determinante.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797453067.9720218,
+    "titulo": "Santander avança com OPA de permuta após ‘ok’ da CVM; veja o que muda para investidor",
+    "titulo_original": "Santander avança com OPA de permuta após ‘ok’ da CVM; veja o que muda para investidor",
+    "fonte": "Money Times",
+    "publicado": "16/12 16:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação da CVM para a OPA do Santander Espanha é um passo regulatório que facilita a operação. Se a permuta for concluída conforme o planejado, pode haver uma reconfiguração na estrutura acionária do banco no Brasil; o impacto para o investidor dependerá dos termos exatos da troca de ações.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797453067.9736962,
+    "titulo": "CSN vence nova rodada no STF por indenização bilionária em disputa que envolve a Usiminas",
+    "titulo_original": "CSN vence nova rodada no STF por indenização bilionária em disputa que envolve a Usiminas",
+    "fonte": "InvestNews",
+    "publicado": "16/12 16:40",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão do STF em favor da CSN em uma disputa bilionária com a Usiminas pode ter implicações financeiras significativas para as empresas envolvidas. Se a decisão final for mantida, o valor da indenização poderá impactar os resultados da Usiminas; a CSN, por outro lado, pode ter um ganho financeiro substancial.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797453067.975274,
+    "titulo": "CVM pauta 30 processos sancionadores para julgamento na reta final do ano",
+    "titulo_original": "CVM pauta 30 processos sancionadores para julgamento na reta final do ano",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 17:07",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento no número de julgamentos de processos sancionadores pela CVM no final do ano pode indicar uma intensificação da fiscalização. Se os casos em pauta resultarem em multas ou sanções significativas, isso pode afetar a reputação e as finanças das empresas envolvidas; a concentração de julgamentos no final do ano pode ser uma estratégia para cumprir metas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797453067.9768434,
+    "titulo": "Justiça dá à Braskem mais 180 dias de proteção contra credores",
+    "titulo_original": "Justiça dá à Braskem mais 180 dias de proteção contra credores",
+    "fonte": "Folha Mercado",
+    "publicado": "16/12 15:36",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A extensão do prazo de proteção contra credores para a Braskem indica que o processo de reestruturação ainda está em andamento e que a empresa necessita de mais tempo para apresentar um plano viável. Se o plano de reestruturação for aprovado, isso pode estabilizar a situação financeira da empresa; caso contrário, a incerteza pode persistir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797453067.9783905,
+    "titulo": "‘Nova Raízen’ estreia na B3 nesta sexta: o que muda para quem tem ações, debêntures e CRAs",
+    "titulo_original": "‘Nova Raízen’ estreia na B3 nesta sexta: o que muda para quem tem ações, debêntures e CRAs",
+    "fonte": "InvestNews",
+    "publicado": "16/12 16:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A estreia da 'Nova Raízen' na B3 e a diluição severa para credores que converteram dívida em ações indicam uma reestruturação corporativa significativa. Para os investidores, a diluição pode reduzir o valor proporcional de suas participações; o desempenho futuro da empresa será crucial para determinar o impacto a longo prazo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797453067.9799943,
+    "titulo": "Após superintendência recomendar condenação, tribunal do Cade aprova acordo com B3 e suspende investigação",
+    "titulo_original": "Após superintendência recomendar condenação, tribunal do Cade aprova acordo com B3 e suspende investigação - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "16/12 14:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação de um acordo entre o Cade e a B3, suspendendo uma investigação, sugere uma resolução para uma questão regulatória. Se o acordo for benéfico para a B3, isso pode trazer mais clareza sobre suas operações; a suspensão da investigação indica que a autoridade reguladora considerou a proposta adequada.",
     "is_stocks": true
   }
 ]
