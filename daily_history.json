@@ -935,5 +935,99 @@
     "origem": "domestica",
     "leitura_critica": "A NTN-B ser \"refém\" da Selic indica que sua atratividade e precificação estão fortemente atreladas à taxa básica de juros. Se a Selic permanecer alta por mais tempo, isso pode continuar a pressionar o custo de rolagem da dívida pública. A perda de espaço em fundos de pensão pode indicar uma busca por ativos com menor risco ou maior liquidez.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797427027.6992655,
+    "titulo": "Alckmin sanciona sem vetos PL do ajuste fiscal",
+    "titulo_original": "Alckmin sanciona sem vetos PL do ajuste fiscal",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 10:06",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A sanção sem vetos indica a consolidação de novas fontes de receita para o governo. Se a arrecadação se concretizar conforme o esperado, isso pode aliviar a pressão sobre o déficit fiscal. Caso contrário, o governo pode precisar buscar outras medidas para cumprir suas metas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797427034.1538608,
+    "titulo": "Taxas de juros adotam viés de alta com dólar, após quedas recentes",
+    "titulo_original": "Taxas de juros adotam viés de alta com dólar, após quedas recentes - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 09:45",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A reversão para um viés de alta nas taxas de juros, associada à força do dólar, pode indicar uma mudança na percepção de risco ou nas expectativas de inflação. Se essa tendência se confirmar, pode haver pressão sobre ativos de risco e um custo de capital mais elevado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797427040.4726841,
+    "titulo": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano",
+    "titulo_original": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano - G1",
+    "fonte": "Google News Geopolitica",
+    "publicado": "16/12 09:37",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "O confronto diplomático entre Lula e Trump pode gerar incertezas nas relações bilaterais e no ambiente de negócios. Se a reação de Trump for negativa e impactar acordos comerciais ou investimentos, isso pode ter reflexos na percepção de risco para mercados emergentes.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797427047.0192192,
+    "titulo": "Ouro cai mais de 1% com dólar forte e apostas em aumento de juros pelo Fed",
+    "titulo_original": "Ouro cai mais de 1% com dólar forte e apostas em aumento de juros pelo Fed - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 08:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda do ouro, atrelada à alta dos juros e à força do dólar, sugere um cenário de menor apetite por ativos de refúgio. Se o Fed sinalizar uma pausa nos aumentos de juros em sua próxima reunião, o ouro pode encontrar suporte para uma recuperação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797427054.1997406,
+    "titulo": "Mais da metade dos acordos coletivos é compatível com as novas regras da 5x2, informa MTE",
+    "titulo_original": "Mais da metade dos acordos coletivos é compatível com as novas regras da 5x2, informa MTE",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 10:03",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A compatibilidade da maioria dos acordos coletivos com a nova jornada de trabalho pode indicar uma adaptação relativamente suave do mercado de trabalho. Se a redução da jornada levar a um aumento de produtividade ou a uma maior demanda por mão de obra, isso pode ter efeitos positivos na atividade econômica.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797427054.2011836,
+    "titulo": "Sessão europeia: Dólar continua a subir enquanto ações permanecem em terreno instável",
+    "titulo_original": "investingLive European session wrap: Dollar keeps climbing as stocks stay on shaky ground",
+    "fonte": "ForexLive",
+    "publicado": "16/12 09:16",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A força contínua do dólar pode indicar um cenário de aversão ao risco global, o que tende a pressionar ativos de mercados emergentes. Se os dados de PMI dos EUA vierem fracos, isso pode gerar uma correção no dólar e um alívio temporário para as ações.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797427054.202522,
+    "titulo": "Ações da Nvidia despencam mais de 50% dois meses após alcançar seu maior valor",
+    "titulo_original": "Ações da Nvidia despencam mais de 50% dois meses após alcançar seu maior valor",
+    "fonte": "Folha Mercado",
+    "publicado": "16/12 10:02",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A forte desvalorização das ações da Nvidia levanta dúvidas sobre a sustentabilidade dos investimentos em inteligência artificial no curto prazo. Se a empresa conseguir apresentar novas soluções ou contratos significativos, a confiança do mercado pode ser gradualmente restaurada.",
+    "is_stocks": true
   }
 ]
