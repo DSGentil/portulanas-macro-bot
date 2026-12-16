@@ -1,431 +1,5 @@
 [
   {
-    "_timestamp": 1797273065.0505953,
-    "titulo": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
-    "titulo_original": "Relatório do Orçamento inclui R$ 15 bi em receitas extras após pacote; governo previa R$ 22 bi",
-    "fonte": "Folha Mercado",
-    "publicado": "14/12 15:21",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A diferença entre o valor arrecadado e o previsto pelo governo com o pacote fiscal pode indicar uma menor eficácia das medidas ou uma projeção inicial mais otimista. Se a arrecadação continuar abaixo do esperado, o governo pode precisar buscar novas fontes de receita ou cortar despesas para cumprir as metas fiscais; se as medidas se mostrarem mais eficazes com o tempo, a diferença pode diminuir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797273072.4867675,
-    "titulo": "Ajuste fiscal não admite exceções",
-    "titulo_original": "Ajuste fiscal não admite exceções",
-    "fonte": "Folha Mercado",
-    "publicado": "14/12 14:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A resistência do Judiciário e do Senado à PEC do ajuste fiscal, apesar do impacto modesto previsto, indica um possível impasse na implementação das medidas de contenção de gastos. Se essa resistência se mantiver, o governo pode ter dificuldades em atingir suas metas fiscais; caso contrário, um acordo pode ser alcançado para viabilizar o ajuste.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797273080.140393,
-    "titulo": "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029 - Estadão",
-    "titulo_original": "Focus: mercado eleva previsão de inflação e aposta em juros de dois dígitos até 2029 - Estadão",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "14/12 13:46",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A elevação da previsão de inflação e a aposta em juros de dois dígitos até 2029 indicam um cenário de persistência inflacionária e política monetária restritiva por mais tempo. Se a inflação continuar em trajetória ascendente, o Banco Central pode ser forçado a manter os juros elevados; caso contrário, uma desaceleração da inflação pode abrir espaço para cortes antecipados.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797273087.5712936,
-    "titulo": "Da controvérsia à uniformização: A taxa Selic nas dívidas civis - Migalhas",
-    "titulo_original": "Da controvérsia à uniformização: A taxa Selic nas dívidas civis - Migalhas",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "14/12 13:40",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A discussão sobre a uniformização da taxa Selic em dívidas civis pode levar a uma maior previsibilidade e padronização nos cálculos de juros. Se houver uma decisão oficial para uniformizar a aplicação da taxa, isso pode simplificar processos judiciais e contratuais; caso contrário, a controvérsia pode persistir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797273098.1838417,
-    "titulo": "Cautela, mas oportunidade: o que as maiores gestoras esperam dos FIIs em 2027, segundo o BTG Pactual",
-    "titulo_original": "Cautela, mas oportunidade: o que as maiores gestoras esperam dos FIIs em 2027, segundo o BTG Pactual",
-    "fonte": "Money Times",
-    "publicado": "14/12 14:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva de cautela dos gestores em relação aos FIIs em 2027, devido à deterioração do mercado imobiliário, sugere um cenário de menor apetite por risco neste segmento. Se as condições do mercado imobiliário continuarem a se deteriorar, os FIIs podem apresentar retornos mais modestos; caso contrário, uma melhora nas perspectivas pode reverter essa tendência.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797273098.1846666,
-    "titulo": "Interrupções nos serviços da Meta e da Microsoft colocam cibersegurança e IA novamente em alerta",
-    "titulo_original": "Interrupções nos serviços da Meta e da Microsoft colocam cibersegurança e IA novamente em alerta",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 14:04",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "As interrupções nos serviços da Meta e Microsoft, em um contexto de crescente uso de IA, destacam a vulnerabilidade de grandes plataformas tecnológicas. Se as empresas não reforçarem suas defesas cibernéticas, incidentes semelhantes podem se repetir, afetando a confiança dos usuários; caso contrário, investimentos em segurança podem mitigar esses riscos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797280254.8658662,
-    "titulo": "Fim da 6x1 e tributária fazem operadora do Portos de Santos reajustar em 15,6% seus serviços",
-    "titulo_original": "Fim da 6x1 e tributária fazem operadora do Portos de Santos reajustar em 15,6% seus serviços",
-    "fonte": "Folha Mercado",
-    "publicado": "14/12 16:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O reajuste de 15,65% nos serviços da operadora no Porto de Santos, justificado pelo fim da 6x1 e por questões tributárias, pode impactar os custos logísticos. Se essas mudanças regulatórias e tributárias se consolidarem e gerarem aumento de custos para outras empresas do setor, isso pode se refletir em preços finais; caso contrário, o impacto pode ficar restrito a esta operadora.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797280260.0023954,
-    "titulo": "Fundos de hedge entram na mira de reguladores por riscos ao mercado de títulos públicos",
-    "titulo_original": "Fundos de hedge entram na mira de reguladores por riscos ao mercado de títulos públicos",
-    "fonte": "Folha Mercado",
-    "publicado": "14/12 17:18",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria",
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O foco dos reguladores globais em fundos de hedge e títulos públicos pode indicar uma preocupação com a estabilidade do mercado financeiro. Se a fiscalização aumentar e novas regulamentações forem implementadas, isso pode afetar a liquidez e o comportamento desses fundos; caso contrário, a falta de ação concreta pode manter os riscos atuais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797280264.8777993,
-    "titulo": "Preços na Nova Zelândia caem 3,4% ano a ano",
-    "titulo_original": "New Zealand prices fall 3.4% year-over-year",
-    "fonte": "ForexLive",
-    "publicado": "14/12 15:36",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A queda nos preços imobiliários e nas vendas na Nova Zelândia sugere um arrefecimento do mercado, possivelmente em resposta ao aperto monetário do RBNZ. Se o banco central neozelandês continuar a sinalizar mais aumentos de juros, a pressão sobre o mercado imobiliário pode se intensificar; contudo, se a inflação começar a ceder de forma consistente, o banco pode reconsiderar sua postura.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797280269.7305636,
-    "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e revisão da Opep",
-    "titulo_original": "Petróleo fecha em alta com tensão no Oriente Médio e revisão da Opep - Canal Rural",
-    "fonte": "Google News Commodities",
-    "publicado": "14/12 17:12",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A alta no preço do petróleo, impulsionada pela tensão no Oriente Médio e pela revisão da Opep, sugere um cenário de oferta restrita ou demanda aquecida. Se os conflitos na região se intensificarem ou a Opep mantiver cortes na produção, os preços do petróleo podem continuar a subir; caso contrário, uma resolução diplomática ou aumento da produção podem levar a uma queda.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797280275.6747851,
-    "titulo": "Bolsas da Europa têm sessão mista à espera de decisões de juros",
-    "titulo_original": "Bolsas da Europa têm sessão mista à espera de decisões de juros",
-    "fonte": "Money Times",
-    "publicado": "14/12 14:21",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A sessão mista nas bolsas europeias reflete a cautela dos investidores diante das iminentes decisões de juros. Se os bancos centrais europeus optarem por manter as taxas ou sinalizarem um ciclo de aperto mais longo, isso pode pressionar as bolsas; se, por outro lado, houver sinais de flexibilização futura, o sentimento do mercado pode melhorar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797280275.67571,
-    "titulo": "Vai demorar para a população perceber melhorias da privatização da Sabesp, diz Tarcísio",
-    "titulo_original": "Vai demorar para a população perceber melhorias da privatização da Sabesp, diz Tarcísio",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 16:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A declaração do governador Tarcísio sobre a demora na percepção das melhorias da privatização da Sabesp sugere que os benefícios serão de longo prazo. Se os investimentos prometidos forem realizados e as obras de infraestrutura avançarem conforme o planejado, a população poderá eventualmente sentir os efeitos positivos; caso contrário, a demora pode gerar insatisfação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797280275.6767342,
-    "titulo": "ETFs superam 1 milhão de investidores na B3 e movimentam R$ 159 bilhões",
-    "titulo_original": "ETFs superam 1 milhão de investidores na B3 e movimentam R$ 159 bilhões - Suno - Investimentos Inteligentes",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 16:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O número de investidores em ETFs na B3 ultrapassando 1 milhão e movimentando R$ 159 bilhões indica um crescimento significativo no interesse por esses produtos. Se essa tendência de alta na adesão a ETFs se mantiver, isso pode sinalizar um aumento no fluxo de capital para a bolsa brasileira; caso contrário, a consolidação desse número pode depender de fatores macroeconômicos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797280275.6776035,
-    "titulo": "CIRA faz última reunião do ano com balanço positivo de ações contra a sonegação fiscal",
-    "titulo_original": "CIRA faz última reunião do ano com balanço positivo de ações contra a sonegação fiscal - Ministério Publico de Pernambuco",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 15:43",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O balanço positivo das ações contra a sonegação fiscal pela CIRA indica um esforço contínuo na fiscalização tributária. Se essas ações resultarem em aumento da arrecadação e em maior conformidade fiscal, isso pode beneficiar as contas públicas; caso contrário, a eficácia dessas medidas precisará ser avaliada em longo prazo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797286027.866518,
-    "titulo": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
-    "titulo_original": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 18:47",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Se o adiamento for aprovado, o setor imobiliário terá mais tempo para se adaptar às novas regulamentações. Caso contrário, a entrada em vigor das regras em 2027 poderá gerar impactos no mercado de crédito imobiliário.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797286033.1247118,
-    "titulo": "Avenia planeja compra da Woovi para integrar Pix a pagamentos internacionais",
-    "titulo_original": "Avenia planeja compra da Woovi para integrar Pix a pagamentos internacionais",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 18:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A potencial aquisição da Woovi pela Avenia visa expandir a atuação do Pix para o mercado internacional. Se aprovada pelo Banco Central, a operação pode impulsionar a internacionalização dos pagamentos brasileiros e criar novas oportunidades de negócio.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797286038.4522603,
-    "titulo": "Dólar à vista avança em linha com exterior e perspectiva de juros altos nos EUA",
-    "titulo_original": "Dólar à vista avança em linha com exterior e perspectiva de juros altos nos EUA",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 17:22",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A valorização do dólar, atrelada à política monetária restritiva dos EUA, tende a pressionar outras moedas e commodities. Se o Federal Reserve mantiver sua postura de juros altos, o dólar pode continuar forte, impactando o fluxo de capitais e o custo de importações.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797286043.7956593,
-    "titulo": "Soja intensifica baixas em Chicago com colheita mais próxima no Brasil e pressão sobre os prêmios",
-    "titulo_original": "Soja intensifica baixas em Chicago com colheita mais próxima no Brasil e pressão sobre os prêmios - Notícias Agrícolas",
-    "fonte": "Google News Commodities",
-    "publicado": "14/12 13:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A expectativa de uma safra brasileira robusta e a pressão sobre os prêmios indicam um cenário de oferta favorável para a soja. Se a colheita brasileira se confirmar forte, isso pode manter os preços sob pressão no mercado internacional.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797286090.2002695,
-    "titulo": "FT: Negócios de dívida com IA lastreada em chips ultrapassam US$ 200 bilhões",
-    "titulo_original": "FT: Negócios de dívida com IA lastreada em chips ultrapassam US$ 200 bilhões",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 18:43",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O volume expressivo de dívidas lastreadas em chips para IA indica um forte investimento no setor. Se a demanda por esses componentes se mantiver alta e os retornos dos investimentos em IA se concretizarem, o mercado de dívida corporativa pode continuar aquecido.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797286090.201736,
-    "titulo": "Goldman Sachs reduz previsão de PIB dos EUA para 2027 para 2,0% de 2,3%",
-    "titulo_original": "Goldman Sachs trims 2027 US GDP forecast to 2.0% from 2.3%",
-    "fonte": "ForexLive",
-    "publicado": "14/12 17:05",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A revisão para baixo do PIB e o aumento da probabilidade de recessão nos EUA pelo Goldman Sachs sugerem um cenário econômico mais desafiador. Se as condições financeiras apertadas persistirem, o impacto no crescimento econômico pode ser mais acentuado.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797286090.2030513,
-    "titulo": "Ações da Vale fecham em queda de mais de 4% com terceira baixa seguida do minério",
-    "titulo_original": "Ações da Vale fecham em queda de mais de 4% com terceira baixa seguida do minério - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 18:28",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A queda nas ações da Vale está diretamente ligada à desvalorização do minério de ferro. Se os preços do minério continuarem em trajetória de baixa, isso pode pressionar ainda mais o desempenho das ações da mineradora.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797291050.2892694,
-    "titulo": "Sequoia fecha acordo tributário em São Paulo e reduz passivo em R$ 5,3 milhões",
-    "titulo_original": "Sequoia fecha acordo tributário em São Paulo e reduz passivo em R$ 5,3 milhões",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 19:48",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A negociação de acordos tributários pode indicar uma busca por otimização fiscal por parte das empresas. Se outras companhias seguirem o mesmo caminho, isso pode impactar a arrecadação estadual, embora a notícia mencione a manutenção do valor principal da dívida.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797291058.5888457,
-    "titulo": "Real deve enfraquecer com menor crescimento em 2027 e dólar rondar R$ 6,00 e R$ 6,50, diz Mirabaud - Valor Econômico",
-    "titulo_original": "Real deve enfraquecer com menor crescimento em 2027 e dólar rondar R$ 6,00 e R$ 6,50, diz Mirabaud - Valor Econômico",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "14/12 18:15",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de enfraquecimento do real e a alta do dólar em 2027, atreladas a um menor crescimento econômico, podem impactar o poder de compra e a inflação importada. Se o crescimento não se recuperar, a pressão sobre o câmbio pode se intensificar, exigindo atenção às políticas de estabilização.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797291065.4951777,
-    "titulo": "Trump diz que assinará acordo comercial com a Índia durante cúpula do G20",
-    "titulo_original": "Trump diz que assinará acordo comercial com a Índia durante cúpula do G20",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 17:50",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A assinatura de um acordo comercial entre EUA e Índia pode reconfigurar fluxos comerciais globais. Se os termos do acordo forem favoráveis a ambos os países, isso pode impulsionar o comércio bilateral e ter repercussões em outras economias que competem nesses mercados.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797291071.3945756,
-    "titulo": "Produção de petróleo da Venezuela atinge maior nível desde 2019 e reforça temor de excesso de oferta - InvestNews",
-    "titulo_original": "Produção de petróleo da Venezuela atinge maior nível desde 2019 e reforça temor de excesso de oferta - InvestNews",
-    "fonte": "Google News Commodities",
-    "publicado": "14/12 19:46",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O aumento da produção de petróleo venezuelano pode pressionar os preços da commodity, especialmente se a demanda global não acompanhar. Se o excesso de oferta se concretizar, isso pode afetar as economias produtoras e também os custos de energia para os consumidores.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797291081.6966949,
-    "titulo": "Para Santander, renda fixa continua como protagonista em 2027, mas com chance de diversificação",
-    "titulo_original": "Para Santander, renda fixa continua como protagonista em 2027, mas com chance de diversificação",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 19:24",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A expectativa de cortes na Selic a partir de junho de 2027 pode sinalizar uma mudança no cenário de juros, favorecendo a diversificação para outras classes de ativos. Se a inflação se mantiver sob controle, a trajetória de queda dos juros pode se confirmar, alterando a dinâmica de investimento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797291081.6985025,
-    "titulo": "Santander prevê rali na bolsa até março, mas reduz projeção para Ibovespa em 2027 - Valor Investe",
-    "titulo_original": "Santander prevê rali na bolsa até março, mas reduz projeção para Ibovespa em 2027 - Valor Investe",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 19:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de um rali de curto prazo seguida por uma redução na meta para 2027 sugere um cenário de volatilidade para a bolsa brasileira. Se os fatores que impulsionam o rali se esgotarem antes do previsto, o Ibovespa pode ter dificuldades em sustentar ganhos mais expressivos no médio prazo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797291081.7000027,
-    "titulo": "Recuperação de ‘techs’ perde fôlego e bolsas de NY encerram em queda",
-    "titulo_original": "Recuperação de ‘techs’ perde fôlego e bolsas de NY encerram em queda",
-    "fonte": "Valor Economico",
-    "publicado": "14/12 18:09",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A perda de fôlego na recuperação de ações de tecnologia e a queda generalizada nas bolsas de Nova York podem indicar uma reavaliação do apetite por risco dos investidores. Se os receios sobre segurança cibernética se intensificarem, o setor financeiro pode enfrentar mais volatilidade, impactando o desempenho geral do mercado.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797291081.7015374,
-    "titulo": "investingLive Americas market news wrap: Stock markets fall again, US dollar climbs",
-    "titulo_original": "investingLive Americas market news wrap: Stock markets fall again, US dollar climbs",
-    "fonte": "ForexLive",
-    "publicado": "14/12 18:18",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A queda dos mercados de ações e a alta do dólar americano, em conjunto com dados de inflação e atividade econômica mistos, sugerem um cenário de incerteza global. Se a inflação persistir acima das metas em economias desenvolvidas, os bancos centrais podem manter uma postura mais restritiva, pressionando ainda mais os ativos de risco.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797291081.7030797,
-    "titulo": "Economic and event calendar in Asia 15 December 2026 - China data preview",
-    "titulo_original": "Economic and event calendar in Asia 15 December 2026 - China data preview",
-    "fonte": "ForexLive",
-    "publicado": "14/12 18:12",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Os dados econômicos da China são cruciais para o cenário global, especialmente para commodities e mercados emergentes. Se os números de produção industrial vierem fortes e o varejo fraco, isso pode indicar uma recuperação desigual, com potencial para estímulos governamentais caso os resultados sejam decepcionantes.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797291081.7045913,
-    "titulo": "Ibovespa cai pela terceira vez seguida e acompanha exterior; dólar sobe a R$ 5,77 - InfoMoney",
-    "titulo_original": "Ibovespa cai pela terceira vez seguida e acompanha exterior; dólar sobe a R$ 5,77 - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 18:26",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A queda contínua do Ibovespa e a valorização do dólar refletem um cenário de aversão ao risco global e pressões domésticas. Se o cenário externo permanecer desfavorável e não houver sinais de melhora na economia brasileira, a tendência de queda do índice e alta do câmbio pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797291081.7061255,
-    "titulo": "Fechamento (14/12) | Pressionado por blue chips, Ibovespa marca nova queda e fecha aos 163.550 pontos - InvesTalk",
-    "titulo_original": "Fechamento (14/12) | Pressionado por blue chips, Ibovespa marca nova queda e fecha aos 163.550 pontos - InvesTalk",
-    "fonte": "Google News Acoes",
-    "publicado": "14/12 18:32",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A queda do Ibovespa, influenciada pelas blue chips, sugere que os principais componentes do índice estão sob pressão. Se as razões para essa pressão persistirem, como incertezas macroeconômicas ou resultados corporativos fracos, o índice pode ter dificuldade em se recuperar no curto prazo.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797334250.873905,
     "titulo": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata",
     "titulo_original": "Copom vê inflação acelerar e aponta percepção mais negativa do mercado sobre atividade, mostra ata",
@@ -1233,6 +807,133 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A perda de R$ 179 bilhões no valor de mercado das empresas da B3 em 2026 indica um desempenho negativo para a bolsa brasileira no período. Se os fatores que levaram a essa desvalorização persistirem, o cenário para o mercado de ações doméstico pode continuar desafiador no curto prazo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797420653.3095572,
+    "titulo": "China reformula política econômica diante da crise imobiliária e do consumo fraco",
+    "titulo_original": "China reformula política econômica diante da crise imobiliária e do consumo fraco",
+    "fonte": "Folha Mercado",
+    "publicado": "16/12 04:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A reformulação da política econômica chinesa, com foco em reforma tributária e estímulo ao consumo, pode ter implicações globais para a demanda por commodities e para o crescimento econômico mundial. Se essas medidas não surtirem o efeito esperado, a desaceleração chinesa pode se aprofundar, impactando mercados de risco e cadeias de suprimentos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797420659.1603968,
+    "titulo": "Economia francesa tropeça ainda mais em dezembro com deterioração da atividade de serviços - dados PMI",
+    "titulo_original": "French economy stumbles further in December as services activity deteriorates - PMI data",
+    "fonte": "ForexLive",
+    "publicado": "16/12 05:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A deterioração da atividade econômica na França, especialmente no setor de serviços, pode gerar preocupações sobre o crescimento da zona do euro e influenciar as decisões futuras do Banco Central Europeu (BCE). Se os dados de inflação da zona do euro também vierem fracos, isso pode reforçar a pressão por uma postura mais branda do BCE no futuro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797420665.0995624,
+    "titulo": "Quais são os principais eventos para hoje?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "16/12 04:35",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A divulgação de dados de atividade econômica na Europa e nos EUA pode influenciar as expectativas sobre a trajetória futura das taxas de juros por parte do BCE, BoE e Fed. Se os dados vierem consistentemente fracos, isso pode reforçar a narrativa de um ciclo de aperto monetário mais curto ou até mesmo de cortes de juros no futuro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797420673.3002117,
+    "titulo": "Inflação do Reino Unido vem um pouco mais branda em novembro, mas o BOE provavelmente não mudará de rumo",
+    "titulo_original": "UK inflation comes in a touch softer in November but the BOE is unlikely to budge",
+    "fonte": "ForexLive",
+    "publicado": "16/12 04:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A inflação do Reino Unido vindo ligeiramente abaixo do esperado, embora ainda em patamar elevado, pode reforçar a expectativa de que o Banco da Inglaterra (BoE) mantenha sua postura atual, sem pressa para cortes de juros. Se os dados de atividade econômica também mostrarem desaceleração, isso poderia aumentar a pressão por uma flexibilização futura.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797420680.6872458,
+    "titulo": "Agenda de empresas: Americanas fecha acordo sobre passivo tributário; JBS aprova novo CEO",
+    "titulo_original": "Agenda de empresas: Americanas fecha acordo sobre passivo tributário; JBS aprova novo CEO",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 08:13",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O acordo da Americanas com a Receita Federal para reestruturação de passivo tributário representa uma decisão concreta que impacta a situação fiscal da empresa e a arrecadação. Se outras empresas em situação similar conseguirem acordos semelhantes, isso pode indicar uma política mais flexível de negociação de débitos fiscais, mas o impacto macro depende da escala.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797420680.6887958,
+    "titulo": "Mercados acompanham dados de atividade e montagem de equipe econômica",
+    "titulo_original": "Mercados acompanham dados de atividade e montagem de equipe econômica",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 08:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "O acompanhamento de dados de atividade econômica e a formação de equipe econômica são fatores que podem influenciar as expectativas futuras de política monetária e fiscal. Se os dados de atividade apresentarem desaceleração acentuada, isso pode pressionar o Banco Central a considerar medidas de estímulo, enquanto a composição da equipe econômica pode sinalizar a direção das políticas fiscais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797420680.6906006,
+    "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
+    "titulo_original": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 06:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva de alta da Bolsa atrelada à queda dos juros de longo prazo, mesmo com a Selic parada, sugere que o mercado precifica um cenário futuro de flexibilização monetária. Se a inflação continuar sob controle e o cenário fiscal se mostrar sustentável, a queda dos juros longos se tornaria mais provável, impulsionando a renda variável.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797420680.6920326,
+    "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "16/12 07:58",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia, ao acompanhar os movimentos da Bolsa, Dólar e Juros, sugere que esses ativos estão reagindo a fatores macroeconômicos. Se houver uma volatilidade significativa nos juros, isso pode indicar mudanças nas expectativas de política monetária ou no cenário de inflação, impactando a Bolsa e o câmbio.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797420680.6934626,
+    "titulo": "NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro \"refém\" da Selic",
+    "titulo_original": "NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro \"refém\" da Selic - NeoFeed",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 07:57",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A NTN-B ser \"refém\" da Selic indica que sua atratividade e precificação estão fortemente atreladas à taxa básica de juros. Se a Selic permanecer alta por mais tempo, isso pode continuar a pressionar o custo de rolagem da dívida pública. A perda de espaço em fundos de pensão pode indicar uma busca por ativos com menor risco ou maior liquidez.",
     "is_stocks": true
   }
 ]
