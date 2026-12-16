@@ -1,132 +1,5 @@
 [
   {
-    "_timestamp": 1797347751.6354282,
-    "titulo": "Caminhos do Brasil: Ajuste fiscal é condição básica para retomar crescimento, apontam especialistas",
-    "titulo_original": "Caminhos do Brasil: Ajuste fiscal é condição básica para retomar crescimento, apontam especialistas",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 12:06",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A ênfase no ajuste fiscal como pré-condição para o crescimento sugere que, sem avanços concretos nessa área, a perspectiva de melhora na produtividade e a possibilidade de redução de juros permanecem distantes. Se o governo apresentar um plano fiscal robusto e crível, isso pode abrir espaço para revisões positivas nas projeções econômicas; caso contrário, a persistência do desequilíbrio fiscal continuará a ser um entrave.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797347768.32871,
-    "titulo": "Grupo Armatti vende 100% de suas lanchas de até R$ 7,5 mi sem financiamento",
-    "titulo_original": "Grupo Armatti vende 100% de suas lanchas de até R$ 7,5 mi sem financiamento",
-    "fonte": "Folha Mercado",
-    "publicado": "15/12 10:58",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A venda de bens de alto valor sem financiamento em um ambiente de juros altos sugere que indivíduos com alto poder aquisitivo estão menos dependentes de crédito. Se essa tendência se mantiver, pode indicar uma resiliência de certos segmentos do mercado de luxo, mas também pode refletir uma menor atividade de crédito para bens duráveis em geral.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797347775.578715,
-    "titulo": "Índice de Manufatura do Império dos EUA para Dezembro 15,90 vs. Estimativa de 10,0",
-    "titulo_original": "US Empire Manufacturing index for December 15.90 vs estimate of 10.0",
-    "fonte": "ForexLive",
-    "publicado": "15/12 10:35",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O forte avanço do índice de condições gerais de negócios sugere uma recuperação mais robusta do setor manufatureiro do que o esperado, o que pode indicar um cenário de demanda aquecida. Se essa tendência se mantiver nos próximos meses, pode reforçar a pressão inflacionária e influenciar as decisões futuras do Federal Reserve sobre juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797347784.806306,
-    "titulo": "PPI de Novembro dos EUA 5,7% vs. Expectativa de 5,9%",
-    "titulo_original": "US November PPI 5.7% vs 5.9% expected",
-    "fonte": "ForexLive",
-    "publicado": "15/12 10:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Embora o dado geral do PPI tenha vindo ligeiramente abaixo do esperado, o núcleo do índice e os custos intermediários firmes indicam que a pressão inflacionária subjacente ainda é uma preocupação. Se o núcleo do PCE (o indicador de inflação preferido pelo Fed) vier em linha ou acima do esperado, isso pode manter o Federal Reserve em alerta sobre a necessidade de manter juros elevados por mais tempo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797347793.2610219,
-    "titulo": "Ibovespa passa a subir e dólar apaga alta depois de chegar a R$ 5,80; juros recuam com ata e fiscal",
-    "titulo_original": "Ibovespa passa a subir e dólar apaga alta depois de chegar a R$ 5,80; juros recuam com ata e fiscal",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 11:59",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A recuperação do Ibovespa e a queda do dólar, após a divulgação da ata do Copom e em meio a preocupações fiscais, indicam uma reação positiva do mercado a sinais de cautela na política monetária e a possíveis desdobramentos fiscais. Se a ata reforçar a percepção de que o ciclo de corte de juros pode continuar, isso pode sustentar a alta do mercado de ações; por outro lado, a persistência de incertezas fiscais pode limitar o otimismo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797347793.2628372,
-    "titulo": "Wall Street tem tom misto com recuperação do setor ‘tech’ e dados de inflação",
-    "titulo_original": "Wall Street tem tom misto com recuperação do setor ‘tech’ e dados de inflação",
-    "fonte": "Money Times",
-    "publicado": "15/12 11:49",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A recuperação do setor de tecnologia, aliada à cautela em relação aos dados de inflação, indica um cenário de mercado volátil. Se os próximos indicadores de inflação vierem abaixo do esperado, isso pode dar suporte a um sentimento mais otimista no mercado de ações; caso contrário, a pressão por juros mais altos pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797347793.2646148,
-    "titulo": "Após sobretaxar aço chinês, governo investiga importações da Coreia do Sul",
-    "titulo_original": "Após sobretaxar aço chinês, governo investiga importações da Coreia do Sul",
-    "fonte": "InvestNews",
-    "publicado": "15/12 11:33",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A investigação sobre as importações de aço sul-coreano sugere uma política de proteção à indústria nacional, o que pode impactar os custos de setores que utilizam esse insumo. Se a investigação resultar em novas tarifas ou restrições, isso pode gerar um aumento de custos para empresas brasileiras e potencialmente afetar a competitividade de alguns setores.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797347793.266382,
-    "titulo": "Projeto de lei pode dar novo fôlego ao capital do Banco do Brasil e do Bradesco; veja quem mais pode ganhar",
-    "titulo_original": "Projeto de lei pode dar novo fôlego ao capital do Banco do Brasil e do Bradesco; veja quem mais pode ganhar",
-    "fonte": "Money Times",
-    "publicado": "15/12 11:34",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação do projeto de lei que altera a tributação bancária pode ter um impacto significativo na estrutura de capital de algumas instituições financeiras. Se a sanção presidencial ocorrer sem alterações, isso pode fortalecer a posição de bancos como Banco do Brasil e Bradesco, potencialmente influenciando a oferta de crédito e a rentabilidade do setor.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797347793.2681444,
-    "titulo": "Ibovespa tenta reação após mínima desde janeiro; petróleo volta a cair e fiscal preocupa - Exame",
-    "titulo_original": "Ibovespa tenta reação após mínima desde janeiro; petróleo volta a cair e fiscal preocupa - Exame",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 10:50",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A volatilidade do Ibovespa, influenciada pela queda do petróleo e pelas preocupações fiscais, reflete a sensibilidade do mercado a fatores externos e domésticos. Se as incertezas fiscais se intensificarem, isso pode pressionar ainda mais o índice; por outro lado, uma melhora no cenário internacional de commodities poderia oferecer algum suporte.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797353153.5281756,
     "titulo": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
     "titulo_original": "Motta inclui na pauta desta terça-feira projeto que aumenta teto de faturamento do Simples",
@@ -1270,6 +1143,132 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A aprovação de um acordo entre o Cade e a B3, suspendendo uma investigação, sugere uma resolução para uma questão regulatória. Se o acordo for benéfico para a B3, isso pode trazer mais clareza sobre suas operações; a suspensão da investigação indica que a autoridade reguladora considerou a proposta adequada.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797458450.0603178,
+    "titulo": "Aneel aprova redução de 27,7% na tarifa de Itaipu para 2027",
+    "titulo_original": "Aneel aprova redução de 27,7% na tarifa de Itaipu para 2027",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 18:41",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A redução na tarifa de Itaipu pode impactar os custos das distribuidoras de energia nas regiões Sul, Sudeste e Centro-Oeste, potencialmente refletindo em tarifas mais baixas para os consumidores. Se essa redução for repassada integralmente, pode ter um efeito desinflacionário em parte do custo de vida.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797458463.8551447,
+    "titulo": "Dólar fecha estável, a R$ 5,78; Bolsa avança após quatro quedas",
+    "titulo_original": "Dólar fecha estável, a R$ 5,78; Bolsa avança após quatro quedas - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 17:11",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A estabilidade do dólar e a recuperação da bolsa indicam um possível alívio no sentimento do mercado após um período de volatilidade. Se essa tendência de alta na bolsa se mantiver, pode sinalizar um aumento na confiança dos investidores no cenário doméstico.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797458476.9766126,
+    "titulo": "Dólar Oscila em Margens Estreitas e Data Perto da Estabilidade ante o Real",
+    "titulo_original": "Dólar Oscila em Margens Estreitas e Data Perto da Estabilidade ante o Real - Forbes Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 18:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A estabilidade do dólar sugere um equilíbrio momentâneo entre oferta e demanda no mercado de câmbio. Se essa estabilidade se mantiver, pode contribuir para um ambiente de menor volatilidade para importadores e exportadores, além de influenciar as expectativas de inflação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797458497.0412836,
+    "titulo": "Boletim Cambial (16/12): Euro e Dólar PTAX",
+    "titulo_original": "Boletim Cambial (16/12): Euro e Dólar PTAX - TradeMap",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 13:57",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O boletim cambial fornece dados sobre as taxas de câmbio PTAX, que são referências importantes para o mercado financeiro. Acompanhar a evolução dessas taxas é crucial para entender a dinâmica do real frente às principais moedas internacionais e suas implicações para o comércio e investimentos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797458506.2938051,
+    "titulo": "Bradesco (BBDC4) pagará quase R$ 4 bilhões em JCP; veja quem recebe",
+    "titulo_original": "Bradesco (BBDC4) pagará quase R$ 4 bilhões em JCP; veja quem recebe",
+    "fonte": "Money Times",
+    "publicado": "16/12 18:47",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O pagamento de JCP pelo Bradesco representa uma distribuição de lucros aos acionistas, o que pode influenciar o fluxo de caixa de investidores individuais e institucionais. Se outros bancos seguirem o mesmo padrão, isso pode indicar uma tendência de remuneração aos acionistas no setor financeiro.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797458506.2955027,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "16/12 15:58",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A alta do Ibovespa, influenciada pelo exterior e por setores específicos como petróleo e bancos, sugere que o mercado está reagindo a fatores globais e a desempenho setorial. Se os fatores externos continuarem favoráveis e os resultados das empresas de peso se mantiverem sólidos, a tendência de alta pode se sustentar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797458506.2970762,
+    "titulo": "‘Trabuco não foi fazer turismo em Brasília’: por que ainda é cedo para decretar 2027 um ano perdido",
+    "titulo_original": "‘Trabuco não foi fazer turismo em Brasília’: por que ainda é cedo para decretar 2027 um ano perdido",
+    "fonte": "Money Times",
+    "publicado": "16/12 18:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A percepção do mercado sobre a atuação de Luiz Carlos Trabuco no Ministério da Fazenda pode influenciar a confiança dos investidores. Se as políticas implementadas por ele forem consideradas eficazes e alinhadas com a estabilidade econômica, isso pode gerar um cenário mais positivo para 2027; caso contrário, a incerteza pode persistir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797458506.2988348,
+    "titulo": "Segunda prévia da carteira do Ibovespa B3 que entra em vigor em janeiro conta com duas entradas",
+    "titulo_original": "Segunda prévia da carteira do Ibovespa B3 que entra em vigor em janeiro conta com duas entradas - Bora Investir",
+    "fonte": "Google News Acoes",
+    "publicado": "16/12 17:27",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "acoes_mercado"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A inclusão de novas ações no Ibovespa pode atrair fluxo de capital para essas empresas, influenciando seus preços. Se as empresas que entraram na carteira apresentarem bons resultados e perspectivas, isso pode impulsionar o desempenho geral do índice.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797458506.3144014,
+    "titulo": "Magalu projeta chegar perto de R$ 70 bi em vendas em 2027, com foco em grandes marcas, diz CEO",
+    "titulo_original": "Magalu projeta chegar perto de R$ 70 bi em vendas em 2027, com foco em  grandes marcas, diz CEO",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 18:37",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de vendas do Magazine Luiza para 2027, com foco em grandes marcas, pode indicar uma estratégia de consolidação e otimização de portfólio. Se a empresa conseguir atingir suas metas, isso pode refletir uma recuperação no setor de varejo e um aumento na confiança do consumidor.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797458506.3161457,
+    "titulo": "Ibovespa interrompe sequência de 4 quedas e tem 2ª alta do mês: o que explica?",
+    "titulo_original": "Ibovespa interrompe sequência de 4 quedas e tem 2ª alta do mês: o que explica? - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "16/12 18:49",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "acoes_mercado"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A interrupção da sequência de quedas do Ibovespa e a segunda alta do mês indicam uma possível reversão de tendência ou um alívio temporário no mercado. Se os fatores que impulsionaram essa alta se mantiverem, o índice pode apresentar um desempenho mais positivo no curto prazo.",
     "is_stocks": true
   }
 ]
