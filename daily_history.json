@@ -1029,5 +1029,101 @@
     "origem": "externa",
     "leitura_critica": "A forte desvalorização das ações da Nvidia levanta dúvidas sobre a sustentabilidade dos investimentos em inteligência artificial no curto prazo. Se a empresa conseguir apresentar novas soluções ou contratos significativos, a confiança do mercado pode ser gradualmente restaurada.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797434208.8756304,
+    "titulo": "BC informa vazamento de dados de chaves Pix após uso indevido de sistema do MP do Paraná",
+    "titulo_original": "BC informa vazamento de dados de chaves Pix após uso indevido de sistema do MP do Paraná",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 11:45",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O vazamento de dados cadastrais de chaves Pix, embora não envolva informações sensíveis, levanta preocupações sobre a segurança do sistema. O Banco Central precisará investigar a fundo as causas e implementar medidas adicionais para evitar futuras ocorrências, o que pode gerar custos e impactar a confiança dos usuários.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797434216.4668107,
+    "titulo": "Reino Unido adotará taxa obrigatória de 150 libras para financiar BBC",
+    "titulo_original": "Reino Unido adotará taxa obrigatória de 150 libras para financiar BBC",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 12:01",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A mudança na forma de financiamento da BBC representa uma decisão regulatória com impacto fiscal para os cidadãos britânicos. Se a nova taxa for considerada muito alta, pode haver pressão popular por revisões futuras, mas a intenção declarada é de garantir a continuidade da emissora.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797434216.467983,
+    "titulo": "Estoques empresariais dos EUA em outubro +0,7% vs +0,7% esperado",
+    "titulo_original": "US October business inventories +0.7% vs +0.7% expected",
+    "fonte": "ForexLive",
+    "publicado": "16/12 12:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A estabilidade nos estoques empresariais sugere um equilíbrio entre produção e demanda no setor produtivo americano. Se os estoques começarem a acumular de forma inesperada, isso pode indicar uma desaceleração futura na atividade econômica.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797434216.4690022,
+    "titulo": "Cenário pós-Copom: FIIs de papel mantêm renda alta, mas crédito exige atenção",
+    "titulo_original": "Cenário pós-Copom: FIIs de papel mantêm renda alta, mas crédito exige atenção - Bora Investir",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "16/12 11:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A manutenção da renda alta em FIIs de papel após o Copom sugere que esses ativos podem continuar atraentes em um cenário de juros elevados. No entanto, a atenção ao crédito indica que a inadimplência pode se tornar um fator de risco, especialmente se a economia desacelerar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797434216.4700084,
+    "titulo": "ETFs de renda fixa mais que dobram de tamanho na B3 e somam R$ 76,3 bilhões",
+    "titulo_original": "ETFs de renda fixa mais que dobram de tamanho na B3 e somam R$ 76,3 bilhões - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "16/12 11:48",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O crescimento expressivo dos ETFs de renda fixa na B3 reflete o interesse dos investidores em produtos de menor risco em um ambiente de juros elevados. Se as taxas de juros começarem a cair, a atratividade desses ETFs pode diminuir, levando a uma migração para outras classes de ativos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797434216.4709918,
+    "titulo": "Bolsas de NY ensaiam recuperação com melhora no setor de tecnologia",
+    "titulo_original": "Bolsas de NY ensaiam recuperação com melhora no setor de tecnologia",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 11:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recuperação das bolsas de Nova York, liderada pelo setor de tecnologia, sugere um otimismo pontual no mercado. No entanto, a volatilidade recente indica que a tendência pode ser de curta duração; se os resultados das empresas de tecnologia não confirmarem as expectativas, o mercado pode reverter os ganhos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797434216.4719822,
+    "titulo": "Investidores estrangeiros retiram R$ 1,9 bilhão da bolsa em 14 de dezembro",
+    "titulo_original": "Investidores estrangeiros retiram R$ 1,9 bilhão da bolsa em 14 de dezembro",
+    "fonte": "Valor Economico",
+    "publicado": "16/12 11:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A continuidade da retirada de capital estrangeiro da bolsa brasileira, com um déficit de R$ 14,6 bilhões em dezembro, pode indicar uma percepção de risco elevada ou a busca por melhores oportunidades em outros mercados. Se essa tendência persistir, pode pressionar o Ibovespa e o câmbio.",
+    "is_stocks": true
   }
 ]
