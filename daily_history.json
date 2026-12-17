@@ -1,99 +1,5 @@
 [
   {
-    "_timestamp": 1797427027.6992655,
-    "titulo": "Alckmin sanciona sem vetos PL do ajuste fiscal",
-    "titulo_original": "Alckmin sanciona sem vetos PL do ajuste fiscal",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 10:06",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A sanção sem vetos indica a consolidação de novas fontes de receita para o governo. Se a arrecadação se concretizar conforme o esperado, isso pode aliviar a pressão sobre o déficit fiscal. Caso contrário, o governo pode precisar buscar outras medidas para cumprir suas metas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797427034.1538608,
-    "titulo": "Taxas de juros adotam viés de alta com dólar, após quedas recentes",
-    "titulo_original": "Taxas de juros adotam viés de alta com dólar, após quedas recentes - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 09:45",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A reversão para um viés de alta nas taxas de juros, associada à força do dólar, pode indicar uma mudança na percepção de risco ou nas expectativas de inflação. Se essa tendência se confirmar, pode haver pressão sobre ativos de risco e um custo de capital mais elevado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797427040.4726841,
-    "titulo": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano",
-    "titulo_original": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano - G1",
-    "fonte": "Google News Geopolitica",
-    "publicado": "16/12 09:37",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "O confronto diplomático entre Lula e Trump pode gerar incertezas nas relações bilaterais e no ambiente de negócios. Se a reação de Trump for negativa e impactar acordos comerciais ou investimentos, isso pode ter reflexos na percepção de risco para mercados emergentes.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797427047.0192192,
-    "titulo": "Ouro cai mais de 1% com dólar forte e apostas em aumento de juros pelo Fed",
-    "titulo_original": "Ouro cai mais de 1% com dólar forte e apostas em aumento de juros pelo Fed - Valor Econômico",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 08:36",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A queda do ouro, atrelada à alta dos juros e à força do dólar, sugere um cenário de menor apetite por ativos de refúgio. Se o Fed sinalizar uma pausa nos aumentos de juros em sua próxima reunião, o ouro pode encontrar suporte para uma recuperação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797427054.1997406,
-    "titulo": "Mais da metade dos acordos coletivos é compatível com as novas regras da 5x2, informa MTE",
-    "titulo_original": "Mais da metade dos acordos coletivos é compatível com as novas regras da 5x2, informa MTE",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 10:03",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A compatibilidade da maioria dos acordos coletivos com a nova jornada de trabalho pode indicar uma adaptação relativamente suave do mercado de trabalho. Se a redução da jornada levar a um aumento de produtividade ou a uma maior demanda por mão de obra, isso pode ter efeitos positivos na atividade econômica.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797427054.2011836,
-    "titulo": "Sessão europeia: Dólar continua a subir enquanto ações permanecem em terreno instável",
-    "titulo_original": "investingLive European session wrap: Dollar keeps climbing as stocks stay on shaky ground",
-    "fonte": "ForexLive",
-    "publicado": "16/12 09:16",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A força contínua do dólar pode indicar um cenário de aversão ao risco global, o que tende a pressionar ativos de mercados emergentes. Se os dados de PMI dos EUA vierem fracos, isso pode gerar uma correção no dólar e um alívio temporário para as ações.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797427054.202522,
-    "titulo": "Ações da Nvidia despencam mais de 50% dois meses após alcançar seu maior valor",
-    "titulo_original": "Ações da Nvidia despencam mais de 50% dois meses após alcançar seu maior valor",
-    "fonte": "Folha Mercado",
-    "publicado": "16/12 10:02",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A forte desvalorização das ações da Nvidia levanta dúvidas sobre a sustentabilidade dos investimentos em inteligência artificial no curto prazo. Se a empresa conseguir apresentar novas soluções ou contratos significativos, a confiança do mercado pode ser gradualmente restaurada.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797434208.8756304,
     "titulo": "BC informa vazamento de dados de chaves Pix após uso indevido de sistema do MP do Paraná",
     "titulo_original": "BC informa vazamento de dados de chaves Pix após uso indevido de sistema do MP do Paraná",
@@ -1229,5 +1135,77 @@
     "origem": "domestica",
     "leitura_critica": "O crescimento dos ETFs de renda fixa na B3, impulsionado por uma vantagem fiscal, demonstra a busca por eficiência tributária por parte dos investidores. Se essa vantagem se mantiver, é provável que a atratividade desses produtos continue a crescer. A notícia sugere que mudanças na legislação tributária podem direcionar fluxos de capital dentro do mercado financeiro.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797539454.9617472,
+    "titulo": "Conselho do FGTS aprova redução de juros e aumento dos limites em faixas do Minha Casa, Minha Vida",
+    "titulo_original": "Conselho do FGTS aprova redução de juros e aumento dos limites em faixas do Minha Casa, Minha Vida",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 17:06",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão de reduzir juros e aumentar limites no Minha Casa, Minha Vida pode estimular o setor de construção civil e o consumo. Se a redução de juros for significativa, pode haver um impacto positivo na atividade econômica; caso contrário, o efeito pode ser mais contido, dependendo da magnitude das mudanças.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797539462.358829,
+    "titulo": "BC reduz à metade previsão do PIB de 2027, mas inflação trava corte de juros",
+    "titulo_original": "BC reduz à metade previsão do PIB de 2027, mas inflação trava corte de juros",
+    "fonte": "InvestNews",
+    "publicado": "17/12 15:54",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A revisão para baixo do PIB e a persistência da inflação indicam um cenário de desaceleração econômica com pressões inflacionárias. Se a inflação continuar a surpreender para cima, o Banco Central poderá adiar cortes de juros, o que pode aprofundar a desaceleração; se a inflação ceder, a possibilidade de corte de juros se torna mais concreta.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797539467.9950197,
+    "titulo": "Parcela de petróleo da União no pré-sal bate recorde em outubro, diz PPSA",
+    "titulo_original": "Parcela de petróleo da União no pré-sal bate recorde em outubro, diz PPSA",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 16:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O recorde na parcela de petróleo do pré-sal para a União pode indicar um aumento na arrecadação fiscal proveniente do setor de óleo e gás. Se essa tendência se mantiver, pode haver um impacto positivo nas contas públicas; contudo, a notícia não detalha como essa receita será utilizada ou se haverá impacto direto em outras áreas fiscais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797539474.0211134,
+    "titulo": "Galípolo critica debate econômico 'infantil' nas redes e diz que quem aponta problemas vira adversário",
+    "titulo_original": "Galípolo critica debate econômico 'infantil' nas redes e diz que quem aponta problemas vira adversário",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 16:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração de Galípolo reflete uma preocupação com a qualidade do debate público sobre política econômica. Se a percepção de um debate mais construtivo se consolidar, isso poderia, a longo prazo, facilitar a implementação de políticas mais eficazes; caso contrário, a polarização pode continuar a dificultar decisões importantes.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797539480.8529754,
+    "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+    "titulo_original": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 15:03",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A declaração de Galípolo reforça a manutenção da Selic em patamar elevado, o que tende a continuar freando a atividade econômica e a inflação. Se a inflação persistir acima da meta, o Banco Central poderá manter a taxa alta por mais tempo; se houver sinais claros de desaceleração inflacionária e econômica, a pressão por corte de juros pode aumentar.",
+    "is_stocks": false
   }
 ]
