@@ -1138,5 +1138,101 @@
     "origem": "externa",
     "leitura_critica": "A alta em Wall Street, especialmente no setor de tecnologia, pode indicar um aumento do apetite a risco global. Se essa tendência de alta se mantiver e for acompanhada por dados econômicos positivos nos EUA, isso pode se refletir positivamente nos mercados emergentes. No entanto, a notícia foca em ações específicas e não em um movimento macroeconômico amplo.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797525946.8627768,
+    "titulo": "Líder do PT quer taxar altas rendas para compensar aumento do teto do Simples",
+    "titulo_original": "Líder do PT quer taxar altas rendas para compensar aumento do teto do Simples",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 12:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A proposta de taxar altas rendas para compensar a mudança no Simples Nacional representa uma potencial alteração na política fiscal. Se a proposta for aprovada como apresentada, o impacto na arrecadação será direto; se houver alterações no texto que aumentem as despesas, o resultado fiscal pode ser mais pressionado do que o previsto.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797525954.246352,
+    "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
+    "titulo_original": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 12:25",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração do Ministro da Fazenda aponta para o impacto fiscal dos subsídios a combustíveis. Se a política de subsídios for alterada, o resultado primário do governo pode melhorar significativamente; caso contrário, o déficit projetado deve se concretizar, impactando as contas públicas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797525961.6872046,
+    "titulo": "AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027",
+    "titulo_original": "AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027 - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "17/12 10:42",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção da AZ Quest sobre a retomada dos cortes da Selic para o segundo trimestre de 2027 sugere um cenário de juros mais altos por um período prolongado. Se o Banco Central sinalizar uma postura mais dura em relação à inflação, essa projeção pode se confirmar; se houver dados que indiquem uma desaceleração inflacionária mais rápida, os cortes podem antecipar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797525969.053268,
+    "titulo": "Pablo Hernandez de Cos, do BIS, é confirmado como novo presidente do BCE",
+    "titulo_original": "Pablo Hernandez de Cos, do BIS, é confirmado como novo presidente do BCE",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 10:38",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A nomeação de Pablo Hernandez de Cos para a presidência do BCE indica uma provável manutenção da política monetária atual. Se suas primeiras declarações ou decisões indicarem uma mudança de rumo em relação à inflação ou crescimento, isso pode impactar as expectativas de juros globais; caso contrário, a continuidade tende a sustentar o cenário atual.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797525977.7019105,
+    "titulo": "Ibovespa avança em sessão positiva para ativos brasileiros",
+    "titulo_original": "Ibovespa avança em sessão positiva para ativos brasileiros",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 11:03",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta do Ibovespa, influenciada pela queda dos juros futuros, sugere um cenário de maior liquidez ou expectativa de política monetária mais branda. Se a coletiva do presidente do Banco Central confirmar um tom mais cauteloso, a alta pode ser contida; se houver sinalização de continuidade dos cortes, o otimismo pode se sustentar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797525977.703709,
+    "titulo": "Cosan (CSAN3): venda de fatia da Rumo por R$ 3,4 bilhões não resolve pressão sobre caixa, alerta Fitch",
+    "titulo_original": "Cosan (CSAN3): venda de fatia da Rumo por R$ 3,4 bilhões não resolve pressão sobre caixa, alerta Fitch",
+    "fonte": "Money Times",
+    "publicado": "17/12 12:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A análise da Fitch sobre a situação financeira da Cosan, apesar de envolver uma transação de grande valor, foca na saúde de uma empresa específica. Se a pressão sobre o caixa da Cosan se intensificar e impactar o setor ou a economia de forma mais ampla, a relevância poderia aumentar, mas a notícia em si se restringe à empresa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797525977.7053826,
+    "titulo": "Vendas de casas pendentes nos EUA em novembro -0,6% vs -0,1% esperado",
+    "titulo_original": "US November pending home sales -0.6% vs -0.1% expected",
+    "fonte": "ForexLive",
+    "publicado": "17/12 12:01",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O dado de vendas de casas pendentes abaixo do esperado nos EUA pode indicar um arrefecimento na atividade imobiliária, o que, se persistir, pode influenciar decisões futuras do Federal Reserve sobre juros. Se a inflação de consumo for contida e os investimentos em títulos aumentarem, as taxas de hipoteca podem cair, revertendo parte dessa tendência.",
+    "is_stocks": true
   }
 ]
