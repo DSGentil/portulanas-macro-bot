@@ -1,132 +1,5 @@
 [
   {
-    "_timestamp": 1797420653.3095572,
-    "titulo": "China reformula política econômica diante da crise imobiliária e do consumo fraco",
-    "titulo_original": "China reformula política econômica diante da crise imobiliária e do consumo fraco",
-    "fonte": "Folha Mercado",
-    "publicado": "16/12 04:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A reformulação da política econômica chinesa, com foco em reforma tributária e estímulo ao consumo, pode ter implicações globais para a demanda por commodities e para o crescimento econômico mundial. Se essas medidas não surtirem o efeito esperado, a desaceleração chinesa pode se aprofundar, impactando mercados de risco e cadeias de suprimentos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797420659.1603968,
-    "titulo": "Economia francesa tropeça ainda mais em dezembro com deterioração da atividade de serviços - dados PMI",
-    "titulo_original": "French economy stumbles further in December as services activity deteriorates - PMI data",
-    "fonte": "ForexLive",
-    "publicado": "16/12 05:15",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A deterioração da atividade econômica na França, especialmente no setor de serviços, pode gerar preocupações sobre o crescimento da zona do euro e influenciar as decisões futuras do Banco Central Europeu (BCE). Se os dados de inflação da zona do euro também vierem fracos, isso pode reforçar a pressão por uma postura mais branda do BCE no futuro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797420665.0995624,
-    "titulo": "Quais são os principais eventos para hoje?",
-    "titulo_original": "What are the main events for today?",
-    "fonte": "ForexLive",
-    "publicado": "16/12 04:35",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A divulgação de dados de atividade econômica na Europa e nos EUA pode influenciar as expectativas sobre a trajetória futura das taxas de juros por parte do BCE, BoE e Fed. Se os dados vierem consistentemente fracos, isso pode reforçar a narrativa de um ciclo de aperto monetário mais curto ou até mesmo de cortes de juros no futuro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797420673.3002117,
-    "titulo": "Inflação do Reino Unido vem um pouco mais branda em novembro, mas o BOE provavelmente não mudará de rumo",
-    "titulo_original": "UK inflation comes in a touch softer in November but the BOE is unlikely to budge",
-    "fonte": "ForexLive",
-    "publicado": "16/12 04:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A inflação do Reino Unido vindo ligeiramente abaixo do esperado, embora ainda em patamar elevado, pode reforçar a expectativa de que o Banco da Inglaterra (BoE) mantenha sua postura atual, sem pressa para cortes de juros. Se os dados de atividade econômica também mostrarem desaceleração, isso poderia aumentar a pressão por uma flexibilização futura.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797420680.6872458,
-    "titulo": "Agenda de empresas: Americanas fecha acordo sobre passivo tributário; JBS aprova novo CEO",
-    "titulo_original": "Agenda de empresas: Americanas fecha acordo sobre passivo tributário; JBS aprova novo CEO",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 08:13",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O acordo da Americanas com a Receita Federal para reestruturação de passivo tributário representa uma decisão concreta que impacta a situação fiscal da empresa e a arrecadação. Se outras empresas em situação similar conseguirem acordos semelhantes, isso pode indicar uma política mais flexível de negociação de débitos fiscais, mas o impacto macro depende da escala.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797420680.6887958,
-    "titulo": "Mercados acompanham dados de atividade e montagem de equipe econômica",
-    "titulo_original": "Mercados acompanham dados de atividade e montagem de equipe econômica",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 08:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "O acompanhamento de dados de atividade econômica e a formação de equipe econômica são fatores que podem influenciar as expectativas futuras de política monetária e fiscal. Se os dados de atividade apresentarem desaceleração acentuada, isso pode pressionar o Banco Central a considerar medidas de estímulo, enquanto a composição da equipe econômica pode sinalizar a direção das políticas fiscais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797420680.6906006,
-    "titulo": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA",
-    "titulo_original": "Mesmo com Selic parada, Bolsa pode subir em 2027 se juros longos caírem, diz Itaú BBA - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 06:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva de alta da Bolsa atrelada à queda dos juros de longo prazo, mesmo com a Selic parada, sugere que o mercado precifica um cenário futuro de flexibilização monetária. Se a inflação continuar sob controle e o cenário fiscal se mostrar sustentável, a queda dos juros longos se tornaria mais provável, impulsionando a renda variável.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797420680.6920326,
-    "titulo": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quarta - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "16/12 07:58",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia, ao acompanhar os movimentos da Bolsa, Dólar e Juros, sugere que esses ativos estão reagindo a fatores macroeconômicos. Se houver uma volatilidade significativa nos juros, isso pode indicar mudanças nas expectativas de política monetária ou no cenário de inflação, impactando a Bolsa e o câmbio.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797420680.6934626,
-    "titulo": "NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro \"refém\" da Selic",
-    "titulo_original": "NTN-B supera volatilidade do Ibovespa, perde espaço nos fundos de pensão e deixa Tesouro \"refém\" da Selic - NeoFeed",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 07:57",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A NTN-B ser \"refém\" da Selic indica que sua atratividade e precificação estão fortemente atreladas à taxa básica de juros. Se a Selic permanecer alta por mais tempo, isso pode continuar a pressionar o custo de rolagem da dívida pública. A perda de espaço em fundos de pensão pode indicar uma busca por ativos com menor risco ou maior liquidez.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797427027.6992655,
     "titulo": "Alckmin sanciona sem vetos PL do ajuste fiscal",
     "titulo_original": "Alckmin sanciona sem vetos PL do ajuste fiscal",
@@ -1233,6 +1106,128 @@
     ],
     "origem": "externa",
     "leitura_critica": "O dado de vendas de casas pendentes abaixo do esperado nos EUA pode indicar um arrefecimento na atividade imobiliária, o que, se persistir, pode influenciar decisões futuras do Federal Reserve sobre juros. Se a inflação de consumo for contida e os investimentos em títulos aumentarem, as taxas de hipoteca podem cair, revertendo parte dessa tendência.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797532251.0885339,
+    "titulo": "Tesouro IPCA+: ajuste pode destravar ganhos de até 30% nos títulos",
+    "titulo_original": "Tesouro IPCA+: ajuste pode destravar ganhos de até 30% nos títulos",
+    "fonte": "Money Times",
+    "publicado": "17/12 13:24",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de ganhos expressivos nos títulos Tesouro IPCA+ está diretamente atrelada a uma futura queda nos juros reais. Se o cenário de queda de juros se concretizar, esses títulos podem se tornar muito atrativos. No entanto, a notícia ressalta que essa valorização é condicional a um cenário específico de política monetária, o que exige acompanhamento das decisões futuras do Banco Central.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797532257.0250902,
+    "titulo": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
+    "titulo_original": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 11:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação do orçamento com superávit pela comissão é um passo importante para a consolidação fiscal. Se o texto for aprovado no plenário sem alterações significativas que comprometam o superávit, isso pode ser visto como um sinal positivo para a gestão das contas públicas. A confirmação do superávit pode influenciar a percepção de risco do país e a trajetória da dívida pública.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797532263.677506,
+    "titulo": "Dólar à vista tem queda firme e real é destaque em meio a ajuste global - Valor Econômico",
+    "titulo_original": "Dólar à vista tem queda firme e real é destaque em meio a ajuste global - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "17/12 09:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A queda firme do dólar e o destaque do real sugerem um movimento de ajuste global que favorece moedas emergentes. Se esse cenário de ajuste global se mantiver, o real pode continuar a se valorizar. A notícia não detalha os fatores específicos do ajuste global, mas a valorização do real pode ser um indicativo de melhora na percepção de risco do Brasil ou de um fluxo de capital mais positivo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797532270.4436302,
+    "titulo": "Irã atingiu pelo menos oito petroleiros em um único dia, dizem fontes",
+    "titulo_original": "Irã atingiu pelo menos oito petroleiros em um único dia, dizem fontes",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 12:08",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Os ataques do Irã a petroleiros no Oriente Médio representam uma escalada significativa de tensões geopolíticas na região. Se esses ataques persistirem ou se intensificarem, podem levar a um aumento nos preços do petróleo e a interrupções nas cadeias de suprimento globais. A notícia não especifica um impacto direto em juros, inflação ou fluxo de capital, mas o risco de alta no petróleo é um fator de atenção.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797532277.6994333,
+    "titulo": "European stocks rally as the ECB hikes and the Bank of England holds",
+    "titulo_original": "European stocks rally as the ECB hikes and the Bank of England holds",
+    "fonte": "ForexLive",
+    "publicado": "17/12 14:14",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A decisão do BCE de aumentar os juros, em linha com as expectativas, e a manutenção da taxa pelo Banco da Inglaterra, que surpreendeu o mercado, criam cenários distintos para as economias europeias. Se a inflação na zona do euro continuar a surpreender para cima, o BCE pode precisar intensificar o aperto monetário, o que tenderia a pressionar o crescimento. Por outro lado, a manutenção da taxa pelo BoE pode indicar que o banco central britânico considera que a inflação já está sob controle ou que os riscos para a atividade econômica são maiores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797532277.7013402,
+    "titulo": "Governo quer tirar passivos ligados ao Master do balanço do BRB para tentar salvar o banco estatal",
+    "titulo_original": "Governo quer tirar passivos ligados ao Master do balanço do BRB para tentar salvar o banco estatal",
+    "fonte": "InvestNews",
+    "publicado": "17/12 13:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A tentativa do governo de remover passivos do BRB ligados ao Banco Master indica uma intervenção para tentar estabilizar a instituição financeira. Se essa medida for bem-sucedida, pode evitar um impacto maior no sistema financeiro brasileiro. Contudo, a necessidade de tal intervenção levanta questões sobre a saúde financeira do BRB e a gestão de seus ativos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797532277.703142,
+    "titulo": "Balanço 2023-2026: Com cerca de R$ 4 bilhões em aportes, siderurgia é o setor que mais atraiu investimentos no Vale do Rio Doce nos últimos anos - Agência Minas",
+    "titulo_original": "Balanço 2023-2026: Com cerca de R$ 4 bilhões em aportes, siderurgia é o setor que mais atraiu investimentos no Vale do Rio Doce nos últimos anos - Agência Minas",
+    "fonte": "Google News Acoes",
+    "publicado": "17/12 14:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O alto volume de investimentos no setor de siderurgia no Vale do Rio Doce sugere um cenário positivo para a indústria local. Se esses investimentos se traduzirem em aumento de produção e geração de empregos, isso pode impulsionar a economia da região. No entanto, a notícia não detalha os fatores que levaram a esse aumento de atração de investimentos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797532277.7049038,
+    "titulo": "Aportes no VGBL acima da isenção praticamente acabaram, diz Bradesco",
+    "titulo_original": "Aportes no VGBL acima da isenção praticamente acabaram, diz Bradesco",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 13:59",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração do Bradesco sobre a redução de aportes em VGBL acima da isenção indica um impacto direto da tributação sobre a previdência privada. Se a reforma tributária proposta realmente reverter essa tendência, pode haver uma retomada nos investimentos nessa modalidade. A notícia aponta para a sensibilidade do mercado de previdência a mudanças regulatórias e fiscais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797532277.7067475,
+    "titulo": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
+    "titulo_original": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
+    "fonte": "InvestNews",
+    "publicado": "17/12 13:46",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O crescimento dos ETFs de renda fixa na B3, impulsionado por uma vantagem fiscal, demonstra a busca por eficiência tributária por parte dos investidores. Se essa vantagem se mantiver, é provável que a atratividade desses produtos continue a crescer. A notícia sugere que mudanças na legislação tributária podem direcionar fluxos de capital dentro do mercado financeiro.",
     "is_stocks": true
   }
 ]
