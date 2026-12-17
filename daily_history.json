@@ -1,101 +1,5 @@
 [
   {
-    "_timestamp": 1797434208.8756304,
-    "titulo": "BC informa vazamento de dados de chaves Pix após uso indevido de sistema do MP do Paraná",
-    "titulo_original": "BC informa vazamento de dados de chaves Pix após uso indevido de sistema do MP do Paraná",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 11:45",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O vazamento de dados cadastrais de chaves Pix, embora não envolva informações sensíveis, levanta preocupações sobre a segurança do sistema. O Banco Central precisará investigar a fundo as causas e implementar medidas adicionais para evitar futuras ocorrências, o que pode gerar custos e impactar a confiança dos usuários.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797434216.4668107,
-    "titulo": "Reino Unido adotará taxa obrigatória de 150 libras para financiar BBC",
-    "titulo_original": "Reino Unido adotará taxa obrigatória de 150 libras para financiar BBC",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 12:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A mudança na forma de financiamento da BBC representa uma decisão regulatória com impacto fiscal para os cidadãos britânicos. Se a nova taxa for considerada muito alta, pode haver pressão popular por revisões futuras, mas a intenção declarada é de garantir a continuidade da emissora.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797434216.467983,
-    "titulo": "Estoques empresariais dos EUA em outubro +0,7% vs +0,7% esperado",
-    "titulo_original": "US October business inventories +0.7% vs +0.7% expected",
-    "fonte": "ForexLive",
-    "publicado": "16/12 12:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A estabilidade nos estoques empresariais sugere um equilíbrio entre produção e demanda no setor produtivo americano. Se os estoques começarem a acumular de forma inesperada, isso pode indicar uma desaceleração futura na atividade econômica.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797434216.4690022,
-    "titulo": "Cenário pós-Copom: FIIs de papel mantêm renda alta, mas crédito exige atenção",
-    "titulo_original": "Cenário pós-Copom: FIIs de papel mantêm renda alta, mas crédito exige atenção - Bora Investir",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 11:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A manutenção da renda alta em FIIs de papel após o Copom sugere que esses ativos podem continuar atraentes em um cenário de juros elevados. No entanto, a atenção ao crédito indica que a inadimplência pode se tornar um fator de risco, especialmente se a economia desacelerar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797434216.4700084,
-    "titulo": "ETFs de renda fixa mais que dobram de tamanho na B3 e somam R$ 76,3 bilhões",
-    "titulo_original": "ETFs de renda fixa mais que dobram de tamanho na B3 e somam R$ 76,3 bilhões - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "16/12 11:48",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O crescimento expressivo dos ETFs de renda fixa na B3 reflete o interesse dos investidores em produtos de menor risco em um ambiente de juros elevados. Se as taxas de juros começarem a cair, a atratividade desses ETFs pode diminuir, levando a uma migração para outras classes de ativos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797434216.4709918,
-    "titulo": "Bolsas de NY ensaiam recuperação com melhora no setor de tecnologia",
-    "titulo_original": "Bolsas de NY ensaiam recuperação com melhora no setor de tecnologia",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 11:52",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A recuperação das bolsas de Nova York, liderada pelo setor de tecnologia, sugere um otimismo pontual no mercado. No entanto, a volatilidade recente indica que a tendência pode ser de curta duração; se os resultados das empresas de tecnologia não confirmarem as expectativas, o mercado pode reverter os ganhos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797434216.4719822,
-    "titulo": "Investidores estrangeiros retiram R$ 1,9 bilhão da bolsa em 14 de dezembro",
-    "titulo_original": "Investidores estrangeiros retiram R$ 1,9 bilhão da bolsa em 14 de dezembro",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 11:33",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A continuidade da retirada de capital estrangeiro da bolsa brasileira, com um déficit de R$ 14,6 bilhões em dezembro, pode indicar uma percepção de risco elevada ou a busca por melhores oportunidades em outros mercados. Se essa tendência persistir, pode pressionar o Ibovespa e o câmbio.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797439546.386349,
     "titulo": "Tesouro Direto: taxas sobem e títulos longos têm maiores altas",
     "titulo_original": "Tesouro Direto: taxas sobem e títulos longos têm maiores altas",
@@ -1207,5 +1111,147 @@
     "origem": "ambas",
     "leitura_critica": "A declaração de Galípolo reforça a manutenção da Selic em patamar elevado, o que tende a continuar freando a atividade econômica e a inflação. Se a inflação persistir acima da meta, o Banco Central poderá manter a taxa alta por mais tempo; se houver sinais claros de desaceleração inflacionária e econômica, a pressão por corte de juros pode aumentar.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1797544845.5068574,
+    "titulo": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
+    "titulo_original": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 18:11",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A manutenção do aumento do teto do Simples Nacional, mesmo com alertas de impacto fiscal, sugere uma pressão por maior arrecadação ou um cenário de expansão para pequenas empresas. Se o impacto fiscal estimado pelo Ministério da Fazenda se concretizar, isso pode exigir medidas compensatórias ou ajustes futuros na política fiscal.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797544850.6150858,
+    "titulo": "Google critica 'pressa' do Congresso em votações sobre IA e big techs",
+    "titulo_original": "Google critica 'pressa' do Congresso em votações sobre IA e big techs",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 17:45",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A crítica do Google ao ritmo das votações no Congresso sobre tecnologia e IA sinaliza preocupação com o ambiente regulatório e fiscal para o setor. Se as decisões tomadas pelo Congresso forem mais restritivas do que o esperado, isso pode afetar o fluxo de investimento estrangeiro em tecnologia no Brasil; se as medidas forem mais brandas, pode haver um alívio para o setor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797544855.6937616,
+    "titulo": "Juros futuros têm queda forte com melhor sentimento por risco no Brasil e no exterior",
+    "titulo_original": "Juros futuros têm queda forte com melhor sentimento por risco no Brasil e no exterior",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 17:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A forte queda nos juros futuros, associada a um melhor sentimento de risco global e a projeções de menor atividade econômica, sugere uma expectativa de política monetária mais branda no futuro. Se o cenário de apetite por risco se mantiver, isso pode sustentar a queda dos juros; uma reversão desse sentimento pode pressionar a curva a termo para cima.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797544860.8221097,
+    "titulo": "Ouro sobe 2,63% com enfraquecimento do dólar, mas juros limitam ganhos - CNN Brasil",
+    "titulo_original": "Ouro sobe 2,63% com enfraquecimento do dólar, mas juros limitam ganhos - CNN Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "17/12 17:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O enfraquecimento do dólar favoreceu a alta do ouro, indicando uma busca por ativos de refúgio em detrimento da moeda americana. Se os juros globais permanecerem em patamares elevados, isso pode continuar a limitar o potencial de valorização do ouro, mesmo com um dólar mais fraco.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797544867.637178,
+    "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
+    "titulo_original": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
+    "fonte": "Money Times",
+    "publicado": "17/12 18:34",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A alta do Ibovespa acompanhando Wall Street indica uma influência positiva do cenário externo no mercado brasileiro. Se o apetite por risco global se mantiver, isso pode sustentar o fluxo de capital para a bolsa brasileira; caso contrário, uma reversão desse sentimento pode pressionar o índice.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797544867.638818,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1% - InfoMoney",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1% - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "17/12 16:12",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A alta do Ibovespa, com destaque para ações de commodities e influenciada pelo exterior, sugere um cenário de maior apetite por risco. Se o fluxo de capital estrangeiro continuar a entrar no Brasil, isso pode sustentar a valorização da bolsa; uma reversão desse fluxo pode pressionar o índice.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797544867.6403828,
+    "titulo": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
+    "titulo_original": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 18:21",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A recuperação do Ibovespa, em um dia de liquidez reduzida, reflete um sentimento positivo no mercado global de risco e o desempenho de commodities. Se o apetite por risco externo se mantiver, isso pode sustentar a valorização da bolsa brasileira; uma reversão desse cenário pode levar a uma correção.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797544867.6419353,
+    "titulo": "Mercado agora | Europa recupera perdas recentes e sobe; Ibovespa avança - InvesTalk",
+    "titulo_original": "Mercado agora | Europa recupera perdas recentes e sobe; Ibovespa avança - InvesTalk",
+    "fonte": "Google News Acoes",
+    "publicado": "17/12 14:37",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A recuperação dos mercados europeus, refletindo um sentimento de melhora no apetite por risco, pode indicar um fluxo de capital mais positivo para mercados emergentes como o Brasil. Se essa tendência de recuperação se consolidar, pode sustentar o avanço do Ibovespa; uma reversão pode trazer volatilidade.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797544867.6434586,
+    "titulo": "Bolsas de NY saltam com disparada em ‘techs’ em dia de liquidez baixa",
+    "titulo_original": "Bolsas de NY saltam com disparada em ‘techs’ em dia de liquidez baixa",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 18:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A forte alta das bolsas de Nova York, especialmente no setor de tecnologia, indica uma melhora no sentimento de risco e pode atrair fluxo de capital para mercados globais. Se essa recuperação se sustentar, pode ter um efeito positivo em mercados emergentes; uma reversão pode gerar volatilidade.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797544867.644984,
+    "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67 - Bora Investir",
+    "titulo_original": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67 - Bora Investir",
+    "fonte": "Google News Acoes",
+    "publicado": "17/12 18:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A valorização do Ibovespa, atrelada ao desempenho de ações de petróleo e à queda do dólar, sugere um cenário de maior apetite por risco e influência de commodities. Se o fluxo de capital estrangeiro continuar a entrar no Brasil, isso pode sustentar a valorização da bolsa; uma reversão desse fluxo pode pressionar o índice.",
+    "is_stocks": true
   }
 ]
