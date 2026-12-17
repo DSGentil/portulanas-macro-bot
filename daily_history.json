@@ -1060,5 +1060,83 @@
     "origem": null,
     "leitura_critica": "A volatilidade no preço do petróleo pode impactar diretamente os resultados da Petrobras e, por extensão, o desempenho do setor de energia na bolsa. Se o petróleo continuar em trajetória de queda, isso pode pressionar as receitas da companhia; um cenário de recuperação, por outro lado, tenderia a impulsionar suas ações.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797520552.8446522,
+    "titulo": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
+    "titulo_original": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 11:21",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A percepção de risco de contração econômica, mesmo que minoritária, pode influenciar a postura futura do Copom em suas decisões de política monetária. Se as próximas divulgações de atividade vierem abaixo do esperado, a probabilidade de cenários mais pessimistas pode aumentar, reforçando a cautela.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797520560.2984996,
+    "titulo": "Bolsa abriu em alta e dólar, com queda expressiva logo nos primeiros negócios",
+    "titulo_original": "Bolsa abriu em alta e dólar, com queda expressiva logo nos primeiros negócios - Monitor Mercantil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "17/12 11:48",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A abertura em alta da bolsa e a queda do dólar sugerem um cenário de maior apetite a risco no mercado doméstico. Se essa tendência se sustentar ao longo do dia, pode indicar um fluxo de capital mais positivo para ativos brasileiros. Contudo, a notícia é genérica e não detalha os motivos por trás desses movimentos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797520567.7543278,
+    "titulo": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros",
+    "titulo_original": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "17/12 11:34",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia indica que o mercado está analisando a influência das falas de diretores do Banco Central e das decisões do Copom sobre os juros futuros. Se as declarações de Galípolo apresentarem um viés diferente do que se espera do Copom, isso pode gerar volatilidade nos juros futuros. A clareza sobre a direção da política monetária será crucial.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797520573.9040756,
+    "titulo": "Chuva passa de 800 mm em cidades que concentram 41% da soja de MS",
+    "titulo_original": "Chuva passa de 800 mm em cidades que concentram 41% da soja de MS - A Crítica de Campo Grande",
+    "fonte": "Google News Commodities",
+    "publicado": "17/12 09:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O volume de chuvas pode impactar a produção agrícola, especificamente a safra de soja no Mato Grosso do Sul. Se o excesso de chuva prejudicar a colheita ou a qualidade do grão, isso pode afetar os preços das commodities agrícolas e, consequentemente, a balança comercial brasileira. A extensão do dano à safra será o fator determinante.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797520584.0888908,
+    "titulo": "Senado aprova projeto que permite adiar cobrança de IBS e CBS sobre produtos agropecuários",
+    "titulo_original": "Senado aprova projeto que permite adiar cobrança de IBS e CBS sobre produtos agropecuários",
+    "fonte": "Money Times",
+    "publicado": "17/12 11:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação do adiamento da cobrança de IBS e CBS para produtos agropecuários representa uma decisão fiscal que pode impactar o fluxo de caixa das empresas do setor e a arrecadação governamental. Se esse adiamento for significativo, pode aliviar a carga tributária sobre o setor no curto prazo, mas a postergação da arrecadação pode ter implicações fiscais futuras.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797520584.090789,
+    "titulo": "Wall Street sobe pelo 2ª dia consecutivo com Nvidia (NVDA) em foco; Nasdaq tem alta de quase 3%",
+    "titulo_original": "Wall Street sobe pelo 2ª dia consecutivo com Nvidia (NVDA) em foco; Nasdaq tem alta de quase 3%",
+    "fonte": "Money Times",
+    "publicado": "17/12 11:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A alta em Wall Street, especialmente no setor de tecnologia, pode indicar um aumento do apetite a risco global. Se essa tendência de alta se mantiver e for acompanhada por dados econômicos positivos nos EUA, isso pode se refletir positivamente nos mercados emergentes. No entanto, a notícia foca em ações específicas e não em um movimento macroeconômico amplo.",
+    "is_stocks": true
   }
 ]
