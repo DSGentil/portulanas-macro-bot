@@ -1,394 +1,5 @@
 [
   {
-    "_timestamp": 1797359457.94618,
-    "titulo": "Ruas afirma que vai implementar teto de gastos no Rio a partir de 2027",
-    "titulo_original": "Ruas afirma que vai implementar teto de gastos no Rio a partir de 2027",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 14:56",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proposta de teto de gastos no Rio de Janeiro, a partir de 2027, visa controlar o déficit fiscal do estado. Se implementado, pode trazer mais disciplina às contas públicas estaduais; caso contrário, a persistência do déficit pode gerar pressões fiscais adicionais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797359466.2548847,
-    "titulo": "Medidas elevam superávit a R$ 86 bi em 2027, acima do centro da meta, diz Moretti",
-    "titulo_original": "Medidas elevam superávit a R$ 86 bi em 2027, acima do centro da meta, diz Moretti",
-    "fonte": "Folha Mercado",
-    "publicado": "15/12 14:17",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de superávit primário acima da meta para 2027 sugere um cenário fiscal mais positivo para o Brasil. Se as medidas de ajuste forem efetivamente implementadas e alcançarem os resultados esperados, isso pode contribuir para a redução da dívida pública; caso contrário, a meta pode não ser atingida.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797359480.0843277,
-    "titulo": "Governo avalia adiar mudanças em crédito imobiliário após pedido do setor, diz ministro",
-    "titulo_original": "Governo avalia adiar mudanças em crédito imobiliário após pedido do setor, diz ministro",
-    "fonte": "Folha Mercado",
-    "publicado": "15/12 14:45",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O adiamento das mudanças no crédito imobiliário pode sinalizar uma tentativa do governo de evitar choques no setor antes de 2027. Se a decisão for confirmada, o mercado imobiliário pode manter suas condições atuais por mais tempo; caso contrário, as novas regras podem gerar ajustes no setor.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797359488.6197364,
-    "titulo": "Fundos de crédito problemático veem oportunidade histórica",
-    "titulo_original": "Fundos de crédito problemático veem oportunidade histórica",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 15:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O aumento dos spreads de títulos de dívida corporativa de alto risco sugere um cenário de maior aversão ao risco por parte dos investidores e potenciais dificuldades para empresas com endividamento elevado. Se essa tendência se agravar, pode haver um aumento na inadimplência e um impacto negativo no setor corporativo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797359498.585652,
-    "titulo": "Estrangeiros retiram R$ 2,3 bilhões da B3 na maior saída diária desde outubro - Valor Econômico",
-    "titulo_original": "Estrangeiros retiram R$ 2,3 bilhões da B3 na maior saída diária desde outubro - Valor Econômico",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 12:12",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A saída de capital estrangeiro da bolsa brasileira pode indicar uma percepção de risco elevada ou a busca por melhores oportunidades em outros mercados. Se essa tendência de saída se mantiver, pode pressionar o Ibovespa para baixo; caso contrário, uma reversão no fluxo pode impulsionar o índice.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797359498.587072,
-    "titulo": "Executivo chinês acusado pelos EUA de desviar chips da Nvidia renuncia à presidência da Jiangsu Lettall",
-    "titulo_original": "Executivo chinês acusado pelos EUA de desviar chips da Nvidia renuncia à presidência da Jiangsu Lettall",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 14:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O caso de desvio de chips da Nvidia e a renúncia do executivo chinês indicam tensões comerciais e tecnológicas entre EUA e China. Se as restrições à exportação de chips se intensificarem, isso pode afetar a cadeia de suprimentos global e empresas de tecnologia.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797366647.1060843,
-    "titulo": "Dólar fecha quase estável após superar R$ 5,80; Bolsa recua",
-    "titulo_original": "Dólar fecha quase estável após superar R$ 5,80; Bolsa recua - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "15/12 17:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A estabilidade do dólar após superar R$ 5,80 pode indicar um alívio temporário na pressão de alta da moeda, mas a queda da bolsa sugere persistência da aversão ao risco. Se o cenário fiscal brasileiro continuar sob pressão, o dólar pode voltar a testar níveis mais altos, impactando negativamente a bolsa.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797366652.455316,
-    "titulo": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel",
-    "titulo_original": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel - Migalhas",
-    "fonte": "Google News Commodities",
-    "publicado": "15/12 17:21",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão do STJ sobre a alíquota zero de PIS/Cofins para óleo de soja usado em biodiesel representa uma decisão fiscal com impacto direto no setor. Se essa decisão for amplamente aplicada, pode reduzir custos de produção para o setor de biocombustíveis, potencialmente afetando os preços de energia e a inflação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797366657.756784,
-    "titulo": "Exportações agrícolas do Brasil atingem US$ 15,4 bi e batem recorde em novembro",
-    "titulo_original": "Exportações agrícolas do Brasil atingem US$ 15,4 bi e batem recorde em novembro",
-    "fonte": "Folha Mercado",
-    "publicado": "15/12 14:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O recorde nas exportações agrícolas brasileiras em novembro, impulsionado por commodities chave, é um indicador positivo para a balança comercial. Se a demanda global por esses produtos se mantiver forte, isso pode sustentar o fluxo de capital para o país e contribuir para o crescimento do PIB.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797366664.1248174,
-    "titulo": "Shell prepara pedido de incentivos de Milei para explorar petróleo na Argentina",
-    "titulo_original": "Shell prepara pedido de incentivos de Milei para explorar petróleo na Argentina",
-    "fonte": "InvestNews",
-    "publicado": "15/12 17:06",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A busca da Shell por incentivos na Argentina pode indicar um movimento de atração de investimentos estrangeiros para o setor de energia do país. Se as políticas de Milei forem eficazes em atrair capital, isso pode impulsionar a produção de petróleo na região, com potenciais reflexos no mercado global de commodities.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797366671.028921,
-    "titulo": "Em sessão volátil, Ibovespa ronda estabilidade e dólar volta a subir; juros têm leve recuo",
-    "titulo_original": "Em sessão volátil, Ibovespa ronda estabilidade e dólar volta a subir; juros têm leve recuo",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 17:18",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A volatilidade observada no mercado brasileiro reflete a cautela com o cenário fiscal e a saída de investidores estrangeiros. Se os dados de inflação globais continuarem acima do esperado, isso pode pressionar o Banco Central a manter uma postura mais restritiva, limitando o espaço para cortes de juros.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797366671.0308418,
-    "titulo": "Ações para 2027: Santander escala 7 papéis na bolsa brasileira, mas mantém pé atrás com Brasil",
-    "titulo_original": "Ações para 2027: Santander escala 7 papéis na bolsa brasileira, mas mantém pé atrás com Brasil",
-    "fonte": "Money Times",
-    "publicado": "15/12 17:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A seleção de ações pelo Santander sugere que o banco vê oportunidades em empresas resilientes, mesmo diante de incertezas na economia brasileira. Se o cenário macroeconômico doméstico apresentar melhora consistente, o apetite por ações mais cíclicas pode aumentar, alterando o foco das recomendações.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797366671.0326338,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa oscila após ata do BC e com dados de inflação - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 14:44",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A oscilação do Ibovespa reflete a reação do mercado à ata do Banco Central e aos dados de inflação, que são cruciais para a definição da política monetária. Se a ata sinalizar um tom mais cauteloso em relação à inflação, isso pode adiar expectativas de cortes de juros, pressionando a bolsa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797366671.0343118,
-    "titulo": "O que impede a Bolsa de decolar? Citi aponta o vilão por trás do desconto do Ibovespa",
-    "titulo_original": "O que impede a Bolsa de decolar? Citi aponta o vilão por trás do desconto do Ibovespa",
-    "fonte": "Money Times",
-    "publicado": "15/12 15:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A visão do Citi de que a Bolsa brasileira está descontada, mas com projeção modesta de valorização, sugere que incertezas macroeconômicas continuam a limitar o potencial de alta. Se o cenário fiscal e de juros domésticos se mostrar mais favorável, a recomendação do Citi pode se tornar mais otimista.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797366671.0359893,
-    "titulo": "Após sobretaxar o aço chinês, governo investiga importações da Coreia do Sul",
-    "titulo_original": "Após sobretaxar o aço chinês, governo investiga importações da Coreia do Sul",
-    "fonte": "InvestNews",
-    "publicado": "15/12 11:33",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A investigação sobre importações de aço da Coreia do Sul, após sobretaxação do produto chinês, indica uma ação regulatória do governo para proteger a indústria nacional. Se a investigação confirmar práticas de dumping, o governo pode impor novas tarifas, impactando o comércio internacional e a inflação de bens específicos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797366671.0376825,
-    "titulo": "Gringos reduzem apetite por bancos brasileiros, mas Itaú e BTG seguem no radar; confira as preferidas",
-    "titulo_original": "Gringos reduzem apetite por bancos brasileiros, mas Itaú e BTG seguem no radar; confira as preferidas",
-    "fonte": "Money Times",
-    "publicado": "15/12 15:42",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A redução do apetite de investidores estrangeiros por bancos brasileiros, com migração para outros mercados latino-americanos, sinaliza uma aversão ao risco no Brasil. Se as incertezas macroeconômicas persistirem, o fluxo de capital para o país pode continuar restrito, impactando a liquidez e o valuation de ativos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797372052.9729114,
-    "titulo": "Americanas fecha acordo com Fisco e pagará R$ 1,2 bilhão de passivo tributário, 16% do total",
-    "titulo_original": "Americanas fecha acordo com Fisco e pagará R$ 1,2 bilhão de passivo tributário, 16% do total",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 18:52",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Este acordo representa uma redução significativa do passivo tributário da Americanas, o que pode aliviar a pressão financeira da empresa. Se a empresa conseguir cumprir os prazos de pagamento e gerar caixa suficiente, isso pode ser um passo importante para sua recuperação; caso contrário, o impacto de longo prazo pode ser limitado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797372058.9583735,
-    "titulo": "‘Se você não tem R$ 3 milhões para investir em cibersegurança, é melhor sair do mercado’, diz presidente da Febraban",
-    "titulo_original": "‘Se você não tem R$ 3 milhões para investir em cibersegurança, é melhor sair do mercado’, diz presidente da Febraban",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 17:39",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A declaração do presidente da Febraban sinaliza um aumento significativo nos custos e na complexidade da cibersegurança para o setor financeiro. Se as instituições não conseguirem acompanhar o ritmo de investimento necessário, isso pode levar a uma consolidação do mercado, com as menores saindo ou sendo adquiridas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797372064.9302125,
-    "titulo": "Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa",
-    "titulo_original": "Juros futuros recuam com melhora externa e ata do Copom, em dia de liquidez baixa",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 18:10",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A queda nos juros futuros, impulsionada pela ata do Copom e pela melhora externa, indica uma expectativa de continuidade do ciclo de afrouxamento monetário. Se o Banco Central mantiver o tom sinalizado na ata, isso pode sustentar a trajetória de queda das taxas; contudo, qualquer alteração na comunicação futura pode gerar volatilidade.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797372070.9950178,
-    "titulo": "Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries - InfoMoney",
-    "titulo_original": "Taxas dos DIs caem em dia de ata do Copom e recuo dos rendimentos dos Treasuries - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "15/12 17:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A queda nas taxas dos DIs, em linha com a ata do Copom e o movimento externo, sugere uma consolidação da expectativa de juros mais baixos no Brasil. Se o Banco Central mantiver a comunicação atual, as taxas podem continuar a ceder; no entanto, dados de inflação futuros podem alterar essa trajetória.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797372077.7592847,
-    "titulo": "Dow Jones apaga ganhos do ano com perda de fôlego em ‘techs’ e recuo de financeiras",
-    "titulo_original": "Dow Jones apaga ganhos do ano com perda de fôlego em ‘techs’ e recuo de financeiras",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 18:25",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A perda de fôlego nos mercados americanos, com o Dow Jones apagando os ganhos do ano, sugere um aumento da aversão ao risco entre os investidores. Se essa tendência de queda se mantiver, pode haver um reflexo nos mercados globais, incluindo o brasileiro, com maior volatilidade e busca por ativos de menor risco.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797372077.7610404,
-    "titulo": "Campo de Búzios supera a marca de 1 milhão e 300 mil barris/dia - Agência Petrobras de Notícias",
-    "titulo_original": "Campo de Búzios supera a marca de 1 milhão e 300 mil barris/dia - Agência Petrobras de Notícias",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 16:58",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A superação da marca de produção no Campo de Búzios é um indicador positivo para a Petrobras e para a produção de petróleo do Brasil. Se a produção se mantiver nesse patamar elevado, pode impactar positivamente os resultados da empresa e a balança comercial do país.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797377442.6476521,
-    "titulo": "Programa de exportação de calçados movimentou R$ 936,7 milhões em 2026",
-    "titulo_original": "Programa de exportação de calçados movimentou R$ 936,7 milhões em 2026",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 19:08",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O programa Brazilian Footwear demonstrou resiliência ao alcançar um alto retorno sobre o investimento em um cenário internacional desafiador para o setor de calçados. Se as estratégias de diversificação de mercado continuarem eficazes, o setor pode mitigar os impactos negativos de barreiras comerciais e crises em mercados tradicionais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797377447.6986105,
-    "titulo": "Trump rejeita regras globais para IA no G20, enquanto Xi e europeus pedem cooperação",
-    "titulo_original": "Trump rejeita regras globais para IA no G20, enquanto Xi e europeus pedem cooperação",
-    "fonte": "Folha Mercado",
-    "publicado": "15/12 20:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A divergência entre Trump e outros líderes globais sobre a regulamentação da IA no G20 pode atrasar a criação de um consenso internacional sobre o tema. Se os EUA mantiverem essa postura, a ausência de regras globais unificadas pode gerar incertezas para o desenvolvimento e a adoção da tecnologia em escala mundial.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797377452.8408415,
-    "titulo": "Trump aos líderes do G20: 'Não gosto de alguns de vocês'",
-    "titulo_original": "Trump aos líderes do G20: 'Não gosto de alguns de vocês' - BBC",
-    "fonte": "Google News Geopolitica",
-    "publicado": "15/12 20:03",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A declaração de Trump aos líderes do G20, expressando antipatia por alguns deles, pode indicar tensões nas relações diplomáticas e dificultar a cooperação em temas globais. Se essa postura se mantiver, pode haver um impacto na capacidade de negociação e na coesão de acordos internacionais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797377458.0554314,
-    "titulo": "Trump diz que amizade com Putin é 'positiva' e sugere que ela evitou '3ª guerra mundial'",
-    "titulo_original": "Trump diz que amizade com Putin é 'positiva' e sugere que ela evitou '3ª guerra mundial' - G1",
-    "fonte": "Google News Geopolitica",
-    "publicado": "15/12 19:35",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A declaração de Trump sobre a amizade com Putin e sua suposta influência na prevenção de uma guerra mundial pode ser interpretada como uma tentativa de reforçar sua imagem de negociador. Se essa visão for compartilhada por outros líderes, pode haver um impacto nas dinâmicas geopolíticas e nas relações internacionais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797377464.5641248,
-    "titulo": "Atividade empresarial australiana cai no ritmo mais rápido desde maio de 2020, com PMI flash em 42,4",
-    "titulo_original": "Australian business activity falls at fastest pace since May 2020 as flash PMI hits 42.4",
-    "fonte": "ForexLive",
-    "publicado": "15/12 19:12",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A forte queda na atividade empresarial australiana sugere um cenário de desaceleração econômica que pode levar o Reserve Bank of Australia (RBA) a considerar medidas de estímulo. Se os dados de emprego divulgados na quinta-feira confirmarem a fraqueza apontada pela pesquisa, isso reforçaria a pressão sobre o RBA para suavizar sua postura monetária.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797377464.5662506,
-    "titulo": "Gol identifica acesso não autorizado a dados pessoais de passageiros, como CPF e passaporte",
-    "titulo_original": "Gol identifica acesso não autorizado a dados pessoais de passageiros, como CPF e passaporte",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 20:23",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O incidente de segurança de dados na Gol pode gerar desconfiança entre os passageiros e potencialmente levar a um aumento na procura por outras companhias aéreas. Se a investigação confirmar falhas graves nos sistemas de segurança, a empresa pode enfrentar multas e ações judiciais, impactando sua reputação e custos operacionais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797377464.568071,
-    "titulo": "Parceria entre Edge e Orizon, OneBio emite primeiros certificados de biometano da planta de Paulínia",
-    "titulo_original": "Parceria entre Edge e Orizon, OneBio emite primeiros certificados de biometano da planta de Paulínia",
-    "fonte": "Valor Economico",
-    "publicado": "15/12 19:39",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A emissão dos certificados de biometano pela OneBio demonstra o avanço na regulamentação e comercialização de biocombustíveis no Brasil, conforme estabelecido pela lei do programa Combustível do Futuro. Se a demanda por biometano continuar crescendo e a produção se expandir, isso pode impulsionar investimentos no setor e contribuir para as metas de descarbonização do país.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797377464.5698988,
-    "titulo": "Empresas da B3 perdem R$ 179 bi em valor de mercado em 2026",
-    "titulo_original": "Empresas da B3 perdem R$ 179 bi em valor de mercado em 2026 - Poder360",
-    "fonte": "Google News Acoes",
-    "publicado": "15/12 17:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A perda de R$ 179 bilhões no valor de mercado das empresas da B3 em 2026 indica um desempenho negativo para a bolsa brasileira no período. Se os fatores que levaram a essa desvalorização persistirem, o cenário para o mercado de ações doméstico pode continuar desafiador no curto prazo.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797420653.3095572,
     "titulo": "China reformula política econômica diante da crise imobiliária e do consumo fraco",
     "titulo_original": "China reformula política econômica diante da crise imobiliária e do consumo fraco",
@@ -1226,6 +837,121 @@
     ],
     "origem": "externa",
     "leitura_critica": "A alta do dólar e dos rendimentos nos EUA, em conjunto com a recuperação do Nasdaq, sugere um cenário de maior cautela com ativos de risco, mas com fluxo para ativos considerados mais seguros. A dinâmica entre esses ativos pode indicar o apetite a risco global.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797507057.3688524,
+    "titulo": "BC reduz pela metade projeção de crescimento do PIB em 2027, de 1,4% para 0,7%",
+    "titulo_original": "BC reduz pela metade projeção de crescimento do PIB em 2027, de 1,4% para 0,7%",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 08:23",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A redução na projeção de crescimento do PIB pode indicar uma perspectiva mais pessimista para a atividade econômica brasileira. Se a atividade econômica se mostrar mais fraca do que o projetado, isso pode pressionar o Banco Central a antecipar ou aprofundar cortes de juros no futuro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797507064.483672,
+    "titulo": "IPCA tem chance de 67% de estourar meta de inflação também em 2027, diz BC",
+    "titulo_original": "IPCA tem chance de 67% de estourar meta de inflação também em 2027, diz BC",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 08:23",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta probabilidade de estourar a meta de inflação em 2027 sugere que o Banco Central pode manter uma postura mais restritiva por mais tempo. Se a inflação efetivamente superar as metas, isso pode levar a juros mais altos por um período prolongado, impactando a atividade econômica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797507071.6071138,
+    "titulo": "IGP-M sobe 0,32% na segunda prévia de dezembro, informa FGV",
+    "titulo_original": "IGP-M sobe 0,32% na segunda prévia de dezembro, informa FGV",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 08:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta do IGP-M, especialmente no componente de preços ao consumidor, pode indicar pressões inflacionárias em alguns setores. Se essa tendência se mantiver, pode influenciar a decisão do Banco Central sobre a trajetória da Selic, especialmente se o IPC apresentar aceleração.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797507078.7365623,
+    "titulo": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
+    "titulo_original": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
+    "fonte": "Folha Mercado",
+    "publicado": "17/12 04:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A pressão política sobre o Banco Central, conforme relatado pelo diretor, pode levantar preocupações sobre a independência da instituição e a aplicação de regras de forma equânime. Se essa pressão levar a decisões regulatórias que favoreçam o Banco Master em detrimento de outras instituições, isso pode gerar instabilidade no setor financeiro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797507087.2269735,
+    "titulo": "Manhã no mercado: Relatório do BC e decisões de juros na Europa concentram atenções",
+    "titulo_original": "Manhã no mercado: Relatório do BC e decisões de juros na Europa concentram atenções",
+    "fonte": "Valor Economico",
+    "publicado": "17/12 08:08",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Se as decisões de juros na Europa forem de alta, isso pode reforçar a pressão por juros mais altos no Brasil, adiando o ciclo de cortes. Caso as decisões sejam mais brandas do que o esperado, pode haver um alívio na percepção de risco global, favorecendo a antecipação de cortes de juros no Brasil.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797507087.2285452,
+    "titulo": "Quais são os principais eventos para hoje?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "17/12 04:37",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "As decisões de juros do BoE e BCE são cruciais para o cenário global. Se as decisões forem mais agressivas do que o esperado, isso pode aumentar a aversão ao risco global e impactar o fluxo de capital para mercados emergentes. Se a orientação for mais dovish, pode haver um alívio.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797507087.22999,
+    "titulo": "Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa",
+    "titulo_original": "Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa - Estadão",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "17/12 04:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A correlação entre os juros na Europa e o futuro da Selic no Brasil indica que decisões de política monetária externa podem influenciar as expectativas para os juros domésticos. Se os juros europeus subirem, isso pode pressionar o Banco Central a manter a Selic mais alta por mais tempo, impactando o fluxo de capital.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797507087.2314715,
+    "titulo": "Dólar sobe e fecha a R$ 5,77; Ibovespa avança 0,70%",
+    "titulo_original": "Dólar sobe e fecha a R$ 5,77; Ibovespa avança 0,70% - brasilagro.com.br",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "17/12 04:29",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta do dólar pode indicar uma busca por segurança ou uma saída de capital de ativos brasileiros. O avanço do Ibovespa, apesar da alta do dólar, sugere que outros fatores podem estar impulsionando o mercado de ações, como expectativas de juros ou fluxo de capital estrangeiro específico para bolsa.",
     "is_stocks": true
   }
 ]
