@@ -884,5 +884,34 @@
     "origem": "externa",
     "leitura_critica": "A confirmação de cortes de empregos pela Qualcomm reflete um cenário de desaceleração em um setor tecnológico específico. Se essa tendência se espalhar por outros setores de tecnologia ou impactar a demanda global, pode sinalizar uma desaceleração mais ampla da atividade econômica.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797599750.9284327,
+    "titulo": "Juros futuros se ajustam na estabilidade com exterior e definições do governo no radar",
+    "titulo_original": "Juros futuros se ajustam na estabilidade com exterior e definições do governo no radar",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 09:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A estabilidade dos juros futuros reflete a cautela do mercado diante de fatores externos e a expectativa por definições da política econômica doméstica. Se o novo governo apresentar um plano fiscal mais claro e crível, isso pode pressionar as taxas para baixo; caso contrário, a incerteza pode sustentar juros mais altos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797599762.2644887,
+    "titulo": "Banco Central do Japão eleva juros ao maior nível em 31 anos e sinaliza novas altas em meio a riscos para o iene",
+    "titulo_original": "Banco Central do Japão eleva juros ao maior nível em 31 anos e sinaliza novas altas em meio a riscos para o iene",
+    "fonte": "Money Times",
+    "publicado": "18/12 09:05",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A decisão do Banco do Japão de elevar juros e sinalizar novas altas, em resposta à inflação impulsionada pela desvalorização do iene, pode influenciar o apetite por risco global e o fluxo de capitais. Se outros bancos centrais seguirem um aperto monetário mais agressivo, isso pode levar a um cenário de juros globais mais altos, impactando mercados emergentes.",
+    "is_stocks": false
   }
 ]
