@@ -1,424 +1,5 @@
 [
   {
-    "_timestamp": 1797445868.3320935,
-    "titulo": "Alckmin sanciona aumento de CSLL de bancos e imposto para big techs",
-    "titulo_original": "Alckmin sanciona aumento de CSLL de bancos e imposto para big techs",
-    "fonte": "Folha Mercado",
-    "publicado": "16/12 10:15",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A sanção do aumento da CSLL para bancos e a criação de imposto para big techs representam uma mudança na política tributária brasileira. Se essas medidas forem implementadas, podem afetar a rentabilidade dos setores atingidos e a arrecadação do governo, com potenciais impactos na competitividade das empresas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797445875.6941526,
-    "titulo": "Selic e IPCA no mesmo ETF: como funciona o CDIB11",
-    "titulo_original": "Selic e IPCA no mesmo ETF: como funciona o CDIB11 - Suno - Investimentos Inteligentes",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 14:28",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A existência de um ETF que combina Selic e IPCA sugere uma busca por produtos financeiros que ofereçam proteção contra a inflação e rentabilidade atrelada à taxa básica de juros. Se a volatilidade da inflação se mantiver, fundos como este podem atrair mais investidores em busca de previsibilidade.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797445883.2734408,
-    "titulo": "Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior",
-    "titulo_original": "Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior",
-    "fonte": "ForexLive",
-    "publicado": "16/12 14:18",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O aumento na projeção do PIB para o quarto trimestre de 2026 sugere uma economia americana mais resiliente do que o esperado. Se essa tendência se mantiver, pode indicar que o Federal Reserve terá menos margem para cortes agressivos de juros, mantendo uma postura mais cautelosa.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797445892.0444639,
-    "titulo": "Ataques cibernéticos lideram os riscos de mercado em 2027, segundo pesquisa do Deutsche Bank",
-    "titulo_original": "Ataques cibernéticos lideram os riscos de mercado em 2027, segundo pesquisa do Deutsche Bank",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 15:13",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A percepção de ciberataques como o principal risco de mercado em 2027 sinaliza uma crescente preocupação com a segurança digital no ambiente financeiro global. Se os ataques cibernéticos se intensificarem, podem gerar perdas financeiras significativas e instabilidade nos mercados, exigindo maiores investimentos em cibersegurança.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797445901.4170864,
-    "titulo": "Consórcios arrematam PPPs de esgoto do Ceará após governo do estado relançar projeto",
-    "titulo_original": "Consórcios arrematam PPPs de esgoto do Ceará após governo do estado relançar projeto",
-    "fonte": "Folha Mercado",
-    "publicado": "16/12 15:17",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A conclusão bem-sucedida da licitação das PPPs de esgoto no Ceará demonstra um avanço em projetos de infraestrutura que podem atrair investimentos privados. Se o modelo se mostrar eficaz, pode incentivar a replicação em outros estados, melhorando a saneamento básico e gerando oportunidades de negócio.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797445901.4187722,
-    "titulo": "‘Techs’ impulsionam bolsas em NY e rendimentos dos Treasuries vão para máximas",
-    "titulo_original": "‘Techs’ impulsionam bolsas em NY e rendimentos dos Treasuries vão para máximas",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 15:07",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A alta das ações de tecnologia e o aumento dos rendimentos dos Treasuries nos EUA indicam um cenário de otimismo no setor tech, mas também de maior custo de capital. Se os rendimentos dos Treasuries continuarem a subir, isso pode pressionar as ações de tecnologia, que se beneficiam de juros baixos para expansão.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797453045.7223067,
-    "titulo": "Relator defende combater 'pejotização' como compensação a aumento do limite do Simples Nacional",
-    "titulo_original": "Relator defende combater 'pejotização' como compensação a aumento do limite do Simples Nacional",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 17:04",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proposta de combater a 'pejotização' para compensar a renúncia fiscal do Simples Nacional levanta um debate sobre a arrecadação e o impacto fiscal. Se a medida for aprovada e efetiva, pode gerar receitas significativas para o governo; caso contrário, o governo pode vetar a ampliação dos limites, mantendo a arrecadação atual.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797453050.8935556,
-    "titulo": "ANP aprova regras para certificação de biocombustível para aviação",
-    "titulo_original": "ANP aprova regras para certificação de biocombustível para aviação",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 17:18",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação das regras para o SAF representa um avanço na regulamentação de combustíveis sustentáveis no Brasil. Se a implementação for ágil, pode impulsionar o mercado de biocombustíveis para aviação; caso contrário, a falta de clareza ou burocracia excessiva pode atrasar a adoção.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797453055.9871533,
-    "titulo": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel",
-    "titulo_original": "STJ: Alíquota zero de PIS/Cofins alcança óleo de soja para biodiesel - TAGD Advogados",
-    "fonte": "Google News Commodities",
-    "publicado": "16/12 16:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão do STJ sobre a alíquota zero de PIS/Cofins para óleo de soja para biodiesel pode reduzir custos para produtores do setor. Se a decisão for amplamente aplicada, pode tornar a produção de biodiesel mais competitiva; caso contrário, o impacto será restrito a casos específicos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797453061.1577907,
-    "titulo": "Senado aprova projeto que permite reaproveitar plataformas de petróleo desativadas",
-    "titulo_original": "Senado aprova projeto que permite reaproveitar plataformas de petróleo desativadas - PT no Senado",
-    "fonte": "Google News Commodities",
-    "publicado": "16/12 15:58",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação do projeto que permite o reaproveitamento de plataformas de petróleo desativadas pelo Senado pode gerar novas oportunidades econômicas e ambientais. Se a lei for sancionada e implementada efetivamente, pode impulsionar a economia circular no setor de petróleo e gás; a viabilidade econômica e ambiental das novas aplicações será determinante.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797453067.9720218,
-    "titulo": "Santander avança com OPA de permuta após ‘ok’ da CVM; veja o que muda para investidor",
-    "titulo_original": "Santander avança com OPA de permuta após ‘ok’ da CVM; veja o que muda para investidor",
-    "fonte": "Money Times",
-    "publicado": "16/12 16:18",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação da CVM para a OPA do Santander Espanha é um passo regulatório que facilita a operação. Se a permuta for concluída conforme o planejado, pode haver uma reconfiguração na estrutura acionária do banco no Brasil; o impacto para o investidor dependerá dos termos exatos da troca de ações.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797453067.9736962,
-    "titulo": "CSN vence nova rodada no STF por indenização bilionária em disputa que envolve a Usiminas",
-    "titulo_original": "CSN vence nova rodada no STF por indenização bilionária em disputa que envolve a Usiminas",
-    "fonte": "InvestNews",
-    "publicado": "16/12 16:40",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão do STF em favor da CSN em uma disputa bilionária com a Usiminas pode ter implicações financeiras significativas para as empresas envolvidas. Se a decisão final for mantida, o valor da indenização poderá impactar os resultados da Usiminas; a CSN, por outro lado, pode ter um ganho financeiro substancial.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797453067.975274,
-    "titulo": "CVM pauta 30 processos sancionadores para julgamento na reta final do ano",
-    "titulo_original": "CVM pauta 30 processos sancionadores para julgamento na reta final do ano",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 17:07",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento no número de julgamentos de processos sancionadores pela CVM no final do ano pode indicar uma intensificação da fiscalização. Se os casos em pauta resultarem em multas ou sanções significativas, isso pode afetar a reputação e as finanças das empresas envolvidas; a concentração de julgamentos no final do ano pode ser uma estratégia para cumprir metas.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797453067.9768434,
-    "titulo": "Justiça dá à Braskem mais 180 dias de proteção contra credores",
-    "titulo_original": "Justiça dá à Braskem mais 180 dias de proteção contra credores",
-    "fonte": "Folha Mercado",
-    "publicado": "16/12 15:36",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A extensão do prazo de proteção contra credores para a Braskem indica que o processo de reestruturação ainda está em andamento e que a empresa necessita de mais tempo para apresentar um plano viável. Se o plano de reestruturação for aprovado, isso pode estabilizar a situação financeira da empresa; caso contrário, a incerteza pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797453067.9783905,
-    "titulo": "‘Nova Raízen’ estreia na B3 nesta sexta: o que muda para quem tem ações, debêntures e CRAs",
-    "titulo_original": "‘Nova Raízen’ estreia na B3 nesta sexta: o que muda para quem tem ações, debêntures e CRAs",
-    "fonte": "InvestNews",
-    "publicado": "16/12 16:20",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A estreia da 'Nova Raízen' na B3 e a diluição severa para credores que converteram dívida em ações indicam uma reestruturação corporativa significativa. Para os investidores, a diluição pode reduzir o valor proporcional de suas participações; o desempenho futuro da empresa será crucial para determinar o impacto a longo prazo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797453067.9799943,
-    "titulo": "Após superintendência recomendar condenação, tribunal do Cade aprova acordo com B3 e suspende investigação",
-    "titulo_original": "Após superintendência recomendar condenação, tribunal do Cade aprova acordo com B3 e suspende investigação - Valor Econômico",
-    "fonte": "Google News Acoes",
-    "publicado": "16/12 14:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação de um acordo entre o Cade e a B3, suspendendo uma investigação, sugere uma resolução para uma questão regulatória. Se o acordo for benéfico para a B3, isso pode trazer mais clareza sobre suas operações; a suspensão da investigação indica que a autoridade reguladora considerou a proposta adequada.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797458450.0603178,
-    "titulo": "Aneel aprova redução de 27,7% na tarifa de Itaipu para 2027",
-    "titulo_original": "Aneel aprova redução de 27,7% na tarifa de Itaipu para 2027",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 18:41",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A redução na tarifa de Itaipu pode impactar os custos das distribuidoras de energia nas regiões Sul, Sudeste e Centro-Oeste, potencialmente refletindo em tarifas mais baixas para os consumidores. Se essa redução for repassada integralmente, pode ter um efeito desinflacionário em parte do custo de vida.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797458463.8551447,
-    "titulo": "Dólar fecha estável, a R$ 5,78; Bolsa avança após quatro quedas",
-    "titulo_original": "Dólar fecha estável, a R$ 5,78; Bolsa avança após quatro quedas - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 17:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A estabilidade do dólar e a recuperação da bolsa indicam um possível alívio no sentimento do mercado após um período de volatilidade. Se essa tendência de alta na bolsa se mantiver, pode sinalizar um aumento na confiança dos investidores no cenário doméstico.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797458476.9766126,
-    "titulo": "Dólar Oscila em Margens Estreitas e Data Perto da Estabilidade ante o Real",
-    "titulo_original": "Dólar Oscila em Margens Estreitas e Data Perto da Estabilidade ante o Real - Forbes Brasil",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 18:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A estabilidade do dólar sugere um equilíbrio momentâneo entre oferta e demanda no mercado de câmbio. Se essa estabilidade se mantiver, pode contribuir para um ambiente de menor volatilidade para importadores e exportadores, além de influenciar as expectativas de inflação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797458497.0412836,
-    "titulo": "Boletim Cambial (16/12): Euro e Dólar PTAX",
-    "titulo_original": "Boletim Cambial (16/12): Euro e Dólar PTAX - TradeMap",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "16/12 13:57",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O boletim cambial fornece dados sobre as taxas de câmbio PTAX, que são referências importantes para o mercado financeiro. Acompanhar a evolução dessas taxas é crucial para entender a dinâmica do real frente às principais moedas internacionais e suas implicações para o comércio e investimentos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797458506.2938051,
-    "titulo": "Bradesco (BBDC4) pagará quase R$ 4 bilhões em JCP; veja quem recebe",
-    "titulo_original": "Bradesco (BBDC4) pagará quase R$ 4 bilhões em JCP; veja quem recebe",
-    "fonte": "Money Times",
-    "publicado": "16/12 18:47",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O pagamento de JCP pelo Bradesco representa uma distribuição de lucros aos acionistas, o que pode influenciar o fluxo de caixa de investidores individuais e institucionais. Se outros bancos seguirem o mesmo padrão, isso pode indicar uma tendência de remuneração aos acionistas no setor financeiro.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797458506.2955027,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa avança com exterior, PETR4 e bancos - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "16/12 15:58",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A alta do Ibovespa, influenciada pelo exterior e por setores específicos como petróleo e bancos, sugere que o mercado está reagindo a fatores globais e a desempenho setorial. Se os fatores externos continuarem favoráveis e os resultados das empresas de peso se mantiverem sólidos, a tendência de alta pode se sustentar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797458506.2970762,
-    "titulo": "‘Trabuco não foi fazer turismo em Brasília’: por que ainda é cedo para decretar 2027 um ano perdido",
-    "titulo_original": "‘Trabuco não foi fazer turismo em Brasília’: por que ainda é cedo para decretar 2027 um ano perdido",
-    "fonte": "Money Times",
-    "publicado": "16/12 18:10",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A percepção do mercado sobre a atuação de Luiz Carlos Trabuco no Ministério da Fazenda pode influenciar a confiança dos investidores. Se as políticas implementadas por ele forem consideradas eficazes e alinhadas com a estabilidade econômica, isso pode gerar um cenário mais positivo para 2027; caso contrário, a incerteza pode persistir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797458506.2988348,
-    "titulo": "Segunda prévia da carteira do Ibovespa B3 que entra em vigor em janeiro conta com duas entradas",
-    "titulo_original": "Segunda prévia da carteira do Ibovespa B3 que entra em vigor em janeiro conta com duas entradas - Bora Investir",
-    "fonte": "Google News Acoes",
-    "publicado": "16/12 17:27",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "acoes_mercado"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A inclusão de novas ações no Ibovespa pode atrair fluxo de capital para essas empresas, influenciando seus preços. Se as empresas que entraram na carteira apresentarem bons resultados e perspectivas, isso pode impulsionar o desempenho geral do índice.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797458506.3144014,
-    "titulo": "Magalu projeta chegar perto de R$ 70 bi em vendas em 2027, com foco em grandes marcas, diz CEO",
-    "titulo_original": "Magalu projeta chegar perto de R$ 70 bi em vendas em 2027, com foco em  grandes marcas, diz CEO",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 18:37",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de vendas do Magazine Luiza para 2027, com foco em grandes marcas, pode indicar uma estratégia de consolidação e otimização de portfólio. Se a empresa conseguir atingir suas metas, isso pode refletir uma recuperação no setor de varejo e um aumento na confiança do consumidor.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797458506.3161457,
-    "titulo": "Ibovespa interrompe sequência de 4 quedas e tem 2ª alta do mês: o que explica?",
-    "titulo_original": "Ibovespa interrompe sequência de 4 quedas e tem 2ª alta do mês: o que explica? - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "16/12 18:49",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "acoes_mercado"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A interrupção da sequência de quedas do Ibovespa e a segunda alta do mês indicam uma possível reversão de tendência ou um alívio temporário no mercado. Se os fatores que impulsionaram essa alta se mantiverem, o índice pode apresentar um desempenho mais positivo no curto prazo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797463841.4974625,
-    "titulo": "Na mira do ajuste fiscal, gastos tributários devem ganhar nova governança",
-    "titulo_original": "Na mira do ajuste fiscal, gastos tributários devem ganhar nova governança",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 19:25",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A implementação de uma nova governança para os gastos tributários, com potencial corte de benefícios, pode impactar a arrecadação e o resultado fiscal do governo. Se o corte for efetivado, pode sinalizar um esforço para o ajuste das contas públicas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797463846.6580837,
-    "titulo": "Câmara aprova projeto que pune bancos por negar serviços a políticos investigados",
-    "titulo_original": "Câmara aprova projeto que pune bancos por negar serviços a políticos investigados",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 19:16",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação deste projeto de lei representa uma mudança regulatória significativa para o setor bancário no Brasil. Se sancionada, a lei pode alterar a forma como os bancos gerenciam o risco e a concessão de serviços a determinados perfis de clientes.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797463851.9079936,
-    "titulo": "Lei de segregação avança, mas deixa lacuna para corretoras em crise, dizem especialistas",
-    "titulo_original": "Lei de segregação avança, mas deixa lacuna para corretoras em crise, dizem especialistas",
-    "fonte": "Valor Economico",
-    "publicado": "16/12 18:22",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação da lei de segregação de ativos virtuais representa um passo importante na regulamentação do mercado de criptoativos no Brasil. A existência de lacunas para empresas em crise pode gerar incertezas sobre a efetividade da proteção ao investidor em cenários extremos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797463856.9772756,
-    "titulo": "Bitcoin cai com probabilidade reforçada de alta de juros nos EUA compensando o sentimento positivo de risco",
-    "titulo_original": "Bitcoin slips as reinforced U.S. rate hike odds offset solid risk sentiment",
-    "fonte": "Investing.com",
-    "publicado": "16/12 19:39",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A probabilidade de juros mais altos nos EUA tende a pressionar ativos de risco como o Bitcoin. Se as próximas divulgações econômicas americanas indicarem desaceleração, o cenário para o Bitcoin pode mudar, mas por ora, o foco está na política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797463862.7729483,
-    "titulo": "Notícias de FX das Américas da investingLive em 16 de dezembro: Nasdaq se recupera com dólar, rendimentos e petróleo em alta",
-    "titulo_original": "investingLive Americas FX news wrap 16 Dec: Nasdaq rebounds as the dollar. yields and oil climb",
-    "fonte": "ForexLive",
-    "publicado": "16/12 18:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A alta do dólar e dos rendimentos nos EUA, em conjunto com a recuperação do Nasdaq, sugere um cenário de maior cautela com ativos de risco, mas com fluxo para ativos considerados mais seguros. A dinâmica entre esses ativos pode indicar o apetite a risco global.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797507057.3688524,
     "titulo": "BC reduz pela metade projeção de crescimento do PIB em 2027, de 1,4% para 0,7%",
     "titulo_original": "BC reduz pela metade projeção de crescimento do PIB em 2027, de 1,4% para 0,7%",
@@ -1203,6 +784,105 @@
     ],
     "origem": "externa",
     "leitura_critica": "A recuperação do mercado de ações, impulsionada pela Nvidia, ocorre em um contexto de decisões de juros pelo BCE e dados econômicos mistos nos EUA e Canadá. Se a inflação continuar acima da meta do BCE em 2028, isso pode indicar uma política monetária mais restritiva por mais tempo. A queda nos inícios de construção de moradias nos EUA pode sinalizar um arrefecimento na atividade econômica.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797593529.956018,
+    "titulo": "Ajuste deveria ter sido mais rápido, mas Brasil tem privilégios ocultos e resistência da esquerda, diz Durigan",
+    "titulo_original": "Ajuste deveria ter sido mais rápido, mas Brasil tem privilégios ocultos e resistência da esquerda, diz Durigan",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 04:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração do ex-ministro aponta para dificuldades na implementação de ajustes fiscais no Brasil, sugerindo que o cenário fiscal pode ser mais complexo do que o aparente. Se essas resistências se confirmarem em futuras decisões, a trajetória da dívida pública pode ser mais desafiadora, impactando a percepção de risco do país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797593537.667167,
+    "titulo": "Dólar cai a R$ 5,67 com apoio de exterior favorável",
+    "titulo_original": "Dólar cai a R$ 5,67 com apoio de exterior favorável - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 05:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A queda do dólar, impulsionada por fatores externos, pode indicar um aumento do apetite por risco global ou um fluxo de capital mais favorável ao Brasil. Se o cenário externo se mantiver positivo, o dólar pode continuar sua trajetória de desvalorização; caso contrário, reversões rápidas são possíveis.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797593545.11577,
+    "titulo": "Quais são os principais eventos para hoje?",
+    "titulo_original": "What are the main events for today?",
+    "fonte": "ForexLive",
+    "publicado": "18/12 04:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Os dados de varejo do Reino Unido vieram fortes, enquanto os do Canadá são esperados em queda, indicando divergências na atividade econômica entre regiões. Se os dados canadenses confirmarem a fraqueza, isso pode reforçar a expectativa de uma política monetária mais branda por parte do Banco do Canadá, impactando o câmbio.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797593552.419035,
+    "titulo": "Membros do BCE mantêm outro aumento de taxa em jogo, pois as preocupações com a inflação persistem, mas os dados terão a palavra final",
+    "titulo_original": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
+    "fonte": "ForexLive",
+    "publicado": "18/12 07:55",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A persistência de uma postura cautelosamente hawkish por parte de membros do BCE sugere que o banco central pode continuar a priorizar o controle inflacionário. Se os próximos dados de inflação e salários indicarem uma desaceleração mais clara, a pressão por novos aumentos de juros pode diminuir; caso contrário, o risco de mais aperto monetário se mantém.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797593561.365194,
+    "titulo": "Day Trade hoje (18): Ibovespa ensaia reação e dólar futuro sofre forte queda",
+    "titulo_original": "Day Trade hoje (18): Ibovespa ensaia reação e dólar futuro sofre forte queda - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 07:01",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda acentuada do dólar futuro, acompanhada por uma tentativa de reação do Ibovespa, pode indicar um fluxo de capital mais favorável ao mercado doméstico. Se essa tendência se mantiver, pode sinalizar um aumento da confiança dos investidores no Brasil; reversões podem ocorrer se fatores externos ou internos mudarem.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797593561.3662624,
+    "titulo": "Ibovespa testa apetite do investidor estrangeiro após piora das projeções do BC",
+    "titulo_original": "Ibovespa testa apetite do investidor estrangeiro após piora das projeções do BC - Estadão",
+    "fonte": "Google News Acoes",
+    "publicado": "18/12 04:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia sugere que a piora nas projeções do Banco Central pode afetar o fluxo de capital estrangeiro para o Ibovespa. Se o investidor estrangeiro demonstrar aversão, o índice pode sofrer pressão; caso contrário, pode indicar resiliência do mercado brasileiro a notícias negativas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797593561.3679807,
+    "titulo": "Qualcomm confirma cortes de empregos em meio à queda no mercado de chips para smartphones",
+    "titulo_original": "Qualcomm confirma cortes de empregos em meio à queda no mercado de chips para smartphones",
+    "fonte": "Money Times",
+    "publicado": "18/12 07:56",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A confirmação de cortes de empregos pela Qualcomm reflete um cenário de desaceleração em um setor tecnológico específico. Se essa tendência se espalhar por outros setores de tecnologia ou impactar a demanda global, pode sinalizar uma desaceleração mais ampla da atividade econômica.",
     "is_stocks": true
   }
 ]
