@@ -913,5 +913,152 @@
     "origem": "externa",
     "leitura_critica": "A decisão do Banco do Japão de elevar juros e sinalizar novas altas, em resposta à inflação impulsionada pela desvalorização do iene, pode influenciar o apetite por risco global e o fluxo de capitais. Se outros bancos centrais seguirem um aperto monetário mais agressivo, isso pode levar a um cenário de juros globais mais altos, impactando mercados emergentes.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1797607114.431524,
+    "titulo": "Tesouro Direto tem alta nas taxas dos títulos mais longos nesta sexta",
+    "titulo_original": "Tesouro Direto tem alta nas taxas dos títulos mais longos nesta sexta",
+    "fonte": "InvestNews",
+    "publicado": "18/12 09:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta nas taxas dos títulos mais longos do Tesouro Direto sugere que os investidores estão precificando um cenário de juros mais elevados por um período prolongado ou buscando maior prêmio pelo risco de prazo. Se a Selic se mantiver em patamares elevados, isso pode continuar a pressionar o custo de capital para empresas e o endividamento do governo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797607121.8278441,
+    "titulo": "Taxas de juros ficam no zero a zero com dólar fraco e cenário fiscal",
+    "titulo_original": "Taxas de juros ficam no zero a zero com dólar fraco e cenário fiscal - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 09:29",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A afirmação de que 'taxas de juros ficam no zero a zero' é uma simplificação, pois as taxas de juros sempre possuem algum valor. No entanto, a notícia aponta para uma dinâmica onde o cenário fiscal e a força do dólar parecem estar anulando outros fatores que poderiam mover as taxas. Se o cenário fiscal se deteriorar ou o dólar se fortalecer, isso pode alterar essa dinâmica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797607129.2390997,
+    "titulo": "Medidas de ajuste aprovadas em 2026 são insuficientes para estabilizar dívida pública, diz IFI",
+    "titulo_original": "Medidas de ajuste aprovadas em 2026 são insuficientes para estabilizar dívida pública, diz IFI",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 11:57",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A avaliação da IFI de que as medidas de ajuste fiscal são insuficientes para estabilizar a dívida pública é um sinal de alerta para a sustentabilidade fiscal do país. Se a dívida pública continuar em trajetória de alta, isso pode levar a um aumento do risco-país, pressionar as taxas de juros e dificultar o acesso a crédito, impactando negativamente a atividade econômica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797607136.7993486,
+    "titulo": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70 - InfoMoney",
+    "titulo_original": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70 - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 11:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "As projeções de câmbio para um horizonte de médio prazo refletem as expectativas do mercado sobre fatores como política monetária, cenário fiscal e fluxo de capitais. Uma variação tão ampla nas projeções indica incertezas significativas sobre o futuro do real frente ao dólar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797607149.2879517,
+    "titulo": "De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita",
+    "titulo_original": "De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 12:06",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A arrecadação com IRRF sobre dividendos abaixo do esperado indica uma menor distribuição de lucros pelas empresas ou um impacto menor da tributação do que o projetado pelo governo. Se essa tendência se mantiver, pode haver pressão sobre as contas públicas e a necessidade de buscar outras fontes de receita ou cortes de gastos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797607149.2891517,
+    "titulo": "Bradesco lança simulador da reforma tributária para apoiar gestão de PMEs",
+    "titulo_original": "Bradesco lança simulador da reforma tributária para apoiar gestão de PMEs",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 12:01",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O lançamento de um simulador da reforma tributária pelo Bradesco demonstra a relevância e a complexidade das mudanças fiscais em curso. Se a ferramenta for amplamente utilizada, pode ajudar a mitigar incertezas para as PMEs e facilitar a adaptação ao novo sistema tributário, o que pode ter efeitos positivos na atividade econômica.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797607149.2903576,
+    "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
+    "titulo_original": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 09:49",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda da bolsa e a alta do dólar, associadas a incertezas fiscais, indicam que o mercado está precificando um risco maior no cenário doméstico. Se as incertezas fiscais se aprofundarem, isso pode levar a uma maior fuga de capitais e pressionar ainda mais o câmbio e os ativos de risco.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797607149.2917452,
+    "titulo": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
+    "titulo_original": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
+    "fonte": "Money Times",
+    "publicado": "18/12 11:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A redução dos juros e o aumento do teto no programa Minha Casa, Minha Vida são medidas que visam estimular o setor de construção civil e o mercado imobiliário. Se o impacto no poder de compra das famílias for efetivo, isso pode ter um efeito positivo na atividade econômica e no consumo, especialmente para empresas do setor.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797607149.292922,
+    "titulo": "Fundo do BTG arremata 650 km de estradas na Bahia",
+    "titulo_original": "Fundo do BTG arremata 650 km de estradas na Bahia",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 11:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia indica um investimento privado em infraestrutura rodoviária, o que pode ser positivo para a atividade econômica local. A relevância para o mercado financeiro em geral dependerá da escala e frequência de tais investimentos e de seu impacto na eficiência logística do país.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797607149.2940617,
+    "titulo": "Secretário de Comércio dos EUA ataca integrantes do governo Trump e se defende no escândalo Nvidia",
+    "titulo_original": "Secretário de Comércio dos EUA ataca integrantes do governo Trump e se defende no escândalo Nvidia",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 10:44",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A notícia trata de disputas internas e defesas em um contexto de investigação nos EUA, o que pode gerar ruído político. Embora envolva o setor de tecnologia e exportações, não há um impacto direto e imediato nos canais macroeconômicos de juros, inflação, atividade ou fluxo de capital, a menos que a investigação resulte em sanções ou mudanças regulatórias significativas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797607149.295213,
+    "titulo": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
+    "titulo_original": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
+    "fonte": "Money Times",
+    "publicado": "18/12 11:41",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O dia de 'triple witching' é conhecido por aumentar a volatilidade no mercado de ações. A pressão sobre o Nasdaq, especificamente ligada à Micron, indica um movimento setorial específico. A relevância macroeconômica dependerá se essa pressão se generalizar ou se houver alguma notícia fundamental por trás do movimento da Micron.",
+    "is_stocks": true
   }
 ]
