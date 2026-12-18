@@ -1,83 +1,5 @@
 [
   {
-    "_timestamp": 1797520552.8446522,
-    "titulo": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
-    "titulo_original": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 11:21",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A percepção de risco de contração econômica, mesmo que minoritária, pode influenciar a postura futura do Copom em suas decisões de política monetária. Se as próximas divulgações de atividade vierem abaixo do esperado, a probabilidade de cenários mais pessimistas pode aumentar, reforçando a cautela.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797520560.2984996,
-    "titulo": "Bolsa abriu em alta e dólar, com queda expressiva logo nos primeiros negócios",
-    "titulo_original": "Bolsa abriu em alta e dólar, com queda expressiva logo nos primeiros negócios - Monitor Mercantil",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "17/12 11:48",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A abertura em alta da bolsa e a queda do dólar sugerem um cenário de maior apetite a risco no mercado doméstico. Se essa tendência se sustentar ao longo do dia, pode indicar um fluxo de capital mais positivo para ativos brasileiros. Contudo, a notícia é genérica e não detalha os motivos por trás desses movimentos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797520567.7543278,
-    "titulo": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros",
-    "titulo_original": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "17/12 11:34",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia indica que o mercado está analisando a influência das falas de diretores do Banco Central e das decisões do Copom sobre os juros futuros. Se as declarações de Galípolo apresentarem um viés diferente do que se espera do Copom, isso pode gerar volatilidade nos juros futuros. A clareza sobre a direção da política monetária será crucial.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797520573.9040756,
-    "titulo": "Chuva passa de 800 mm em cidades que concentram 41% da soja de MS",
-    "titulo_original": "Chuva passa de 800 mm em cidades que concentram 41% da soja de MS - A Crítica de Campo Grande",
-    "fonte": "Google News Commodities",
-    "publicado": "17/12 09:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O volume de chuvas pode impactar a produção agrícola, especificamente a safra de soja no Mato Grosso do Sul. Se o excesso de chuva prejudicar a colheita ou a qualidade do grão, isso pode afetar os preços das commodities agrícolas e, consequentemente, a balança comercial brasileira. A extensão do dano à safra será o fator determinante.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797520584.0888908,
-    "titulo": "Senado aprova projeto que permite adiar cobrança de IBS e CBS sobre produtos agropecuários",
-    "titulo_original": "Senado aprova projeto que permite adiar cobrança de IBS e CBS sobre produtos agropecuários",
-    "fonte": "Money Times",
-    "publicado": "17/12 11:33",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação do adiamento da cobrança de IBS e CBS para produtos agropecuários representa uma decisão fiscal que pode impactar o fluxo de caixa das empresas do setor e a arrecadação governamental. Se esse adiamento for significativo, pode aliviar a carga tributária sobre o setor no curto prazo, mas a postergação da arrecadação pode ter implicações fiscais futuras.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797520584.090789,
-    "titulo": "Wall Street sobe pelo 2ª dia consecutivo com Nvidia (NVDA) em foco; Nasdaq tem alta de quase 3%",
-    "titulo_original": "Wall Street sobe pelo 2ª dia consecutivo com Nvidia (NVDA) em foco; Nasdaq tem alta de quase 3%",
-    "fonte": "Money Times",
-    "publicado": "17/12 11:50",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A alta em Wall Street, especialmente no setor de tecnologia, pode indicar um aumento do apetite a risco global. Se essa tendência de alta se mantiver e for acompanhada por dados econômicos positivos nos EUA, isso pode se refletir positivamente nos mercados emergentes. No entanto, a notícia foca em ações específicas e não em um movimento macroeconômico amplo.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797525946.8627768,
     "titulo": "Líder do PT quer taxar altas rendas para compensar aumento do teto do Simples",
     "titulo_original": "Líder do PT quer taxar altas rendas para compensar aumento do teto do Simples",
@@ -1132,5 +1054,125 @@
     "origem": "domestica",
     "leitura_critica": "A notícia aponta para cenários divergentes para as proteínas animais em 2027, com o frango em posição favorável e o suíno sob ameaça de tarifas. Se as tarifas sobre o suíno forem implementadas, o setor pode ter sua competitividade internacional afetada.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1797631254.5265713,
+    "titulo": "BC cria trava de segurança para dinheiro que entra na conta em horário noturno em fim de semana e feriado",
+    "titulo_original": "BC cria trava de segurança para dinheiro que entra na conta em horário noturno em fim de semana e feriado",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 18:45",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A criação dessa trava de segurança pelo Banco Central visa aumentar a proteção em transações fora do horário comercial. Se essa medida for eficaz em prevenir fraudes, pode aumentar a confiança dos usuários em transações noturnas e de fim de semana. Caso contrário, pode gerar inconvenientes sem um benefício claro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797631259.9703777,
+    "titulo": "Impacto do pacote fiscal é metade do que o governo projeta, diz IFI",
+    "titulo_original": "Impacto do pacote fiscal é metade do que o governo projeta, diz IFI",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 13:13",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Há uma divergência significativa entre as projeções da IFI e do governo sobre o impacto do pacote fiscal. Se a IFI estiver correta, o ajuste nas contas públicas será menor do que o esperado, o que pode gerar preocupações fiscais. Caso as projeções do governo se concretizem, o impacto será mais positivo do que o estimado pela IFI.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797631265.3861535,
+    "titulo": "Boletim Cambial (18/12): Euro e Dólar PTAX - TradeMap",
+    "titulo_original": "Boletim Cambial (18/12): Euro e Dólar PTAX - TradeMap",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 13:40",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Este boletim cambial fornece dados sobre a cotação do Euro e do Dólar PTAX. Se os valores apresentarem volatilidade significativa, isso pode indicar movimentos de mercado influenciados por juros ou outros fatores. Acompanhar a evolução desses câmbios é importante para entender o fluxo de capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797631273.208641,
+    "titulo": "Fazenda diz que acordo para o BRB não faz União assumir obrigações financeiras",
+    "titulo_original": "Fazenda diz que acordo para o BRB não faz União assumir obrigações financeiras",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 18:50",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia detalha uma decisão fiscal concreta que visa equacionar passivos de um banco regional. Se o acordo for efetivamente implementado sem novas obrigações para a União, isso pode ser visto como uma gestão fiscal prudente. Caso surjam custos não previstos futuramente, a análise sobre a eficácia da decisão precisará ser revista.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797631279.7714765,
+    "titulo": "Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice",
+    "titulo_original": "Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice",
+    "fonte": "Money Times",
+    "publicado": "18/12 18:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação do Orçamento de 2027 gerou temores fiscais, mas o Ibovespa conseguiu fechar em leve alta, indicando uma possível resiliência do mercado ou influência de outros fatores. Se os temores fiscais se intensificarem nas próximas semanas, isso pode pressionar o índice para baixo; caso contrário, a estabilidade pode ser mantida.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797631279.7734973,
+    "titulo": "Petrobras Sustenta Ibovespa nos 165 Mil Pontos e Dólar Cai a R$ 5,66 - Forbes Brasil",
+    "titulo_original": "Petrobras Sustenta Ibovespa nos 165 Mil Pontos e Dólar Cai a R$ 5,66 - Forbes Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 18:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A performance da Petrobras teve um papel crucial na sustentação do Ibovespa, enquanto o dólar apresentou queda. Se a Petrobras continuar a apresentar resultados positivos, isso pode manter o índice em patamares elevados; se o dólar seguir em queda, isso pode indicar um fluxo de capital mais favorável ao real.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797631279.7752364,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa tem leve recuo; PETR4 sobe e VALE3 cai - InfoMoney",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa tem leve recuo; PETR4 sobe e VALE3 cai - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "18/12 15:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A bolsa brasileira apresentou um leve recuo, com movimentos divergentes entre as principais ações. Se a PETR4 continuar sua trajetória de alta, isso pode impulsionar o índice; caso a VALE3 siga em queda, isso pode limitar a recuperação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797631279.7769825,
+    "titulo": "Ibovespa destoa de ativos locais e fecha estável em dia de vencimento de opções - Valor Econômico",
+    "titulo_original": "Ibovespa destoa de ativos locais e fecha estável em dia de vencimento de opções - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "18/12 18:21",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O vencimento de opções pode ter gerado volatilidade em outros ativos locais, enquanto o Ibovespa permaneceu estável. Se o vencimento de opções continuar a influenciar o mercado, pode haver oscilações nos próximos dias. Caso contrário, a estabilidade do Ibovespa pode ser um indicativo de consolidação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797631279.7786908,
+    "titulo": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
+    "titulo_original": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 16:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O acompanhamento ao vivo da cotação do dólar é fundamental para entender o comportamento do mercado de câmbio. Se a taxa de juros doméstica ou externa sofrer alterações, isso pode impactar diretamente a cotação do dólar. A volatilidade observada pode indicar incertezas econômicas ou mudanças nas expectativas de juros.",
+    "is_stocks": true
   }
 ]
