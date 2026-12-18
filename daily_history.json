@@ -1060,5 +1060,159 @@
     "origem": "externa",
     "leitura_critica": "O dia de 'triple witching' é conhecido por aumentar a volatilidade no mercado de ações. A pressão sobre o Nasdaq, especificamente ligada à Micron, indica um movimento setorial específico. A relevância macroeconômica dependerá se essa pressão se generalizar ou se houver alguma notícia fundamental por trás do movimento da Micron.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797612351.3787706,
+    "titulo": "Brasil registra déficit em conta corrente de US$ 4,4 bi em novembro, diz BC",
+    "titulo_original": "Brasil registra déficit em conta corrente de US$ 4,4 bi em novembro, diz BC",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 09:18",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "Um déficit em conta corrente pode indicar uma maior necessidade de financiamento externo ou uma saída de capitais, o que pode pressionar o câmbio. Se o déficit continuar a crescer e ultrapassar as expectativas, pode haver maior volatilidade no mercado de câmbio e menor atratividade para investimentos de longo prazo no país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797612356.9656672,
+    "titulo": "Arrecadação federal cresce 6,8% em novembro com ajuda de ganhos atípicos e marca recorde para o mês",
+    "titulo_original": "Arrecadação federal cresce 6,8% em novembro com ajuda de ganhos atípicos e marca recorde para o mês",
+    "fonte": "Money Times",
+    "publicado": "18/12 11:29",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento na arrecadação federal, mesmo com ganhos atípicos, pode aliviar a pressão sobre as contas públicas e potencialmente reduzir a necessidade de cortes de gastos ou aumento de impostos. Se esses ganhos se mostrarem sustentáveis, podem contribuir para um cenário fiscal mais positivo; caso contrário, o impacto no quadro fiscal geral pode ser limitado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797612362.6993191,
+    "titulo": "Fux determina que PGR e TJs se manifestem com urgência sobre proposta de acordo para socorrer BRB",
+    "titulo_original": "Fux determina que PGR e TJs se manifestem com urgência sobre proposta de acordo para socorrer BRB",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 12:48",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão do ministro Fux sobre o BRB pode ter implicações na estabilidade do sistema financeiro local, especialmente se envolver recursos públicos. Se o acordo for homologado e trouxer alívio para o banco, pode sinalizar uma intervenção governamental para estabilizar instituições financeiras; caso contrário, pode gerar incertezas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797612368.2959206,
+    "titulo": "Dólar sobe ante o real com aprovação do Orçamento de 2027 no radar",
+    "titulo_original": "Dólar sobe ante o real com aprovação do Orçamento de 2027 no radar - CNN Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 09:42",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação do Orçamento de 2027 pode trazer maior clareza sobre as despesas e receitas futuras do governo, influenciando a percepção de risco fiscal. Se a aprovação ocorrer com um cenário fiscal mais apertado do que o esperado, pode manter a pressão de alta sobre o dólar; se o orçamento for mais flexível, pode haver alívio no câmbio.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797612375.4993622,
+    "titulo": "Units da Raízen têm forte queda em estreia de negociações após fim de recuperação extrajudicial",
+    "titulo_original": "Units da Raízen têm forte queda em estreia de negociações após fim de recuperação extrajudicial",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 13:07",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A forte queda das units da Raízen pode indicar uma precificação do mercado à nova estrutura de capital e dívida após a recuperação extrajudicial. Se a empresa conseguir demonstrar solidez na nova estrutura, a tendência de queda pode se estabilizar; caso contrário, novas pressões vendedoras podem surgir.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797612375.501285,
+    "titulo": "Saldo estrangeiro na B3 encolhe quase 74% desde o fim de outubro",
+    "titulo_original": "Saldo estrangeiro na B3 encolhe quase 74% desde o fim de outubro",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 12:46",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A expressiva redução do saldo estrangeiro na bolsa brasileira indica uma saída de capital, o que pode pressionar o mercado de renda variável. Se essa tendência de retirada de capital persistir, pode impactar negativamente o Ibovespa e outros ativos de risco no Brasil.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797612375.5030553,
+    "titulo": "Resumo de notícias europeias: Ueda do BoJ decepciona os falcões, formuladores de políticas do BCE mantêm alta de juros em 2027 em pauta",
+    "titulo_original": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
+    "fonte": "ForexLive",
+    "publicado": "18/12 09:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A postura do BoJ pode sinalizar uma divergência nas políticas monetárias globais, enquanto a discussão do BCE sobre uma alta futura em 2027 sugere que a inflação ainda é uma preocupação relevante na zona do euro. Se os dados econômicos subsequentes confirmarem a persistência inflacionária, o BCE pode endurecer o discurso, impactando o apetite por risco global.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797612375.5048456,
+    "titulo": "Dólar ‘casado’ tem leve piora e sinaliza saída de capital nesta sexta",
+    "titulo_original": "Dólar ‘casado’ tem leve piora e sinaliza saída de capital nesta sexta",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 12:58",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A piora do dólar casado sugere uma saída de capital, o que pode aumentar a volatilidade no câmbio. Se essa tendência de saída se intensificar, pode haver pressão de alta sobre o dólar; se a saída for contida, o impacto pode ser limitado, especialmente considerando a queda do dólar à vista no mesmo dia.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797612375.5066657,
+    "titulo": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
+    "titulo_original": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "18/12 10:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A queda do Ibovespa em um contexto de baixa liquidez e cautela global sugere um sentimento de aversão ao risco. Se a cautela internacional se intensificar, pode pressionar ainda mais o índice; se a liquidez aumentar e o cenário externo melhorar, o Ibovespa pode encontrar suporte.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797612375.5084643,
+    "titulo": "Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai",
+    "titulo_original": "Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai - G1",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 09:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A leve alta do dólar, atrelada a dados do setor externo e ao quadro fiscal, sugere que preocupações com a balança de pagamentos e a saúde fiscal do país continuam a influenciar o câmbio. Se os dados do setor externo forem negativos ou o quadro fiscal se deteriorar, o dólar pode continuar sua trajetória de alta, pressionando o Ibovespa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797612375.5102618,
+    "titulo": "Braskem (BRKM5) ganha 30 dias para formalizar adesões e apresentar plano definitivo de recuperação extrajudicial",
+    "titulo_original": "Braskem (BRKM5) ganha 30 dias para formalizar adesões e apresentar plano definitivo de recuperação extrajudicial",
+    "fonte": "Money Times",
+    "publicado": "18/12 10:41",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia trata de um processo específico de recuperação extrajudicial de uma empresa. A prorrogação do prazo não implica em uma nova decisão fiscal ou regulatória com impacto macroeconômico explícito, mas sim em uma continuidade do processo já em andamento.",
+    "is_stocks": true
   }
 ]
