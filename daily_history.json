@@ -1,101 +1,5 @@
 [
   {
-    "_timestamp": 1797525946.8627768,
-    "titulo": "Líder do PT quer taxar altas rendas para compensar aumento do teto do Simples",
-    "titulo_original": "Líder do PT quer taxar altas rendas para compensar aumento do teto do Simples",
-    "fonte": "Folha Mercado",
-    "publicado": "17/12 12:27",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proposta de taxar altas rendas para compensar a mudança no Simples Nacional representa uma potencial alteração na política fiscal. Se a proposta for aprovada como apresentada, o impacto na arrecadação será direto; se houver alterações no texto que aumentem as despesas, o resultado fiscal pode ser mais pressionado do que o previsto.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797525954.246352,
-    "titulo": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
-    "titulo_original": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
-    "fonte": "Folha Mercado",
-    "publicado": "17/12 12:25",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A declaração do Ministro da Fazenda aponta para o impacto fiscal dos subsídios a combustíveis. Se a política de subsídios for alterada, o resultado primário do governo pode melhorar significativamente; caso contrário, o déficit projetado deve se concretizar, impactando as contas públicas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797525961.6872046,
-    "titulo": "AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027",
-    "titulo_original": "AZ Quest vê retomada dos cortes da Selic só no 2º trimestre de 2027 - Suno - Investimentos Inteligentes",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "17/12 10:42",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção da AZ Quest sobre a retomada dos cortes da Selic para o segundo trimestre de 2027 sugere um cenário de juros mais altos por um período prolongado. Se o Banco Central sinalizar uma postura mais dura em relação à inflação, essa projeção pode se confirmar; se houver dados que indiquem uma desaceleração inflacionária mais rápida, os cortes podem antecipar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797525969.053268,
-    "titulo": "Pablo Hernandez de Cos, do BIS, é confirmado como novo presidente do BCE",
-    "titulo_original": "Pablo Hernandez de Cos, do BIS, é confirmado como novo presidente do BCE",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 10:38",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A nomeação de Pablo Hernandez de Cos para a presidência do BCE indica uma provável manutenção da política monetária atual. Se suas primeiras declarações ou decisões indicarem uma mudança de rumo em relação à inflação ou crescimento, isso pode impactar as expectativas de juros globais; caso contrário, a continuidade tende a sustentar o cenário atual.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797525977.7019105,
-    "titulo": "Ibovespa avança em sessão positiva para ativos brasileiros",
-    "titulo_original": "Ibovespa avança em sessão positiva para ativos brasileiros",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 11:03",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta do Ibovespa, influenciada pela queda dos juros futuros, sugere um cenário de maior liquidez ou expectativa de política monetária mais branda. Se a coletiva do presidente do Banco Central confirmar um tom mais cauteloso, a alta pode ser contida; se houver sinalização de continuidade dos cortes, o otimismo pode se sustentar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797525977.703709,
-    "titulo": "Cosan (CSAN3): venda de fatia da Rumo por R$ 3,4 bilhões não resolve pressão sobre caixa, alerta Fitch",
-    "titulo_original": "Cosan (CSAN3): venda de fatia da Rumo por R$ 3,4 bilhões não resolve pressão sobre caixa, alerta Fitch",
-    "fonte": "Money Times",
-    "publicado": "17/12 12:38",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A análise da Fitch sobre a situação financeira da Cosan, apesar de envolver uma transação de grande valor, foca na saúde de uma empresa específica. Se a pressão sobre o caixa da Cosan se intensificar e impactar o setor ou a economia de forma mais ampla, a relevância poderia aumentar, mas a notícia em si se restringe à empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797525977.7053826,
-    "titulo": "Vendas de casas pendentes nos EUA em novembro -0,6% vs -0,1% esperado",
-    "titulo_original": "US November pending home sales -0.6% vs -0.1% expected",
-    "fonte": "ForexLive",
-    "publicado": "17/12 12:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O dado de vendas de casas pendentes abaixo do esperado nos EUA pode indicar um arrefecimento na atividade imobiliária, o que, se persistir, pode influenciar decisões futuras do Federal Reserve sobre juros. Se a inflação de consumo for contida e os investimentos em títulos aumentarem, as taxas de hipoteca podem cair, revertendo parte dessa tendência.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797532251.0885339,
     "titulo": "Tesouro IPCA+: ajuste pode destravar ganhos de até 30% nos títulos",
     "titulo_original": "Tesouro IPCA+: ajuste pode destravar ganhos de até 30% nos títulos",
@@ -1173,6 +1077,70 @@
     ],
     "origem": "domestica",
     "leitura_critica": "O acompanhamento ao vivo da cotação do dólar é fundamental para entender o comportamento do mercado de câmbio. Se a taxa de juros doméstica ou externa sofrer alterações, isso pode impactar diretamente a cotação do dólar. A volatilidade observada pode indicar incertezas econômicas ou mudanças nas expectativas de juros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797636658.7934957,
+    "titulo": "Moedas Globais: dólar sobe com aposta de juros mais altos em 2027; iene perde força",
+    "titulo_original": "Moedas Globais: dólar sobe com aposta de juros mais altos em 2027; iene perde força - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 18:56",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A expectativa de juros mais altos em 2027 nos EUA, refletida na valorização do dólar e na desvalorização do iene, sugere um cenário de aperto monetário mais prolongado. Se essa perspectiva se confirmar, pode haver pressão sobre moedas de países emergentes e um fluxo de capital para ativos em dólar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797636667.9241188,
+    "titulo": "Trump ameaça retirar tropas a menos que Coreia do Sul pague mais aos EUA",
+    "titulo_original": "Trump ameaça retirar tropas a menos que Coreia do Sul pague mais aos EUA",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 19:27",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração de Trump intensifica a pressão sobre a Coreia do Sul, vinculando a presença militar a questões comerciais. Se a ameaça se concretizar, pode haver um reajuste nas relações diplomáticas e de segurança na região, com potenciais reflexos em mercados globais de forma indireta.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797636677.1314368,
+    "titulo": "Houthis atacam instalações de petróleo, gás e energia na Arábia Saudita",
+    "titulo_original": "Houthis atacam instalações de petróleo, gás e energia na Arábia Saudita - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "18/12 19:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Os ataques dos Houthis a instalações de energia na Arábia Saudita representam um risco geopolítico que pode afetar a oferta global de petróleo. Se os ataques se intensificarem ou afetarem a produção de forma significativa, os preços do petróleo podem sofrer alta volatilidade.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797636683.210864,
+    "titulo": "Novo primeiro-ministro diz que Israel vai ficar em Gaza por muito tempo",
+    "titulo_original": "Novo primeiro-ministro diz que Israel vai ficar em Gaza por muito tempo - Folha de S.Paulo",
+    "fonte": "Google News Geopolitica",
+    "publicado": "18/12 19:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração do novo primeiro-ministro de Israel sobre a permanência prolongada em Gaza sugere uma intensificação do conflito e uma possível reconfiguração geopolítica na região. Isso pode gerar instabilidade e impactar mercados que dependem da estabilidade do Oriente Médio.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797636690.201534,
+    "titulo": "Notícias do mercado americano: Ações continuam a recuperação, dólar sobe",
+    "titulo_original": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
+    "fonte": "ForexLive",
+    "publicado": "18/12 19:03",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A recuperação das bolsas americanas ocorre em paralelo com a alta do dólar e a indicação de que a política monetária pode precisar ser mais restritiva. Se o Federal Reserve sinalizar mais aumentos de juros, isso pode pressionar os mercados de renda variável e fortalecer ainda mais o dólar.",
     "is_stocks": true
   }
 ]
