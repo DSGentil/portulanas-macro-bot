@@ -1,112 +1,5 @@
 [
   {
-    "_timestamp": 1797513348.2808962,
-    "titulo": "Relator apresenta parecer do Orçamento 2027, que deve ser votado nesta quinta (17)",
-    "titulo_original": "Relator apresenta parecer do Orçamento 2027, que deve ser votado nesta quinta (17)",
-    "fonte": "Money Times",
-    "publicado": "17/12 10:07",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A apresentação do parecer do Orçamento de 2027, com um volume expressivo de emendas parlamentares, sinaliza uma potencial expansão dos gastos públicos. Se o valor for aprovado integralmente, isso pode gerar pressão sobre as contas públicas e demandar maior controle fiscal para evitar desequilíbrios.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797513355.591159,
-    "titulo": "BC diz que mercado de trabalho segue aquecido, mas há indicadores com sinais de arrefecimento na margem",
-    "titulo_original": "BC diz que mercado de trabalho segue aquecido, mas há indicadores com sinais de arrefecimento na margem",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 10:08",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A avaliação do Banco Central sobre o mercado de trabalho, que aponta para aquecimento com sinais de arrefecimento na margem, é um indicador importante para a política monetária. Se os sinais de desaceleração se confirmarem, isso pode reforçar a perspectiva de manutenção da taxa de juros ou até mesmo abrir espaço para cortes futuros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797513363.8902597,
-    "titulo": "Tesouro Direto: taxas caem, e RendA+ 2065 tem maior valorização do dia",
-    "titulo_original": "Tesouro Direto: taxas caem, e RendA+ 2065 tem maior valorização do dia",
-    "fonte": "InvestNews",
-    "publicado": "17/12 09:45",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda nas taxas de juros de títulos públicos no Tesouro Direto sugere um movimento de busca por maior rentabilidade em investimentos de renda fixa. Se essa tendência de queda se mantiver, pode indicar que o mercado precifica uma manutenção ou queda futura da taxa básica de juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797513375.4660857,
-    "titulo": "Banco Central liquida BK Bank, alvo da Operação Carbono Oculto",
-    "titulo_original": "Banco Central liquida BK Bank, alvo da Operação Carbono Oculto",
-    "fonte": "InvestNews",
-    "publicado": "17/12 09:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A liquidação de uma fintech pelo Banco Central, devido a suspeitas de lavagem de dinheiro, reforça a atuação do regulador na supervisão do sistema financeiro. Se a investigação revelar conexões mais amplas, isso pode gerar maior cautela no mercado em relação a operações financeiras de risco.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797513385.3598454,
-    "titulo": "Sessão Europeia da ForexLive: BOE Surpreende com Manutenção, Ações Disparam com Dólar Recuando",
-    "titulo_original": "investingLive European session wrap: BOE surprises with a hold, stocks surge as dollar retreats",
-    "fonte": "ForexLive",
-    "publicado": "17/12 09:44",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A decisão do BOE de manter a taxa de juros, contrariando expectativas de alguns, sugere cautela em relação à inflação ou ao crescimento econômico. Se a próxima divulgação de inflação na zona do euro mostrar desaceleração, o BCE pode ter mais espaço para flexibilizar sua política monetária, o que tenderia a fortalecer o euro e pressionar o dólar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797513385.3613794,
-    "titulo": "Cemig firma acordo com MG sobre encargos em valores aportados pelo Estado e pagará R$ 329,49 milhões",
-    "titulo_original": "Cemig firma acordo com MG sobre encargos em valores aportados pelo Estado e pagará R$ 329,49 milhões",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 10:02",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria",
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O acordo entre Cemig e o Estado de Minas Gerais para quitação de encargos representa uma resolução de passivos e pode impactar o fluxo de caixa da empresa e as contas públicas do estado. A incidência da taxa Selic sobre o valor acordado indica uma correção monetária e juros sobre o montante a ser pago.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797513385.3627377,
-    "titulo": "Sonho das vacinas personalizadas contra o câncer enfrenta a realidade da produção",
-    "titulo_original": "Sonho das vacinas personalizadas contra o câncer enfrenta a realidade da produção",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 10:09",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": null,
-    "leitura_critica": "O avanço na produção de vacinas personalizadas contra o câncer representa um potencial grande avanço médico, com impacto significativo no setor farmacêutico e de biotecnologia. Se a tecnologia se consolidar e expandir para outros tipos de tumores, o mercado de saúde pode experimentar uma reconfiguração importante em tratamentos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797513385.3669066,
-    "titulo": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar?",
-    "titulo_original": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar? - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "17/12 09:26",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": null,
-    "leitura_critica": "A volatilidade no preço do petróleo pode impactar diretamente os resultados da Petrobras e, por extensão, o desempenho do setor de energia na bolsa. Se o petróleo continuar em trajetória de queda, isso pode pressionar as receitas da companhia; um cenário de recuperação, por outro lado, tenderia a impulsionar suas ações.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797520552.8446522,
     "titulo": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
     "titulo_original": "Um terço dos participantes do Questionário Pré-Copom do BC vê risco de contração da economia em 2027",
@@ -1170,5 +1063,74 @@
     "origem": "ambas",
     "leitura_critica": "A alta em Nova York, em um dia de baixa liquidez, pode ser influenciada por fatores técnicos de mercado, como o vencimento de opções. A estabilidade dos ativos locais, apesar do movimento externo, sugere que os investidores brasileiros podem estar aguardando mais clareza sobre o cenário doméstico, especialmente em relação à trajetória dos juros.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797625848.771872,
+    "titulo": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
+    "titulo_original": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
+    "fonte": "InvestNews",
+    "publicado": "18/12 12:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A redução dos juros e o aumento dos limites de financiamento no Minha Casa, Minha Vida tendem a estimular o setor imobiliário e beneficiar ações de incorporadoras. Se as condições de crédito se mantiverem favoráveis, o setor pode apresentar um desempenho positivo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797625855.2735004,
+    "titulo": "Tesouro Nacional projeta necessidade líquida de financiamento de cerca de R$ 2,171 trilhões em 2027",
+    "titulo_original": "Tesouro Nacional projeta necessidade líquida de financiamento de cerca de R$ 2,171 trilhões em 2027",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 16:54",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de alta necessidade de financiamento do Tesouro Nacional em 2027 indica que o governo precisará captar um volume significativo de recursos. Se a emissão de títulos for maior que o esperado, pode haver pressão sobre as taxas de juros de longo prazo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797625862.6522872,
+    "titulo": "Tesouro quer reduzir emissão de títulos atrelados à Selic e ampliar presença internacional",
+    "titulo_original": "Tesouro quer reduzir emissão de títulos atrelados à Selic e ampliar presença internacional",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 16:04",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A intenção do Tesouro de reduzir a emissão de títulos atrelados à Selic e buscar maior presença internacional indica uma estratégia de diversificação da dívida pública. Se bem-sucedida, essa medida pode reduzir a dependência de juros domésticos e atrair capital estrangeiro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797625869.2509382,
+    "titulo": "Portos estimam déficit de 20 mil trabalhadores com fim da escala 6x1",
+    "titulo_original": "Portos estimam déficit de 20 mil trabalhadores com fim da escala 6x1",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 16:49",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A mudança na escala de trabalho portuária exigirá um ajuste significativo na mão de obra, o que pode gerar custos adicionais para o setor. Se a contratação não for eficiente, pode haver gargalos operacionais que afetem a logística de importação e exportação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797625876.0706093,
+    "titulo": "Frango pode decolar, mas suíno enfrenta ameaça de tarifas que podem chegar a 40%: o que esperar das proteínas em 2027?",
+    "titulo_original": "Frango pode decolar, mas suíno enfrenta ameaça de tarifas que podem chegar a 40%: o que esperar das proteínas em 2027?",
+    "fonte": "Money Times",
+    "publicado": "18/12 16:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia aponta para cenários divergentes para as proteínas animais em 2027, com o frango em posição favorável e o suíno sob ameaça de tarifas. Se as tarifas sobre o suíno forem implementadas, o setor pode ter sua competitividade internacional afetada.",
+    "is_stocks": false
   }
 ]
