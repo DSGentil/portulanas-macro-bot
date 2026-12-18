@@ -1,120 +1,5 @@
 [
   {
-    "_timestamp": 1797507057.3688524,
-    "titulo": "BC reduz pela metade projeção de crescimento do PIB em 2027, de 1,4% para 0,7%",
-    "titulo_original": "BC reduz pela metade projeção de crescimento do PIB em 2027, de 1,4% para 0,7%",
-    "fonte": "Folha Mercado",
-    "publicado": "17/12 08:23",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A redução na projeção de crescimento do PIB pode indicar uma perspectiva mais pessimista para a atividade econômica brasileira. Se a atividade econômica se mostrar mais fraca do que o projetado, isso pode pressionar o Banco Central a antecipar ou aprofundar cortes de juros no futuro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797507064.483672,
-    "titulo": "IPCA tem chance de 67% de estourar meta de inflação também em 2027, diz BC",
-    "titulo_original": "IPCA tem chance de 67% de estourar meta de inflação também em 2027, diz BC",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 08:23",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta probabilidade de estourar a meta de inflação em 2027 sugere que o Banco Central pode manter uma postura mais restritiva por mais tempo. Se a inflação efetivamente superar as metas, isso pode levar a juros mais altos por um período prolongado, impactando a atividade econômica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797507071.6071138,
-    "titulo": "IGP-M sobe 0,32% na segunda prévia de dezembro, informa FGV",
-    "titulo_original": "IGP-M sobe 0,32% na segunda prévia de dezembro, informa FGV",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 08:22",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta do IGP-M, especialmente no componente de preços ao consumidor, pode indicar pressões inflacionárias em alguns setores. Se essa tendência se mantiver, pode influenciar a decisão do Banco Central sobre a trajetória da Selic, especialmente se o IPC apresentar aceleração.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797507078.7365623,
-    "titulo": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
-    "titulo_original": "'Os políticos estão pressionando', diz diretor do BC em mensagem sobre o Master",
-    "fonte": "Folha Mercado",
-    "publicado": "17/12 04:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A pressão política sobre o Banco Central, conforme relatado pelo diretor, pode levantar preocupações sobre a independência da instituição e a aplicação de regras de forma equânime. Se essa pressão levar a decisões regulatórias que favoreçam o Banco Master em detrimento de outras instituições, isso pode gerar instabilidade no setor financeiro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797507087.2269735,
-    "titulo": "Manhã no mercado: Relatório do BC e decisões de juros na Europa concentram atenções",
-    "titulo_original": "Manhã no mercado: Relatório do BC e decisões de juros na Europa concentram atenções",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 08:08",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "Se as decisões de juros na Europa forem de alta, isso pode reforçar a pressão por juros mais altos no Brasil, adiando o ciclo de cortes. Caso as decisões sejam mais brandas do que o esperado, pode haver um alívio na percepção de risco global, favorecendo a antecipação de cortes de juros no Brasil.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797507087.2285452,
-    "titulo": "Quais são os principais eventos para hoje?",
-    "titulo_original": "What are the main events for today?",
-    "fonte": "ForexLive",
-    "publicado": "17/12 04:37",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "As decisões de juros do BoE e BCE são cruciais para o cenário global. Se as decisões forem mais agressivas do que o esperado, isso pode aumentar a aversão ao risco global e impactar o fluxo de capital para mercados emergentes. Se a orientação for mais dovish, pode haver um alívio.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797507087.22999,
-    "titulo": "Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa",
-    "titulo_original": "Ibovespa hoje busca pistas sobre o futuro da Selic de olho nos juros na Europa - Estadão",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "17/12 04:36",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A correlação entre os juros na Europa e o futuro da Selic no Brasil indica que decisões de política monetária externa podem influenciar as expectativas para os juros domésticos. Se os juros europeus subirem, isso pode pressionar o Banco Central a manter a Selic mais alta por mais tempo, impactando o fluxo de capital.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797507087.2314715,
-    "titulo": "Dólar sobe e fecha a R$ 5,77; Ibovespa avança 0,70%",
-    "titulo_original": "Dólar sobe e fecha a R$ 5,77; Ibovespa avança 0,70% - brasilagro.com.br",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "17/12 04:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta do dólar pode indicar uma busca por segurança ou uma saída de capital de ativos brasileiros. O avanço do Ibovespa, apesar da alta do dólar, sugere que outros fatores podem estar impulsionando o mercado de ações, como expectativas de juros ou fluxo de capital estrangeiro específico para bolsa.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797513348.2808962,
     "titulo": "Relator apresenta parecer do Orçamento 2027, que deve ser votado nesta quinta (17)",
     "titulo_original": "Relator apresenta parecer do Orçamento 2027, que deve ser votado nesta quinta (17)",
@@ -1213,6 +1098,77 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A notícia trata de um processo específico de recuperação extrajudicial de uma empresa. A prorrogação do prazo não implica em uma nova decisão fiscal ou regulatória com impacto macroeconômico explícito, mas sim em uma continuidade do processo já em andamento.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797618650.3811772,
+    "titulo": "Lula leva Trabuco à Expocatadores e diz: 'um metalúrgico e um banqueiro vão resolver os problemas do país'",
+    "titulo_original": "Lula leva Trabuco à Expocatadores e diz: 'um metalúrgico e um banqueiro vão resolver os problemas do país'",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 14:11",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A declaração do presidente Lula sobre a necessidade de ajuste fiscal e a presença de Luiz Carlos Trabuco em um evento público sinalizam uma tentativa de alinhar a comunicação do governo com a responsabilidade fiscal. Se o futuro ministro da Fazenda mantiver essa postura de austeridade, isso pode indicar um cenário de controle de gastos mais rigoroso no próximo mandato.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797618655.4612086,
+    "titulo": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
+    "titulo_original": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
+    "fonte": "Folha Mercado",
+    "publicado": "18/12 14:12",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento da conta de luz acima da inflação geral indica uma pressão adicional sobre o orçamento das famílias, impactando diretamente o custo de vida. Se os subsídios continuarem a crescer, isso pode gerar um ônus fiscal significativo, a menos que haja uma reestruturação nos custos de energia ou nas fontes de financiamento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797618660.6907618,
+    "titulo": "Fed de NY considera necessário aumentar ainda mais as taxas - Monitor Mercantil",
+    "titulo_original": "Fed de NY considera necessário aumentar ainda mais as taxas - Monitor Mercantil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "18/12 13:09",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A indicação do Fed de Nova York sobre a necessidade de aumentar ainda mais as taxas de juros sugere uma postura mais hawkish em relação à política monetária. Se essa visão prevalecer nas decisões futuras do Fed, isso pode levar a um cenário de juros mais altos por mais tempo, impactando mercados globais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797618666.0867407,
+    "titulo": "Bolsas da Europa fecham em alta de olho na trajetória dos juros",
+    "titulo_original": "Bolsas da Europa fecham em alta de olho na trajetória dos juros",
+    "fonte": "Money Times",
+    "publicado": "18/12 14:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A alta das bolsas europeias, atenta à trajetória dos juros e à inflação, sugere que o mercado está precificando um cenário de política monetária restritiva. Se os bancos centrais sinalizarem uma manutenção das taxas elevadas por mais tempo, isso pode limitar o ímpeto de alta dos mercados acionários no curto prazo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797618672.737856,
+    "titulo": "Bolsas em NY ganham fôlego e ativos locais rondam estabilidade em dia de baixa liquidez",
+    "titulo_original": "Bolsas em NY ganham fôlego e ativos locais rondam estabilidade em dia de baixa liquidez",
+    "fonte": "Valor Economico",
+    "publicado": "18/12 14:02",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A alta em Nova York, em um dia de baixa liquidez, pode ser influenciada por fatores técnicos de mercado, como o vencimento de opções. A estabilidade dos ativos locais, apesar do movimento externo, sugere que os investidores brasileiros podem estar aguardando mais clareza sobre o cenário doméstico, especialmente em relação à trajetória dos juros.",
     "is_stocks": true
   }
 ]
