@@ -714,5 +714,109 @@
     "origem": "externa",
     "leitura_critica": "A queda do ouro reflete a aversão ao risco em um ambiente de juros elevados nos EUA e dólar forte. Se o Fed mantiver uma postura 'hawkish', novas perdas no curto prazo para o ouro são prováveis; uma mudança para uma postura mais 'dovish' poderia reverter essa tendência.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797890454.5688314,
+    "titulo": "Expectativa de juros para 2027 recua para 12,75% em pesquisa do BC - Safra",
+    "titulo_original": "Expectativa de juros para 2027 recua para 12,75% em pesquisa do BC - Safra",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 16:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda na expectativa de juros futuros para 2027 sugere uma percepção de que a política monetária pode se tornar mais branda no médio prazo. Se essa tendência se confirmar nas próximas pesquisas e nas decisões do Copom, pode haver um impacto positivo no custo de capital para empresas e no apetite por risco.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797890460.3241684,
+    "titulo": "Juros futuros se afastam das máximas e longos voltam a cair com fluxo no radar",
+    "titulo_original": "Juros futuros se afastam das máximas e longos voltam a cair com fluxo no radar",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 17:53",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda nas taxas de juros futuros na ponta longa, em meio a um fluxo aplicador, sugere uma mudança na percepção de risco ou nas expectativas de política monetária. Se esse fluxo se intensificar, pode indicar uma maior demanda por títulos de longo prazo, potencialmente reduzindo o custo de financiamento para o governo e empresas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797890466.1426525,
+    "titulo": "Regras para reaproveitamento de plataformas de petróleo são aprovadas - Senado Federal",
+    "titulo_original": "Regras para reaproveitamento de plataformas de petróleo são aprovadas - Senado Federal",
+    "fonte": "Google News Commodities",
+    "publicado": "21/12 18:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação de regras para o reaproveitamento de plataformas de petróleo representa uma decisão regulatória com potencial impacto no setor de óleo e gás. Se essas regras trouxerem maior clareza e incentivos para a indústria, isso pode estimular investimentos e atividades no setor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797890471.889714,
+    "titulo": "IA deve complicar a vida de Trabuco em 2027",
+    "titulo_original": "IA deve complicar a vida de Trabuco em 2027",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 18:17",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A discussão sobre 'crowding out' e seus efeitos nos juros brasileiros aponta para um cenário onde o endividamento público pode pressionar as taxas de juros. Se o governo não conseguir gerenciar sua dívida de forma eficaz, os juros podem permanecer elevados, impactando o custo de capital para empresas e o investimento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797890479.2248888,
+    "titulo": "Bolsas em NY estendem recuperação e sobem com apoio de 'techs'",
+    "titulo_original": "Bolsas em NY estendem recuperação e sobem com apoio de 'techs'",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 18:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recuperação generalizada, além das empresas de IA, pode indicar um apetite a risco mais amplo no mercado. Se o volume de negociações aumentar após o período de festas, a sustentação dessa alta será mais clara.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797890479.2260084,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3 - InfoMoney",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3 - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "21/12 15:16",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A alta do Ibovespa, influenciada pelo exterior e por commodities, sugere um cenário de maior apetite a risco. Se o desempenho das commodities continuar positivo e o cenário externo favorável, o índice pode sustentar os ganhos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797890479.2270503,
+    "titulo": "Wall Street tem alta pelo 3º dia consecutivo com apoio do setor de tecnologia",
+    "titulo_original": "Wall Street tem alta pelo 3º dia consecutivo com apoio do setor de tecnologia",
+    "fonte": "Money Times",
+    "publicado": "21/12 18:02",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A continuidade da alta em Wall Street, liderada pelo setor de tecnologia, sugere um otimismo persistente no mercado americano. Se a narrativa em torno da IA continuar a impulsionar os ganhos, isso pode ter um efeito contágio em outros mercados globais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797890479.228053,
+    "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem leilão de petróleo da União - CNN Brasil",
+    "titulo_original": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem leilão de petróleo da União - CNN Brasil",
+    "fonte": "Google News Commodities",
+    "publicado": "21/12 18:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia informa sobre o resultado de um leilão de petróleo, com a participação de grandes empresas do setor. Isso pode indicar um direcionamento de investimentos e atividade no setor de energia. Se os contratos leiloados forem significativos, podem ter um impacto na produção e oferta de petróleo no futuro.",
+    "is_stocks": true
   }
 ]
