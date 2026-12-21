@@ -185,5 +185,80 @@
     "origem": "externa",
     "leitura_critica": "O possível rali de Natal em Wall Street, impulsionado pela valorização recente, pode indicar um otimismo temporário no mercado acionário americano. Se essa tendência se confirmar, pode haver um efeito positivo em outras bolsas globais. A comparação com 2018 sugere que o mercado busca evitar um cenário de forte retração.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797859017.2772405,
+    "titulo": "Tesouro Direto hoje: taxas de prefixados e IPCA+ sobem; papel de 2037 vai a 14,10%",
+    "titulo_original": "Tesouro Direto hoje: taxas de prefixados e IPCA+ sobem; papel de 2037 vai a 14,10%",
+    "fonte": "InvestNews",
+    "publicado": "21/12 09:59",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta nas taxas de juros de longo prazo reflete expectativas de inflação mais elevada ou um cenário de juros mais altos por mais tempo. Se as projeções de inflação continuarem a piorar, o Banco Central pode ter que manter uma postura mais restritiva, impactando ainda mais os juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797859023.2453547,
+    "titulo": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027 - InfoMoney",
+    "titulo_original": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027 - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 08:34",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A elevação da projeção de inflação, mesmo com a redução da estimativa da Selic para 2027, sugere um cenário de incerteza para o controle de preços. Se a inflação efetivamente se mostrar mais persistente, o Banco Central pode ter que reavaliar sua política monetária futura.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797859029.0449963,
+    "titulo": "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano - Folha de S.Paulo",
+    "titulo_original": "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano - Folha de S.Paulo",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 08:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A previsão de inflação mais alta, combinada com uma Selic menor, pode indicar um cenário de estagflação, onde o crescimento econômico é fraco e os preços sobem. Se a inflação se mostrar mais persistente, o Banco Central pode ter que manter juros mais altos por mais tempo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797859034.7847855,
+    "titulo": "Economistas pioram projeções para inflação e PIB de 2027; veja o Focus desta segunda-feira (21)",
+    "titulo_original": "Economistas pioram projeções para inflação e PIB de 2027; veja o Focus desta segunda-feira (21)",
+    "fonte": "Money Times",
+    "publicado": "21/12 08:41",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A piora nas projeções de inflação para 2027, mesmo com a redução do PIB, sugere que o controle de preços pode ser mais desafiador do que o esperado. Se essa tendência se confirmar, pode haver pressão por políticas monetárias mais restritivas no futuro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797859041.145418,
+    "titulo": "Bancos de investimento alertam para saída de empresas da B3 - Poder360",
+    "titulo_original": "Bancos de investimento alertam para saída de empresas da B3 - Poder360",
+    "fonte": "Google News Acoes",
+    "publicado": "21/12 09:19",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A saída de empresas da B3 pode indicar um ambiente de negócios menos atrativo ou oportunidades mais vantajosas em outros mercados. Se essa tendência se confirmar, pode haver um impacto negativo na liquidez e no volume negociado na bolsa brasileira.",
+    "is_stocks": true
   }
 ]
