@@ -385,5 +385,122 @@
     "origem": "domestica",
     "leitura_critica": "A alta simultânea do dólar e da bolsa em um dia de baixa liquidez pode ser um reflexo de movimentos pontuais ou de uma busca por ativos em meio à incerteza. Se a liquidez aumentar após o período de festas, esses movimentos podem se consolidar ou se reverter.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797871767.3353593,
+    "titulo": "Pix bate novo recorde e chega a 331,3 milhões de transferências em um dia, afirma BC",
+    "titulo_original": "Pix bate novo recorde e chega a 331,3 milhões de transferências em um dia, afirma BC",
+    "fonte": "Folha Mercado",
+    "publicado": "21/12 11:53",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O contínuo crescimento do Pix demonstra sua consolidação como meio de pagamento preferencial no Brasil. Se essa tendência de recordes se mantiver, pode indicar uma redução no uso de outros meios de pagamento e um impacto na velocidade de circulação do dinheiro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797871772.5075214,
+    "titulo": "Semana curta tem liquidez baixa, fluxo de saída de fim de ano e avanço nos juros com piora nas projeções de 2027",
+    "titulo_original": "Semana curta tem liquidez baixa, fluxo de saída de fim de ano e avanço nos juros com piora nas projeções de 2027",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 12:34",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A combinação de baixa liquidez, saída de capital e projeções fiscais deterioradas para 2027 sugere um cenário de pressão sobre o câmbio e os juros. Se os fluxos de saída persistirem, o Banco Central pode ter que intervir para estabilizar o dólar, o que pode pressionar ainda mais os juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797871777.6317031,
+    "titulo": "2027 será um ano de ajustes e baixo crescimento, avalia especialista da GT Capital",
+    "titulo_original": "2027 será um ano de ajustes e baixo crescimento, avalia especialista da GT Capital",
+    "fonte": "Money Times",
+    "publicado": "21/12 12:56",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva de baixo crescimento e juros elevados para 2027 sugere um cenário desafiador para a economia brasileira. Se as projeções de inflação se mantiverem altas, o Banco Central pode ser forçado a manter os juros em patamares elevados por mais tempo, limitando o investimento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797871783.023965,
+    "titulo": "Soja dispara em Chicago e supera US$ 13 por bushel, mas dólar e safra recorde pressionam preços no Brasil",
+    "titulo_original": "Soja dispara em Chicago e supera US$ 13 por bushel, mas dólar e safra recorde pressionam preços no Brasil - Portal do Agronegócio",
+    "fonte": "Google News Commodities",
+    "publicado": "21/12 11:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A alta da soja em Chicago é um fator positivo, mas a valorização do dólar e a oferta abundante no Brasil criam um cenário de pressão sobre os preços domésticos. Se o dólar continuar a se valorizar, isso pode mitigar o efeito da alta internacional sobre os produtores brasileiros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797871789.0905166,
+    "titulo": "Sessão europeia: Ações aumentam recuperação com dólar em queda para iniciar a semana de Natal",
+    "titulo_original": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
+    "fonte": "ForexLive",
+    "publicado": "21/12 10:13",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recuperação das ações e a queda do dólar podem indicar um apetite a risco momentâneo nos mercados globais. No entanto, a expectativa para a semana de Natal e a proximidade de dados econômicos importantes podem gerar volatilidade.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797871789.0916817,
+    "titulo": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
+    "titulo_original": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "21/12 09:07",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A inflação nos EUA é um fator externo que impacta diretamente as projeções de juros e, consequentemente, o mercado brasileiro. Se os dados de inflação americana vierem acima do esperado, a pressão sobre o Ibovespa pode aumentar; caso contrário, pode haver uma recuperação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797871789.0928776,
+    "titulo": "Wall Street sobe com ganhos em ações de megacaps",
+    "titulo_original": "Wall Street sobe com ganhos em ações de megacaps - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "21/12 11:56",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O desempenho positivo de ações de grandes empresas de tecnologia pode indicar um otimismo seletivo no mercado americano. Se essa tendência se mantiver, pode atrair mais capital para o setor de tecnologia, mas é importante observar se outros setores acompanharão essa alta.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797871789.0939236,
+    "titulo": "Ibovespa avança impulsionado por bancos em pregão de liquidez reduzida",
+    "titulo_original": "Ibovespa avança impulsionado por bancos em pregão de liquidez reduzida - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "21/12 10:48",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A alta do Ibovespa em um dia de baixa liquidez pode indicar um movimento concentrado em alguns setores, como o bancário. Se a liquidez permanecer baixa, o mercado pode ficar mais suscetível a movimentos bruscos com a entrada de volumes maiores de negociação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797871789.0950084,
+    "titulo": "Wall Street avança com tom positivo do setor de tecnologia e à espera de dados de inflação",
+    "titulo_original": "Wall Street avança com tom positivo do setor de tecnologia e à espera de dados de inflação",
+    "fonte": "Money Times",
+    "publicado": "21/12 11:37",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A alta em Wall Street, com destaque para o setor de tecnologia, demonstra otimismo em relação ao desempenho dessas empresas. No entanto, a atenção aos dados de inflação é crucial, pois um resultado acima do esperado pode reverter essa tendência positiva e impactar as decisões futuras do Fed.",
+    "is_stocks": true
   }
 ]
