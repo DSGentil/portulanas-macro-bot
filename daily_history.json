@@ -644,5 +644,75 @@
     "origem": "domestica",
     "leitura_critica": "O fechamento de capital da Emae e a saída de suas ações da B3 representam uma mudança na estrutura societária da empresa. Se essa decisão for estratégica para a companhia, pode indicar um foco em reestruturação ou em operações privadas.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797885048.0237033,
+    "titulo": "Entenda por que o adiamento da reforma tributária afeta as contas públicas",
+    "titulo_original": "Entenda por que o adiamento da reforma tributária afeta as contas públicas",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 17:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O adiamento da reforma tributária, mesmo que por dois meses, representa uma perda de arrecadação esperada pelo governo. Se a homologação pelo STF for confirmada, o impacto fiscal de R$ 10 bilhões se concretizará, exigindo ajustes nas projeções fiscais. Caso haja uma reversão ou nova negociação, o cenário de arrecadação pode mudar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797885055.3700895,
+    "titulo": "Dólar recua a R$ 5,66 em pregão com baixa liquidez na semana de Natal",
+    "titulo_original": "Dólar recua a R$ 5,66 em pregão com baixa liquidez na semana de Natal - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 17:27",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda do dólar em um pregão de baixa liquidez pode ser um movimento pontual, influenciado pela menor atividade de mercado no período de festas. A consolidação dessa tendência dependerá da retomada do fluxo de capital e de fatores macroeconômicos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797885062.5772254,
+    "titulo": "Boletim Cambial (21/12): Euro e Dólar PTAX",
+    "titulo_original": "Boletim Cambial (21/12): Euro e Dólar PTAX - trademap.com.br",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 13:35",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O Boletim Cambial fornece dados sobre a cotação do Euro e Dólar PTAX, informações relevantes para o acompanhamento do mercado de câmbio. A análise detalhada dos números apresentados pode indicar tendências de fluxo de capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797885070.3385718,
+    "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
+    "titulo_original": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 15:00",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento do 13º salário mínimo em reais sugere um ganho de poder de compra interno, mas a perda de força em dólar indica que a inflação e a desvalorização cambial podem ter corroído parte desse ganho em termos internacionais. A análise comparativa com o dólar pode refletir pressões inflacionárias.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797885077.9911861,
+    "titulo": "Ouro recua pressionado pelo avanço nos juros dos Treasuries e dólar forte",
+    "titulo_original": "Ouro recua pressionado pelo avanço nos juros dos Treasuries e dólar forte",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 16:01",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda do ouro reflete a aversão ao risco em um ambiente de juros elevados nos EUA e dólar forte. Se o Fed mantiver uma postura 'hawkish', novas perdas no curto prazo para o ouro são prováveis; uma mudança para uma postura mais 'dovish' poderia reverter essa tendência.",
+    "is_stocks": true
   }
 ]
