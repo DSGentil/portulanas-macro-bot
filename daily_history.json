@@ -1,1146 +1,125 @@
 [
   {
-    "_timestamp": 1797532251.0885339,
-    "titulo": "Tesouro IPCA+: ajuste pode destravar ganhos de até 30% nos títulos",
-    "titulo_original": "Tesouro IPCA+: ajuste pode destravar ganhos de até 30% nos títulos",
-    "fonte": "Money Times",
-    "publicado": "17/12 13:24",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de ganhos expressivos nos títulos Tesouro IPCA+ está diretamente atrelada a uma futura queda nos juros reais. Se o cenário de queda de juros se concretizar, esses títulos podem se tornar muito atrativos. No entanto, a notícia ressalta que essa valorização é condicional a um cenário específico de política monetária, o que exige acompanhamento das decisões futuras do Banco Central.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797532257.0250902,
-    "titulo": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
-    "titulo_original": "Comissão aprova Orçamento com superávit de R$ 35,3 bi e texto vai ao plenário",
+    "_timestamp": 1797850851.347212,
+    "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
+    "titulo_original": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
     "fonte": "Folha Mercado",
-    "publicado": "17/12 11:39",
-    "relevancia": "MEDIA",
+    "publicado": "20/12 19:17",
+    "relevancia": "ALTA",
     "canais_afetados": [
       "decisao_fiscal_regulatoria"
     ],
     "origem": "domestica",
-    "leitura_critica": "A aprovação do orçamento com superávit pela comissão é um passo importante para a consolidação fiscal. Se o texto for aprovado no plenário sem alterações significativas que comprometam o superávit, isso pode ser visto como um sinal positivo para a gestão das contas públicas. A confirmação do superávit pode influenciar a percepção de risco do país e a trajetória da dívida pública.",
+    "leitura_critica": "O adiamento da reforma tributária impacta diretamente as contas públicas, aumentando o déficit projetado para 2027. Se o governo conseguir mitigar esse impacto com outras medidas fiscais, a pressão sobre a dívida pública pode ser menor; caso contrário, a necessidade de ajustes adicionais se torna mais premente.",
     "is_stocks": false
   },
   {
-    "_timestamp": 1797532263.677506,
-    "titulo": "Dólar à vista tem queda firme e real é destaque em meio a ajuste global - Valor Econômico",
-    "titulo_original": "Dólar à vista tem queda firme e real é destaque em meio a ajuste global - Valor Econômico",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "17/12 09:33",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A queda firme do dólar e o destaque do real sugerem um movimento de ajuste global que favorece moedas emergentes. Se esse cenário de ajuste global se mantiver, o real pode continuar a se valorizar. A notícia não detalha os fatores específicos do ajuste global, mas a valorização do real pode ser um indicativo de melhora na percepção de risco do Brasil ou de um fluxo de capital mais positivo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797532270.4436302,
-    "titulo": "Irã atingiu pelo menos oito petroleiros em um único dia, dizem fontes",
-    "titulo_original": "Irã atingiu pelo menos oito petroleiros em um único dia, dizem fontes",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 12:08",
+    "_timestamp": 1797850856.6965826,
+    "titulo": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
+    "titulo_original": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
+    "fonte": "Folha Mercado",
+    "publicado": "20/12 12:29",
     "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "Os ataques do Irã a petroleiros no Oriente Médio representam uma escalada significativa de tensões geopolíticas na região. Se esses ataques persistirem ou se intensificarem, podem levar a um aumento nos preços do petróleo e a interrupções nas cadeias de suprimento globais. A notícia não especifica um impacto direto em juros, inflação ou fluxo de capital, mas o risco de alta no petróleo é um fator de atenção.",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva de um 2027 desafiador para a indústria de transformação, com juros altos e outros fatores adversos, sugere uma continuidade da desaceleração econômica. Se os juros permanecerem elevados, isso pode inibir ainda mais o investimento e o consumo, impactando negativamente a atividade e o emprego.",
     "is_stocks": false
   },
   {
-    "_timestamp": 1797532277.6994333,
-    "titulo": "European stocks rally as the ECB hikes and the Bank of England holds",
-    "titulo_original": "European stocks rally as the ECB hikes and the Bank of England holds",
+    "_timestamp": 1797850862.9973478,
+    "titulo": "Prévia do PCE dos EUA: inflação central perto do pico ou ainda subindo, enquanto o caminho de alta de juros do Fed é testado",
+    "titulo_original": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
     "fonte": "ForexLive",
-    "publicado": "17/12 14:14",
+    "publicado": "20/12 19:11",
     "relevancia": "ALTA",
     "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A decisão do BCE de aumentar os juros, em linha com as expectativas, e a manutenção da taxa pelo Banco da Inglaterra, que surpreendeu o mercado, criam cenários distintos para as economias europeias. Se a inflação na zona do euro continuar a surpreender para cima, o BCE pode precisar intensificar o aperto monetário, o que tenderia a pressionar o crescimento. Por outro lado, a manutenção da taxa pelo BoE pode indicar que o banco central britânico considera que a inflação já está sob controle ou que os riscos para a atividade econômica são maiores.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797532277.7013402,
-    "titulo": "Governo quer tirar passivos ligados ao Master do balanço do BRB para tentar salvar o banco estatal",
-    "titulo_original": "Governo quer tirar passivos ligados ao Master do balanço do BRB para tentar salvar o banco estatal",
-    "fonte": "InvestNews",
-    "publicado": "17/12 13:50",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A tentativa do governo de remover passivos do BRB ligados ao Banco Master indica uma intervenção para tentar estabilizar a instituição financeira. Se essa medida for bem-sucedida, pode evitar um impacto maior no sistema financeiro brasileiro. Contudo, a necessidade de tal intervenção levanta questões sobre a saúde financeira do BRB e a gestão de seus ativos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797532277.703142,
-    "titulo": "Balanço 2023-2026: Com cerca de R$ 4 bilhões em aportes, siderurgia é o setor que mais atraiu investimentos no Vale do Rio Doce nos últimos anos - Agência Minas",
-    "titulo_original": "Balanço 2023-2026: Com cerca de R$ 4 bilhões em aportes, siderurgia é o setor que mais atraiu investimentos no Vale do Rio Doce nos últimos anos - Agência Minas",
-    "fonte": "Google News Acoes",
-    "publicado": "17/12 14:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O alto volume de investimentos no setor de siderurgia no Vale do Rio Doce sugere um cenário positivo para a indústria local. Se esses investimentos se traduzirem em aumento de produção e geração de empregos, isso pode impulsionar a economia da região. No entanto, a notícia não detalha os fatores que levaram a esse aumento de atração de investimentos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797532277.7049038,
-    "titulo": "Aportes no VGBL acima da isenção praticamente acabaram, diz Bradesco",
-    "titulo_original": "Aportes no VGBL acima da isenção praticamente acabaram, diz Bradesco",
-    "fonte": "Folha Mercado",
-    "publicado": "17/12 13:59",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A declaração do Bradesco sobre a redução de aportes em VGBL acima da isenção indica um impacto direto da tributação sobre a previdência privada. Se a reforma tributária proposta realmente reverter essa tendência, pode haver uma retomada nos investimentos nessa modalidade. A notícia aponta para a sensibilidade do mercado de previdência a mudanças regulatórias e fiscais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797532277.7067475,
-    "titulo": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
-    "titulo_original": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
-    "fonte": "InvestNews",
-    "publicado": "17/12 13:46",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O crescimento dos ETFs de renda fixa na B3, impulsionado por uma vantagem fiscal, demonstra a busca por eficiência tributária por parte dos investidores. Se essa vantagem se mantiver, é provável que a atratividade desses produtos continue a crescer. A notícia sugere que mudanças na legislação tributária podem direcionar fluxos de capital dentro do mercado financeiro.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797539454.9617472,
-    "titulo": "Conselho do FGTS aprova redução de juros e aumento dos limites em faixas do Minha Casa, Minha Vida",
-    "titulo_original": "Conselho do FGTS aprova redução de juros e aumento dos limites em faixas do Minha Casa, Minha Vida",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 17:06",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão de reduzir juros e aumentar limites no Minha Casa, Minha Vida pode estimular o setor de construção civil e o consumo. Se a redução de juros for significativa, pode haver um impacto positivo na atividade econômica; caso contrário, o efeito pode ser mais contido, dependendo da magnitude das mudanças.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797539462.358829,
-    "titulo": "BC reduz à metade previsão do PIB de 2027, mas inflação trava corte de juros",
-    "titulo_original": "BC reduz à metade previsão do PIB de 2027, mas inflação trava corte de juros",
-    "fonte": "InvestNews",
-    "publicado": "17/12 15:54",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
       "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A revisão para baixo do PIB e a persistência da inflação indicam um cenário de desaceleração econômica com pressões inflacionárias. Se a inflação continuar a surpreender para cima, o Banco Central poderá adiar cortes de juros, o que pode aprofundar a desaceleração; se a inflação ceder, a possibilidade de corte de juros se torna mais concreta.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797539467.9950197,
-    "titulo": "Parcela de petróleo da União no pré-sal bate recorde em outubro, diz PPSA",
-    "titulo_original": "Parcela de petróleo da União no pré-sal bate recorde em outubro, diz PPSA",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 16:36",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O recorde na parcela de petróleo do pré-sal para a União pode indicar um aumento na arrecadação fiscal proveniente do setor de óleo e gás. Se essa tendência se mantiver, pode haver um impacto positivo nas contas públicas; contudo, a notícia não detalha como essa receita será utilizada ou se haverá impacto direto em outras áreas fiscais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797539474.0211134,
-    "titulo": "Galípolo critica debate econômico 'infantil' nas redes e diz que quem aponta problemas vira adversário",
-    "titulo_original": "Galípolo critica debate econômico 'infantil' nas redes e diz que quem aponta problemas vira adversário",
-    "fonte": "Folha Mercado",
-    "publicado": "17/12 16:50",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A declaração de Galípolo reflete uma preocupação com a qualidade do debate público sobre política econômica. Se a percepção de um debate mais construtivo se consolidar, isso poderia, a longo prazo, facilitar a implementação de políticas mais eficazes; caso contrário, a polarização pode continuar a dificultar decisões importantes.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797539480.8529754,
-    "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
-    "titulo_original": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
-    "fonte": "Folha Mercado",
-    "publicado": "17/12 15:03",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A declaração de Galípolo reforça a manutenção da Selic em patamar elevado, o que tende a continuar freando a atividade econômica e a inflação. Se a inflação persistir acima da meta, o Banco Central poderá manter a taxa alta por mais tempo; se houver sinais claros de desaceleração inflacionária e econômica, a pressão por corte de juros pode aumentar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797544845.5068574,
-    "titulo": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
-    "titulo_original": "Relator mantém aumento de teto do Simples, cria contribuição sobre MEIs, mas não estima impacto fiscal",
-    "fonte": "Folha Mercado",
-    "publicado": "17/12 18:11",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A manutenção do aumento do teto do Simples Nacional, mesmo com alertas de impacto fiscal, sugere uma pressão por maior arrecadação ou um cenário de expansão para pequenas empresas. Se o impacto fiscal estimado pelo Ministério da Fazenda se concretizar, isso pode exigir medidas compensatórias ou ajustes futuros na política fiscal.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797544850.6150858,
-    "titulo": "Google critica 'pressa' do Congresso em votações sobre IA e big techs",
-    "titulo_original": "Google critica 'pressa' do Congresso em votações sobre IA e big techs",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 17:45",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A crítica do Google ao ritmo das votações no Congresso sobre tecnologia e IA sinaliza preocupação com o ambiente regulatório e fiscal para o setor. Se as decisões tomadas pelo Congresso forem mais restritivas do que o esperado, isso pode afetar o fluxo de investimento estrangeiro em tecnologia no Brasil; se as medidas forem mais brandas, pode haver um alívio para o setor.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797544855.6937616,
-    "titulo": "Juros futuros têm queda forte com melhor sentimento por risco no Brasil e no exterior",
-    "titulo_original": "Juros futuros têm queda forte com melhor sentimento por risco no Brasil e no exterior",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 17:36",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A forte queda nos juros futuros, associada a um melhor sentimento de risco global e a projeções de menor atividade econômica, sugere uma expectativa de política monetária mais branda no futuro. Se o cenário de apetite por risco se mantiver, isso pode sustentar a queda dos juros; uma reversão desse sentimento pode pressionar a curva a termo para cima.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797544860.8221097,
-    "titulo": "Ouro sobe 2,63% com enfraquecimento do dólar, mas juros limitam ganhos - CNN Brasil",
-    "titulo_original": "Ouro sobe 2,63% com enfraquecimento do dólar, mas juros limitam ganhos - CNN Brasil",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "17/12 17:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O enfraquecimento do dólar favoreceu a alta do ouro, indicando uma busca por ativos de refúgio em detrimento da moeda americana. Se os juros globais permanecerem em patamares elevados, isso pode continuar a limitar o potencial de valorização do ouro, mesmo com um dólar mais fraco.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797544867.637178,
-    "titulo": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
-    "titulo_original": "Ibovespa pega carona com Wall Street e fecha em alta de 0,87%",
-    "fonte": "Money Times",
-    "publicado": "17/12 18:34",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A alta do Ibovespa acompanhando Wall Street indica uma influência positiva do cenário externo no mercado brasileiro. Se o apetite por risco global se mantiver, isso pode sustentar o fluxo de capital para a bolsa brasileira; caso contrário, uma reversão desse sentimento pode pressionar o índice.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797544867.638818,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1% - InfoMoney",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe com PETR4, VALE3 e exterior; dólar perde mais de 1% - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "17/12 16:12",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A alta do Ibovespa, com destaque para ações de commodities e influenciada pelo exterior, sugere um cenário de maior apetite por risco. Se o fluxo de capital estrangeiro continuar a entrar no Brasil, isso pode sustentar a valorização da bolsa; uma reversão desse fluxo pode pressionar o índice.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797544867.6403828,
-    "titulo": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
-    "titulo_original": "Ibovespa recupera os 165 mil pontos com maior apetite por risco e alta da Petrobras",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 18:21",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A recuperação do Ibovespa, em um dia de liquidez reduzida, reflete um sentimento positivo no mercado global de risco e o desempenho de commodities. Se o apetite por risco externo se mantiver, isso pode sustentar a valorização da bolsa brasileira; uma reversão desse cenário pode levar a uma correção.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797544867.6419353,
-    "titulo": "Mercado agora | Europa recupera perdas recentes e sobe; Ibovespa avança - InvesTalk",
-    "titulo_original": "Mercado agora | Europa recupera perdas recentes e sobe; Ibovespa avança - InvesTalk",
-    "fonte": "Google News Acoes",
-    "publicado": "17/12 14:37",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A recuperação dos mercados europeus, refletindo um sentimento de melhora no apetite por risco, pode indicar um fluxo de capital mais positivo para mercados emergentes como o Brasil. Se essa tendência de recuperação se consolidar, pode sustentar o avanço do Ibovespa; uma reversão pode trazer volatilidade.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797544867.6434586,
-    "titulo": "Bolsas de NY saltam com disparada em ‘techs’ em dia de liquidez baixa",
-    "titulo_original": "Bolsas de NY saltam com disparada em ‘techs’ em dia de liquidez baixa",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 18:10",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A forte alta das bolsas de Nova York, especialmente no setor de tecnologia, indica uma melhora no sentimento de risco e pode atrair fluxo de capital para mercados globais. Se essa recuperação se sustentar, pode ter um efeito positivo em mercados emergentes; uma reversão pode gerar volatilidade.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797544867.644984,
-    "titulo": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67 - Bora Investir",
-    "titulo_original": "Ibovespa B3 sobe 0,87%, com alta de ações ligadas ao petróleo; dólar cai a R$ 5,67 - Bora Investir",
-    "fonte": "Google News Acoes",
-    "publicado": "17/12 18:23",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A valorização do Ibovespa, atrelada ao desempenho de ações de petróleo e à queda do dólar, sugere um cenário de maior apetite por risco e influência de commodities. Se o fluxo de capital estrangeiro continuar a entrar no Brasil, isso pode sustentar a valorização da bolsa; uma reversão desse fluxo pode pressionar o índice.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797550290.8924687,
-    "titulo": "CMN proíbe escritórios virtuais como sede de instituições financeiras",
-    "titulo_original": "CMN proíbe escritórios virtuais como sede de instituições financeiras",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 19:05",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proibição de escritórios virtuais como sede de instituições financeiras pelo CMN representa uma mudança regulatória com impacto direto na operação dessas entidades. Se a fiscalização posterior identificar descumprimento das novas regras, as instituições podem enfrentar sanções, o que reforça a importância da adequação até a data de entrada em vigor.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797550298.220883,
-    "titulo": "Petróleo sobe 4% com tensões no Oriente Médio",
-    "titulo_original": "Petróleo sobe 4% com tensões no Oriente Médio",
-    "fonte": "Valor Economico",
-    "publicado": "17/12 17:29",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A alta de 4% no preço do petróleo, motivada por tensões no Oriente Médio, pode impactar a inflação global e, consequentemente, as decisões de política monetária dos bancos centrais. Se os ataques ao comércio marítimo se intensificarem, o risco de interrupção no abastecimento pode levar a novas valorizações do barril.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797550305.6794734,
-    "titulo": "Déficit comercial da Nova Zelândia cai pela metade em novembro, mas inflação de alimentos salta para 3,2%",
-    "titulo_original": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%",
-    "fonte": "ForexLive",
-    "publicado": "17/12 18:53",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A queda no déficit comercial da Nova Zelândia é um dado positivo, mas o salto na inflação de alimentos pode ser um ponto de atenção para o Banco de Reserva da Nova Zelândia (RBNZ). Se a inflação de alimentos continuar em alta, isso pode reforçar a pressão por novas altas de juros, o que tenderia a fortalecer a moeda local.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797550313.724682,
-    "titulo": "Notícias do mercado americano da investingLive: Nvidia lidera uma recuperação monstruosa do mercado de ações",
-    "titulo_original": "investingLive Americas market news wrap: Nvidia leads a monster stock market rebound",
-    "fonte": "ForexLive",
-    "publicado": "17/12 18:48",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A recuperação do mercado de ações, impulsionada pela Nvidia, ocorre em um contexto de decisões de juros pelo BCE e dados econômicos mistos nos EUA e Canadá. Se a inflação continuar acima da meta do BCE em 2028, isso pode indicar uma política monetária mais restritiva por mais tempo. A queda nos inícios de construção de moradias nos EUA pode sinalizar um arrefecimento na atividade econômica.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797593529.956018,
-    "titulo": "Ajuste deveria ter sido mais rápido, mas Brasil tem privilégios ocultos e resistência da esquerda, diz Durigan",
-    "titulo_original": "Ajuste deveria ter sido mais rápido, mas Brasil tem privilégios ocultos e resistência da esquerda, diz Durigan",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 04:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A declaração do ex-ministro aponta para dificuldades na implementação de ajustes fiscais no Brasil, sugerindo que o cenário fiscal pode ser mais complexo do que o aparente. Se essas resistências se confirmarem em futuras decisões, a trajetória da dívida pública pode ser mais desafiadora, impactando a percepção de risco do país.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797593537.667167,
-    "titulo": "Dólar cai a R$ 5,67 com apoio de exterior favorável",
-    "titulo_original": "Dólar cai a R$ 5,67 com apoio de exterior favorável - Valor Econômico",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 05:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A queda do dólar, impulsionada por fatores externos, pode indicar um aumento do apetite por risco global ou um fluxo de capital mais favorável ao Brasil. Se o cenário externo se mantiver positivo, o dólar pode continuar sua trajetória de desvalorização; caso contrário, reversões rápidas são possíveis.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797593545.11577,
-    "titulo": "Quais são os principais eventos para hoje?",
-    "titulo_original": "What are the main events for today?",
-    "fonte": "ForexLive",
-    "publicado": "18/12 04:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "Os dados de varejo do Reino Unido vieram fortes, enquanto os do Canadá são esperados em queda, indicando divergências na atividade econômica entre regiões. Se os dados canadenses confirmarem a fraqueza, isso pode reforçar a expectativa de uma política monetária mais branda por parte do Banco do Canadá, impactando o câmbio.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797593552.419035,
-    "titulo": "Membros do BCE mantêm outro aumento de taxa em jogo, pois as preocupações com a inflação persistem, mas os dados terão a palavra final",
-    "titulo_original": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
-    "fonte": "ForexLive",
-    "publicado": "18/12 07:55",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A persistência de uma postura cautelosamente hawkish por parte de membros do BCE sugere que o banco central pode continuar a priorizar o controle inflacionário. Se os próximos dados de inflação e salários indicarem uma desaceleração mais clara, a pressão por novos aumentos de juros pode diminuir; caso contrário, o risco de mais aperto monetário se mantém.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797593561.365194,
-    "titulo": "Day Trade hoje (18): Ibovespa ensaia reação e dólar futuro sofre forte queda",
-    "titulo_original": "Day Trade hoje (18): Ibovespa ensaia reação e dólar futuro sofre forte queda - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 07:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda acentuada do dólar futuro, acompanhada por uma tentativa de reação do Ibovespa, pode indicar um fluxo de capital mais favorável ao mercado doméstico. Se essa tendência se mantiver, pode sinalizar um aumento da confiança dos investidores no Brasil; reversões podem ocorrer se fatores externos ou internos mudarem.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797593561.3662624,
-    "titulo": "Ibovespa testa apetite do investidor estrangeiro após piora das projeções do BC",
-    "titulo_original": "Ibovespa testa apetite do investidor estrangeiro após piora das projeções do BC - Estadão",
-    "fonte": "Google News Acoes",
-    "publicado": "18/12 04:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia sugere que a piora nas projeções do Banco Central pode afetar o fluxo de capital estrangeiro para o Ibovespa. Se o investidor estrangeiro demonstrar aversão, o índice pode sofrer pressão; caso contrário, pode indicar resiliência do mercado brasileiro a notícias negativas.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797593561.3679807,
-    "titulo": "Qualcomm confirma cortes de empregos em meio à queda no mercado de chips para smartphones",
-    "titulo_original": "Qualcomm confirma cortes de empregos em meio à queda no mercado de chips para smartphones",
-    "fonte": "Money Times",
-    "publicado": "18/12 07:56",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A confirmação de cortes de empregos pela Qualcomm reflete um cenário de desaceleração em um setor tecnológico específico. Se essa tendência se espalhar por outros setores de tecnologia ou impactar a demanda global, pode sinalizar uma desaceleração mais ampla da atividade econômica.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797599750.9284327,
-    "titulo": "Juros futuros se ajustam na estabilidade com exterior e definições do governo no radar",
-    "titulo_original": "Juros futuros se ajustam na estabilidade com exterior e definições do governo no radar",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 09:43",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A estabilidade dos juros futuros reflete a cautela do mercado diante de fatores externos e a expectativa por definições da política econômica doméstica. Se o novo governo apresentar um plano fiscal mais claro e crível, isso pode pressionar as taxas para baixo; caso contrário, a incerteza pode sustentar juros mais altos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797599762.2644887,
-    "titulo": "Banco Central do Japão eleva juros ao maior nível em 31 anos e sinaliza novas altas em meio a riscos para o iene",
-    "titulo_original": "Banco Central do Japão eleva juros ao maior nível em 31 anos e sinaliza novas altas em meio a riscos para o iene",
-    "fonte": "Money Times",
-    "publicado": "18/12 09:05",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A decisão do Banco do Japão de elevar juros e sinalizar novas altas, em resposta à inflação impulsionada pela desvalorização do iene, pode influenciar o apetite por risco global e o fluxo de capitais. Se outros bancos centrais seguirem um aperto monetário mais agressivo, isso pode levar a um cenário de juros globais mais altos, impactando mercados emergentes.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797607114.431524,
-    "titulo": "Tesouro Direto tem alta nas taxas dos títulos mais longos nesta sexta",
-    "titulo_original": "Tesouro Direto tem alta nas taxas dos títulos mais longos nesta sexta",
-    "fonte": "InvestNews",
-    "publicado": "18/12 09:52",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta nas taxas dos títulos mais longos do Tesouro Direto sugere que os investidores estão precificando um cenário de juros mais elevados por um período prolongado ou buscando maior prêmio pelo risco de prazo. Se a Selic se mantiver em patamares elevados, isso pode continuar a pressionar o custo de capital para empresas e o endividamento do governo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797607121.8278441,
-    "titulo": "Taxas de juros ficam no zero a zero com dólar fraco e cenário fiscal",
-    "titulo_original": "Taxas de juros ficam no zero a zero com dólar fraco e cenário fiscal - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 09:29",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A afirmação de que 'taxas de juros ficam no zero a zero' é uma simplificação, pois as taxas de juros sempre possuem algum valor. No entanto, a notícia aponta para uma dinâmica onde o cenário fiscal e a força do dólar parecem estar anulando outros fatores que poderiam mover as taxas. Se o cenário fiscal se deteriorar ou o dólar se fortalecer, isso pode alterar essa dinâmica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797607129.2390997,
-    "titulo": "Medidas de ajuste aprovadas em 2026 são insuficientes para estabilizar dívida pública, diz IFI",
-    "titulo_original": "Medidas de ajuste aprovadas em 2026 são insuficientes para estabilizar dívida pública, diz IFI",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 11:57",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A avaliação da IFI de que as medidas de ajuste fiscal são insuficientes para estabilizar a dívida pública é um sinal de alerta para a sustentabilidade fiscal do país. Se a dívida pública continuar em trajetória de alta, isso pode levar a um aumento do risco-país, pressionar as taxas de juros e dificultar o acesso a crédito, impactando negativamente a atividade econômica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797607136.7993486,
-    "titulo": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70 - InfoMoney",
-    "titulo_original": "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70 - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 11:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "As projeções de câmbio para um horizonte de médio prazo refletem as expectativas do mercado sobre fatores como política monetária, cenário fiscal e fluxo de capitais. Uma variação tão ampla nas projeções indica incertezas significativas sobre o futuro do real frente ao dólar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797607149.2879517,
-    "titulo": "De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita",
-    "titulo_original": "De janeiro a novembro, arrecadação é de R$ 7,397 bi com dividendos do IRRF, diz Receita",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 12:06",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A arrecadação com IRRF sobre dividendos abaixo do esperado indica uma menor distribuição de lucros pelas empresas ou um impacto menor da tributação do que o projetado pelo governo. Se essa tendência se mantiver, pode haver pressão sobre as contas públicas e a necessidade de buscar outras fontes de receita ou cortes de gastos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797607149.2891517,
-    "titulo": "Bradesco lança simulador da reforma tributária para apoiar gestão de PMEs",
-    "titulo_original": "Bradesco lança simulador da reforma tributária para apoiar gestão de PMEs",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 12:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O lançamento de um simulador da reforma tributária pelo Bradesco demonstra a relevância e a complexidade das mudanças fiscais em curso. Se a ferramenta for amplamente utilizada, pode ajudar a mitigar incertezas para as PMEs e facilitar a adaptação ao novo sistema tributário, o que pode ter efeitos positivos na atividade econômica.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797607149.2903576,
-    "titulo": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
-    "titulo_original": "Bolsa recua com realização de lucros e incertezas fiscais; dólar sobe",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 09:49",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda da bolsa e a alta do dólar, associadas a incertezas fiscais, indicam que o mercado está precificando um risco maior no cenário doméstico. Se as incertezas fiscais se aprofundarem, isso pode levar a uma maior fuga de capitais e pressionar ainda mais o câmbio e os ativos de risco.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797607149.2917452,
-    "titulo": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
-    "titulo_original": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
-    "fonte": "Money Times",
-    "publicado": "18/12 11:33",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A redução dos juros e o aumento do teto no programa Minha Casa, Minha Vida são medidas que visam estimular o setor de construção civil e o mercado imobiliário. Se o impacto no poder de compra das famílias for efetivo, isso pode ter um efeito positivo na atividade econômica e no consumo, especialmente para empresas do setor.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797607149.292922,
-    "titulo": "Fundo do BTG arremata 650 km de estradas na Bahia",
-    "titulo_original": "Fundo do BTG arremata 650 km de estradas na Bahia",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 11:10",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia indica um investimento privado em infraestrutura rodoviária, o que pode ser positivo para a atividade econômica local. A relevância para o mercado financeiro em geral dependerá da escala e frequência de tais investimentos e de seu impacto na eficiência logística do país.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797607149.2940617,
-    "titulo": "Secretário de Comércio dos EUA ataca integrantes do governo Trump e se defende no escândalo Nvidia",
-    "titulo_original": "Secretário de Comércio dos EUA ataca integrantes do governo Trump e se defende no escândalo Nvidia",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 10:44",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A notícia trata de disputas internas e defesas em um contexto de investigação nos EUA, o que pode gerar ruído político. Embora envolva o setor de tecnologia e exportações, não há um impacto direto e imediato nos canais macroeconômicos de juros, inflação, atividade ou fluxo de capital, a menos que a investigação resulte em sanções ou mudanças regulatórias significativas.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797607149.295213,
-    "titulo": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
-    "titulo_original": "Wall Street tem tom misto em dia de ‘triple witching’; Nasdaq cai sob pressão de Micron",
-    "fonte": "Money Times",
-    "publicado": "18/12 11:41",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O dia de 'triple witching' é conhecido por aumentar a volatilidade no mercado de ações. A pressão sobre o Nasdaq, especificamente ligada à Micron, indica um movimento setorial específico. A relevância macroeconômica dependerá se essa pressão se generalizar ou se houver alguma notícia fundamental por trás do movimento da Micron.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797612351.3787706,
-    "titulo": "Brasil registra déficit em conta corrente de US$ 4,4 bi em novembro, diz BC",
-    "titulo_original": "Brasil registra déficit em conta corrente de US$ 4,4 bi em novembro, diz BC",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 09:18",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Um déficit em conta corrente pode indicar uma maior necessidade de financiamento externo ou uma saída de capitais, o que pode pressionar o câmbio. Se o déficit continuar a crescer e ultrapassar as expectativas, pode haver maior volatilidade no mercado de câmbio e menor atratividade para investimentos de longo prazo no país.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797612356.9656672,
-    "titulo": "Arrecadação federal cresce 6,8% em novembro com ajuda de ganhos atípicos e marca recorde para o mês",
-    "titulo_original": "Arrecadação federal cresce 6,8% em novembro com ajuda de ganhos atípicos e marca recorde para o mês",
-    "fonte": "Money Times",
-    "publicado": "18/12 11:29",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento na arrecadação federal, mesmo com ganhos atípicos, pode aliviar a pressão sobre as contas públicas e potencialmente reduzir a necessidade de cortes de gastos ou aumento de impostos. Se esses ganhos se mostrarem sustentáveis, podem contribuir para um cenário fiscal mais positivo; caso contrário, o impacto no quadro fiscal geral pode ser limitado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797612362.6993191,
-    "titulo": "Fux determina que PGR e TJs se manifestem com urgência sobre proposta de acordo para socorrer BRB",
-    "titulo_original": "Fux determina que PGR e TJs se manifestem com urgência sobre proposta de acordo para socorrer BRB",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 12:48",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão do ministro Fux sobre o BRB pode ter implicações na estabilidade do sistema financeiro local, especialmente se envolver recursos públicos. Se o acordo for homologado e trouxer alívio para o banco, pode sinalizar uma intervenção governamental para estabilizar instituições financeiras; caso contrário, pode gerar incertezas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797612368.2959206,
-    "titulo": "Dólar sobe ante o real com aprovação do Orçamento de 2027 no radar",
-    "titulo_original": "Dólar sobe ante o real com aprovação do Orçamento de 2027 no radar - CNN Brasil",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 09:42",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação do Orçamento de 2027 pode trazer maior clareza sobre as despesas e receitas futuras do governo, influenciando a percepção de risco fiscal. Se a aprovação ocorrer com um cenário fiscal mais apertado do que o esperado, pode manter a pressão de alta sobre o dólar; se o orçamento for mais flexível, pode haver alívio no câmbio.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797612375.4993622,
-    "titulo": "Units da Raízen têm forte queda em estreia de negociações após fim de recuperação extrajudicial",
-    "titulo_original": "Units da Raízen têm forte queda em estreia de negociações após fim de recuperação extrajudicial",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 13:07",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A forte queda das units da Raízen pode indicar uma precificação do mercado à nova estrutura de capital e dívida após a recuperação extrajudicial. Se a empresa conseguir demonstrar solidez na nova estrutura, a tendência de queda pode se estabilizar; caso contrário, novas pressões vendedoras podem surgir.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797612375.501285,
-    "titulo": "Saldo estrangeiro na B3 encolhe quase 74% desde o fim de outubro",
-    "titulo_original": "Saldo estrangeiro na B3 encolhe quase 74% desde o fim de outubro",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 12:46",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A expressiva redução do saldo estrangeiro na bolsa brasileira indica uma saída de capital, o que pode pressionar o mercado de renda variável. Se essa tendência de retirada de capital persistir, pode impactar negativamente o Ibovespa e outros ativos de risco no Brasil.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797612375.5030553,
-    "titulo": "Resumo de notícias europeias: Ueda do BoJ decepciona os falcões, formuladores de políticas do BCE mantêm alta de juros em 2027 em pauta",
-    "titulo_original": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
-    "fonte": "ForexLive",
-    "publicado": "18/12 09:39",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A postura do BoJ pode sinalizar uma divergência nas políticas monetárias globais, enquanto a discussão do BCE sobre uma alta futura em 2027 sugere que a inflação ainda é uma preocupação relevante na zona do euro. Se os dados econômicos subsequentes confirmarem a persistência inflacionária, o BCE pode endurecer o discurso, impactando o apetite por risco global.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797612375.5048456,
-    "titulo": "Dólar ‘casado’ tem leve piora e sinaliza saída de capital nesta sexta",
-    "titulo_original": "Dólar ‘casado’ tem leve piora e sinaliza saída de capital nesta sexta",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 12:58",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A piora do dólar casado sugere uma saída de capital, o que pode aumentar a volatilidade no câmbio. Se essa tendência de saída se intensificar, pode haver pressão de alta sobre o dólar; se a saída for contida, o impacto pode ser limitado, especialmente considerando a queda do dólar à vista no mesmo dia.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797612375.5066657,
-    "titulo": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior",
-    "titulo_original": "Ibovespa recua em meio à liquidez reduzida e cautela no Brasil e no exterior - Valor Econômico",
-    "fonte": "Google News Acoes",
-    "publicado": "18/12 10:39",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A queda do Ibovespa em um contexto de baixa liquidez e cautela global sugere um sentimento de aversão ao risco. Se a cautela internacional se intensificar, pode pressionar ainda mais o índice; se a liquidez aumentar e o cenário externo melhorar, o Ibovespa pode encontrar suporte.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797612375.5084643,
-    "titulo": "Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai",
-    "titulo_original": "Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai - G1",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 09:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A leve alta do dólar, atrelada a dados do setor externo e ao quadro fiscal, sugere que preocupações com a balança de pagamentos e a saúde fiscal do país continuam a influenciar o câmbio. Se os dados do setor externo forem negativos ou o quadro fiscal se deteriorar, o dólar pode continuar sua trajetória de alta, pressionando o Ibovespa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797612375.5102618,
-    "titulo": "Braskem (BRKM5) ganha 30 dias para formalizar adesões e apresentar plano definitivo de recuperação extrajudicial",
-    "titulo_original": "Braskem (BRKM5) ganha 30 dias para formalizar adesões e apresentar plano definitivo de recuperação extrajudicial",
-    "fonte": "Money Times",
-    "publicado": "18/12 10:41",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia trata de um processo específico de recuperação extrajudicial de uma empresa. A prorrogação do prazo não implica em uma nova decisão fiscal ou regulatória com impacto macroeconômico explícito, mas sim em uma continuidade do processo já em andamento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797618650.3811772,
-    "titulo": "Lula leva Trabuco à Expocatadores e diz: 'um metalúrgico e um banqueiro vão resolver os problemas do país'",
-    "titulo_original": "Lula leva Trabuco à Expocatadores e diz: 'um metalúrgico e um banqueiro vão resolver os problemas do país'",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 14:11",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A declaração do presidente Lula sobre a necessidade de ajuste fiscal e a presença de Luiz Carlos Trabuco em um evento público sinalizam uma tentativa de alinhar a comunicação do governo com a responsabilidade fiscal. Se o futuro ministro da Fazenda mantiver essa postura de austeridade, isso pode indicar um cenário de controle de gastos mais rigoroso no próximo mandato.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797618655.4612086,
-    "titulo": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
-    "titulo_original": "Conta de luz sobe quase o dobro da inflação em 2026 apesar de alívios temporários",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 14:12",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento da conta de luz acima da inflação geral indica uma pressão adicional sobre o orçamento das famílias, impactando diretamente o custo de vida. Se os subsídios continuarem a crescer, isso pode gerar um ônus fiscal significativo, a menos que haja uma reestruturação nos custos de energia ou nas fontes de financiamento.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797618660.6907618,
-    "titulo": "Fed de NY considera necessário aumentar ainda mais as taxas - Monitor Mercantil",
-    "titulo_original": "Fed de NY considera necessário aumentar ainda mais as taxas - Monitor Mercantil",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 13:09",
-    "relevancia": "ALTA",
-    "canais_afetados": [
       "juros"
     ],
     "origem": "externa",
-    "leitura_critica": "A indicação do Fed de Nova York sobre a necessidade de aumentar ainda mais as taxas de juros sugere uma postura mais hawkish em relação à política monetária. Se essa visão prevalecer nas decisões futuras do Fed, isso pode levar a um cenário de juros mais altos por mais tempo, impactando mercados globais.",
+    "leitura_critica": "Se o dado do PCE vier acima das expectativas, o Federal Reserve pode manter um tom mais hawkish, com potencial de valorização do dólar e aumento dos rendimentos de títulos de curto prazo. Caso contrário, um resultado mais baixo pode reforçar a ideia de que a inflação está próxima do pico, abrindo espaço para discussões sobre o fim do ciclo de aperto.",
     "is_stocks": false
   },
   {
-    "_timestamp": 1797618666.0867407,
-    "titulo": "Bolsas da Europa fecham em alta de olho na trajetória dos juros",
-    "titulo_original": "Bolsas da Europa fecham em alta de olho na trajetória dos juros",
-    "fonte": "Money Times",
-    "publicado": "18/12 14:18",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A alta das bolsas europeias, atenta à trajetória dos juros e à inflação, sugere que o mercado está precificando um cenário de política monetária restritiva. Se os bancos centrais sinalizarem uma manutenção das taxas elevadas por mais tempo, isso pode limitar o ímpeto de alta dos mercados acionários no curto prazo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797618672.737856,
-    "titulo": "Bolsas em NY ganham fôlego e ativos locais rondam estabilidade em dia de baixa liquidez",
-    "titulo_original": "Bolsas em NY ganham fôlego e ativos locais rondam estabilidade em dia de baixa liquidez",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 14:02",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A alta em Nova York, em um dia de baixa liquidez, pode ser influenciada por fatores técnicos de mercado, como o vencimento de opções. A estabilidade dos ativos locais, apesar do movimento externo, sugere que os investidores brasileiros podem estar aguardando mais clareza sobre o cenário doméstico, especialmente em relação à trajetória dos juros.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797625848.771872,
-    "titulo": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
-    "titulo_original": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
-    "fonte": "InvestNews",
-    "publicado": "18/12 12:51",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A redução dos juros e o aumento dos limites de financiamento no Minha Casa, Minha Vida tendem a estimular o setor imobiliário e beneficiar ações de incorporadoras. Se as condições de crédito se mantiverem favoráveis, o setor pode apresentar um desempenho positivo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797625855.2735004,
-    "titulo": "Tesouro Nacional projeta necessidade líquida de financiamento de cerca de R$ 2,171 trilhões em 2027",
-    "titulo_original": "Tesouro Nacional projeta necessidade líquida de financiamento de cerca de R$ 2,171 trilhões em 2027",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 16:54",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de alta necessidade de financiamento do Tesouro Nacional em 2027 indica que o governo precisará captar um volume significativo de recursos. Se a emissão de títulos for maior que o esperado, pode haver pressão sobre as taxas de juros de longo prazo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797625862.6522872,
-    "titulo": "Tesouro quer reduzir emissão de títulos atrelados à Selic e ampliar presença internacional",
-    "titulo_original": "Tesouro quer reduzir emissão de títulos atrelados à Selic e ampliar presença internacional",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 16:04",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A intenção do Tesouro de reduzir a emissão de títulos atrelados à Selic e buscar maior presença internacional indica uma estratégia de diversificação da dívida pública. Se bem-sucedida, essa medida pode reduzir a dependência de juros domésticos e atrair capital estrangeiro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797625869.2509382,
-    "titulo": "Portos estimam déficit de 20 mil trabalhadores com fim da escala 6x1",
-    "titulo_original": "Portos estimam déficit de 20 mil trabalhadores com fim da escala 6x1",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 16:49",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A mudança na escala de trabalho portuária exigirá um ajuste significativo na mão de obra, o que pode gerar custos adicionais para o setor. Se a contratação não for eficiente, pode haver gargalos operacionais que afetem a logística de importação e exportação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797625876.0706093,
-    "titulo": "Frango pode decolar, mas suíno enfrenta ameaça de tarifas que podem chegar a 40%: o que esperar das proteínas em 2027?",
-    "titulo_original": "Frango pode decolar, mas suíno enfrenta ameaça de tarifas que podem chegar a 40%: o que esperar das proteínas em 2027?",
-    "fonte": "Money Times",
-    "publicado": "18/12 16:15",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia aponta para cenários divergentes para as proteínas animais em 2027, com o frango em posição favorável e o suíno sob ameaça de tarifas. Se as tarifas sobre o suíno forem implementadas, o setor pode ter sua competitividade internacional afetada.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797631254.5265713,
-    "titulo": "BC cria trava de segurança para dinheiro que entra na conta em horário noturno em fim de semana e feriado",
-    "titulo_original": "BC cria trava de segurança para dinheiro que entra na conta em horário noturno em fim de semana e feriado",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 18:45",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A criação dessa trava de segurança pelo Banco Central visa aumentar a proteção em transações fora do horário comercial. Se essa medida for eficaz em prevenir fraudes, pode aumentar a confiança dos usuários em transações noturnas e de fim de semana. Caso contrário, pode gerar inconvenientes sem um benefício claro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797631259.9703777,
-    "titulo": "Impacto do pacote fiscal é metade do que o governo projeta, diz IFI",
-    "titulo_original": "Impacto do pacote fiscal é metade do que o governo projeta, diz IFI",
-    "fonte": "Folha Mercado",
-    "publicado": "18/12 13:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Há uma divergência significativa entre as projeções da IFI e do governo sobre o impacto do pacote fiscal. Se a IFI estiver correta, o ajuste nas contas públicas será menor do que o esperado, o que pode gerar preocupações fiscais. Caso as projeções do governo se concretizem, o impacto será mais positivo do que o estimado pela IFI.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797631265.3861535,
-    "titulo": "Boletim Cambial (18/12): Euro e Dólar PTAX - TradeMap",
-    "titulo_original": "Boletim Cambial (18/12): Euro e Dólar PTAX - TradeMap",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 13:40",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "Este boletim cambial fornece dados sobre a cotação do Euro e do Dólar PTAX. Se os valores apresentarem volatilidade significativa, isso pode indicar movimentos de mercado influenciados por juros ou outros fatores. Acompanhar a evolução desses câmbios é importante para entender o fluxo de capital.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797631273.208641,
-    "titulo": "Fazenda diz que acordo para o BRB não faz União assumir obrigações financeiras",
-    "titulo_original": "Fazenda diz que acordo para o BRB não faz União assumir obrigações financeiras",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 18:50",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia detalha uma decisão fiscal concreta que visa equacionar passivos de um banco regional. Se o acordo for efetivamente implementado sem novas obrigações para a União, isso pode ser visto como uma gestão fiscal prudente. Caso surjam custos não previstos futuramente, a análise sobre a eficácia da decisão precisará ser revista.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797631279.7714765,
-    "titulo": "Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice",
-    "titulo_original": "Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice",
-    "fonte": "Money Times",
-    "publicado": "18/12 18:53",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação do Orçamento de 2027 gerou temores fiscais, mas o Ibovespa conseguiu fechar em leve alta, indicando uma possível resiliência do mercado ou influência de outros fatores. Se os temores fiscais se intensificarem nas próximas semanas, isso pode pressionar o índice para baixo; caso contrário, a estabilidade pode ser mantida.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797631279.7734973,
-    "titulo": "Petrobras Sustenta Ibovespa nos 165 Mil Pontos e Dólar Cai a R$ 5,66 - Forbes Brasil",
-    "titulo_original": "Petrobras Sustenta Ibovespa nos 165 Mil Pontos e Dólar Cai a R$ 5,66 - Forbes Brasil",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 18:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A performance da Petrobras teve um papel crucial na sustentação do Ibovespa, enquanto o dólar apresentou queda. Se a Petrobras continuar a apresentar resultados positivos, isso pode manter o índice em patamares elevados; se o dólar seguir em queda, isso pode indicar um fluxo de capital mais favorável ao real.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797631279.7752364,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa tem leve recuo; PETR4 sobe e VALE3 cai - InfoMoney",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa tem leve recuo; PETR4 sobe e VALE3 cai - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "18/12 15:38",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A bolsa brasileira apresentou um leve recuo, com movimentos divergentes entre as principais ações. Se a PETR4 continuar sua trajetória de alta, isso pode impulsionar o índice; caso a VALE3 siga em queda, isso pode limitar a recuperação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797631279.7769825,
-    "titulo": "Ibovespa destoa de ativos locais e fecha estável em dia de vencimento de opções - Valor Econômico",
-    "titulo_original": "Ibovespa destoa de ativos locais e fecha estável em dia de vencimento de opções - Valor Econômico",
-    "fonte": "Google News Acoes",
-    "publicado": "18/12 18:21",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O vencimento de opções pode ter gerado volatilidade em outros ativos locais, enquanto o Ibovespa permaneceu estável. Se o vencimento de opções continuar a influenciar o mercado, pode haver oscilações nos próximos dias. Caso contrário, a estabilidade do Ibovespa pode ser um indicativo de consolidação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797631279.7786908,
-    "titulo": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
-    "titulo_original": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 16:38",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O acompanhamento ao vivo da cotação do dólar é fundamental para entender o comportamento do mercado de câmbio. Se a taxa de juros doméstica ou externa sofrer alterações, isso pode impactar diretamente a cotação do dólar. A volatilidade observada pode indicar incertezas econômicas ou mudanças nas expectativas de juros.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797636658.7934957,
-    "titulo": "Moedas Globais: dólar sobe com aposta de juros mais altos em 2027; iene perde força",
-    "titulo_original": "Moedas Globais: dólar sobe com aposta de juros mais altos em 2027; iene perde força - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "18/12 18:56",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A expectativa de juros mais altos em 2027 nos EUA, refletida na valorização do dólar e na desvalorização do iene, sugere um cenário de aperto monetário mais prolongado. Se essa perspectiva se confirmar, pode haver pressão sobre moedas de países emergentes e um fluxo de capital para ativos em dólar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797636667.9241188,
-    "titulo": "Trump ameaça retirar tropas a menos que Coreia do Sul pague mais aos EUA",
-    "titulo_original": "Trump ameaça retirar tropas a menos que Coreia do Sul pague mais aos EUA",
-    "fonte": "Valor Economico",
-    "publicado": "18/12 19:27",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A declaração de Trump intensifica a pressão sobre a Coreia do Sul, vinculando a presença militar a questões comerciais. Se a ameaça se concretizar, pode haver um reajuste nas relações diplomáticas e de segurança na região, com potenciais reflexos em mercados globais de forma indireta.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797636677.1314368,
-    "titulo": "Houthis atacam instalações de petróleo, gás e energia na Arábia Saudita",
-    "titulo_original": "Houthis atacam instalações de petróleo, gás e energia na Arábia Saudita - InfoMoney",
-    "fonte": "Google News Commodities",
-    "publicado": "18/12 19:33",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "Os ataques dos Houthis a instalações de energia na Arábia Saudita representam um risco geopolítico que pode afetar a oferta global de petróleo. Se os ataques se intensificarem ou afetarem a produção de forma significativa, os preços do petróleo podem sofrer alta volatilidade.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797636683.210864,
-    "titulo": "Novo primeiro-ministro diz que Israel vai ficar em Gaza por muito tempo",
-    "titulo_original": "Novo primeiro-ministro diz que Israel vai ficar em Gaza por muito tempo - Folha de S.Paulo",
+    "_timestamp": 1797850869.4009452,
+    "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
+    "titulo_original": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo - CNN Brasil",
     "fonte": "Google News Geopolitica",
-    "publicado": "18/12 19:08",
-    "relevancia": "MEDIA",
+    "publicado": "20/12 12:01",
+    "relevancia": "ALTA",
     "canais_afetados": [],
     "origem": "externa",
-    "leitura_critica": "A declaração do novo primeiro-ministro de Israel sobre a permanência prolongada em Gaza sugere uma intensificação do conflito e uma possível reconfiguração geopolítica na região. Isso pode gerar instabilidade e impactar mercados que dependem da estabilidade do Oriente Médio.",
+    "leitura_critica": "A escalada de ataques pelo Irã na região do Estreito de Ormuz representa um risco significativo para o abastecimento global de petróleo, podendo gerar volatilidade nos preços da commodity e impactar a inflação global. A notícia não especifica um impacto direto nos canais de análise, mas a ameaça ao petróleo é um fator de risco.",
     "is_stocks": false
   },
   {
-    "_timestamp": 1797636690.201534,
-    "titulo": "Notícias do mercado americano: Ações continuam a recuperação, dólar sobe",
-    "titulo_original": "investingLive Americas market news wrap: Stocks continue the comeback, USD climbs",
+    "_timestamp": 1797850875.9741044,
+    "titulo": "China sinaliza maior impulso fiscal para 2027 e dá um aceno a um yuan gradualmente mais forte",
+    "titulo_original": "China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan",
     "fonte": "ForexLive",
-    "publicado": "18/12 19:03",
+    "publicado": "20/12 18:39",
     "relevancia": "ALTA",
     "canais_afetados": [
-      "juros"
+      "juros",
+      "fluxo_capital"
     ],
     "origem": "externa",
-    "leitura_critica": "A recuperação das bolsas americanas ocorre em paralelo com a alta do dólar e a indicação de que a política monetária pode precisar ser mais restritiva. Se o Federal Reserve sinalizar mais aumentos de juros, isso pode pressionar os mercados de renda variável e fortalecer ainda mais o dólar.",
+    "leitura_critica": "Um impulso fiscal maior na China pode levar a um aumento na oferta de títulos do governo, pressionando os rendimentos para cima, mesmo com cortes de juros. A menção a um yuan mais forte pode beneficiar moedas de países que são proxies da China, como o dólar australiano.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797850875.9745126,
+    "titulo": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+    "titulo_original": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+    "fonte": "Folha Mercado",
+    "publicado": "20/12 16:37",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "As novas restrições à exportação de chips pelos EUA podem intensificar as tensões comerciais com a China e afetar o setor de semicondutores globalmente. Se a China reagir com medidas retaliatórias, isso pode impactar o fluxo de capital e a atividade econômica em ambos os países.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797850875.9749887,
+    "titulo": "Senado dos EUA aprova pacote de restrições a chips da China; Câmara enfrenta votação de dois terços na segunda-feira",
+    "titulo_original": "US Senate clears China chip curbs package, House faces two-thirds vote Monday",
+    "fonte": "ForexLive",
+    "publicado": "20/12 18:28",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A aprovação do pacote de restrições a chips pela Câmara dos Representantes colocaria controles mais rígidos em vigor antes do final do ano. Isso pode gerar pressão sobre ações de empresas de semicondutores e aumentar as tensões comerciais entre EUA e China.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797850875.9753673,
+    "titulo": "Ibovespa B3 fecha praticamente estável no dia e na semana; dólar cai a R$ 5,65",
+    "titulo_original": "Ibovespa B3 fecha praticamente estável no dia e na semana; dólar cai a R$ 5,65 - Bora Investir",
+    "fonte": "Google News Acoes",
+    "publicado": "18/12 19:02",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A estabilidade do Ibovespa sugere um mercado sem direcionamento claro, enquanto a queda do dólar pode ser influenciada por fatores externos ou fluxo de capital. A ausência de um motivo explícito para a estabilidade ou queda limita uma leitura mais aprofundada.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797850875.9758277,
+    "titulo": "Relatório do Banco Mundial aponta que concentração da B3 aumenta risco sistêmico",
+    "titulo_original": "Relatório do Banco Mundial aponta que concentração da B3 aumenta risco sistêmico - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "20/12 21:56",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A concentração da B3 é um fator estrutural que pode aumentar a volatilidade do mercado. Se o Banco Mundial sugere medidas para mitigar esse risco, isso pode ser interpretado como uma potencial intervenção regulatória futura, mas a notícia em si não detalha uma decisão concreta.",
     "is_stocks": true
   }
 ]
