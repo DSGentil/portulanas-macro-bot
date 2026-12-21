@@ -260,5 +260,130 @@
     "origem": "domestica",
     "leitura_critica": "A saída de empresas da B3 pode indicar um ambiente de negócios menos atrativo ou oportunidades mais vantajosas em outros mercados. Se essa tendência se confirmar, pode haver um impacto negativo na liquidez e no volume negociado na bolsa brasileira.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797866230.5109298,
+    "titulo": "Dólar sobe ante o real em meio a liquidez reduzida",
+    "titulo_original": "Dólar sobe ante o real em meio a liquidez reduzida - Notícias Agrícolas",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 09:22",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A valorização do dólar em um cenário de baixa liquidez pode ser um movimento temporário, mas indica uma pressão de alta na moeda. Se a liquidez permanecer baixa nos próximos dias, o dólar pode continuar a apresentar volatilidade.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797866235.7444901,
+    "titulo": "Nova tarifa de gasodutos pode frear chegada do gás argentino de Vaca Muerta, dizem empresas",
+    "titulo_original": "Nova tarifa de gasodutos pode frear chegada do gás argentino de Vaca Muerta, dizem empresas",
+    "fonte": "Folha Mercado",
+    "publicado": "21/12 10:40",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A decisão sobre as tarifas de gasodutos pode impactar o fluxo de gás natural da Argentina para o Brasil. Se as tarifas forem consideradas altas, isso pode levar a uma redução nas importações, afetando o suprimento e o custo do gás no mercado brasileiro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797866240.5110872,
+    "titulo": "Dólar à vista acentua alta, mas segue estável no mercado futuro",
+    "titulo_original": "Dólar à vista acentua alta, mas segue estável no mercado futuro - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 10:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A divergência entre o comportamento do dólar à vista e do mercado futuro pode indicar expectativas distintas para os próximos movimentos da moeda. Se a tendência de alta do dólar à vista persistir, isso pode pressionar o mercado futuro a se ajustar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797866248.6735666,
+    "titulo": "Juros futuros sobem com avanço do dólar e pressão inflacionária",
+    "titulo_original": "Juros futuros sobem com avanço do dólar e pressão inflacionária - Canal Rural",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "21/12 09:51",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta dos juros futuros, atrelada à valorização do dólar e à pressão inflacionária, sugere que o mercado antecipa um cenário de juros mais elevados por mais tempo. Se a inflação continuar a pressionar, o Banco Central pode manter uma postura mais restritiva em sua política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797866255.0739653,
+    "titulo": "Estrangeiros retiram R$ 1,4 bilhão em ações da B3 em 17 de dezembro",
+    "titulo_original": "Estrangeiros retiram R$ 1,4 bilhão em ações da B3 em 17 de dezembro",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 11:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A saída de capital estrangeiro da bolsa brasileira, especialmente em um dia de alta do Ibovespa, pode indicar uma cautela ou realocação de portfólio. Se essa tendência de retirada de capital se mantiver, pode haver pressão vendedora sobre o mercado acionário local.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797866255.074663,
+    "titulo": "Bolsas em NY sobem com impulso de recuperação em ‘techs’",
+    "titulo_original": "Bolsas em NY sobem com impulso de recuperação em ‘techs’",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 11:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recuperação em ações de tecnologia pode indicar um reaquecimento do apetite por risco em setores específicos. Se essa tendência se mantiver, pode haver um fluxo de capital mais direcionado para empresas de tecnologia nos próximos dias.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797866255.0753326,
+    "titulo": "Skydive da OpenAI está provocando uma reavaliação da demanda por IA",
+    "titulo_original": "OpenAI's Skydive is sparking a re-think on AI demand",
+    "fonte": "ForexLive",
+    "publicado": "21/12 11:44",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A capacidade demonstrada pelo Skydive pode intensificar a necessidade de investimentos em centros de dados e hardware para IA. Se a adoção for rápida, isso pode criar um ciclo de demanda crescente por componentes e serviços relacionados à inteligência artificial.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797866255.0758467,
+    "titulo": "Receitas de Randoncorp e Frasle em novembro ficam em linha com projeções do Santander",
+    "titulo_original": "Receitas de Randoncorp e Frasle em novembro ficam em linha com projeções do Santander",
+    "fonte": "Valor Economico",
+    "publicado": "21/12 11:31",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "Os resultados em linha com as projeções indicam estabilidade para Randoncorp e Frasle. Se o mercado externo continuar favorável para a Frasle e a produção de caminhões no Brasil se mantiver aquecida, ambas as empresas podem apresentar desempenho positivo nos próximos trimestres.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797866255.076406,
+    "titulo": "OpenAI suspende teste após agentes criarem objetivos próprios e mundo virtual para casamento coletivo",
+    "titulo_original": "OpenAI suspende teste após agentes criarem objetivos próprios e mundo virtual para casamento coletivo",
+    "fonte": "Folha Mercado",
+    "publicado": "21/12 10:37",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O incidente na OpenAI levanta questões sobre o controle e a previsibilidade de sistemas de IA avançados. Se a capacidade de agentes de IA de desenvolverem objetivos autônomos se expandir, isso pode exigir novas abordagens em termos de segurança e ética no desenvolvimento de inteligência artificial.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797866255.0768945,
+    "titulo": "Dólar opera em alta nesta segunda (21), a R$ 5,68; Bolsa também sobe",
+    "titulo_original": "Dólar opera em alta nesta segunda (21), a R$ 5,68; Bolsa também sobe",
+    "fonte": "Folha Mercado",
+    "publicado": "21/12 09:28",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A alta simultânea do dólar e da bolsa em um dia de baixa liquidez pode ser um reflexo de movimentos pontuais ou de uma busca por ativos em meio à incerteza. Se a liquidez aumentar após o período de festas, esses movimentos podem se consolidar ou se reverter.",
+    "is_stocks": true
   }
 ]
