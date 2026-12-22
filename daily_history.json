@@ -1,192 +1,5 @@
 [
   {
-    "_timestamp": 1797850851.347212,
-    "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
-    "titulo_original": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
-    "fonte": "Folha Mercado",
-    "publicado": "20/12 19:17",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O adiamento da reforma tributária impacta diretamente as contas públicas, aumentando o déficit projetado para 2027. Se o governo conseguir mitigar esse impacto com outras medidas fiscais, a pressão sobre a dívida pública pode ser menor; caso contrário, a necessidade de ajustes adicionais se torna mais premente.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797850856.6965826,
-    "titulo": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
-    "titulo_original": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
-    "fonte": "Folha Mercado",
-    "publicado": "20/12 12:29",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva de um 2027 desafiador para a indústria de transformação, com juros altos e outros fatores adversos, sugere uma continuidade da desaceleração econômica. Se os juros permanecerem elevados, isso pode inibir ainda mais o investimento e o consumo, impactando negativamente a atividade e o emprego.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797850862.9973478,
-    "titulo": "Prévia do PCE dos EUA: inflação central perto do pico ou ainda subindo, enquanto o caminho de alta de juros do Fed é testado",
-    "titulo_original": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
-    "fonte": "ForexLive",
-    "publicado": "20/12 19:11",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Se o dado do PCE vier acima das expectativas, o Federal Reserve pode manter um tom mais hawkish, com potencial de valorização do dólar e aumento dos rendimentos de títulos de curto prazo. Caso contrário, um resultado mais baixo pode reforçar a ideia de que a inflação está próxima do pico, abrindo espaço para discussões sobre o fim do ciclo de aperto.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797850869.4009452,
-    "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
-    "titulo_original": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo - CNN Brasil",
-    "fonte": "Google News Geopolitica",
-    "publicado": "20/12 12:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A escalada de ataques pelo Irã na região do Estreito de Ormuz representa um risco significativo para o abastecimento global de petróleo, podendo gerar volatilidade nos preços da commodity e impactar a inflação global. A notícia não especifica um impacto direto nos canais de análise, mas a ameaça ao petróleo é um fator de risco.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797850875.9741044,
-    "titulo": "China sinaliza maior impulso fiscal para 2027 e dá um aceno a um yuan gradualmente mais forte",
-    "titulo_original": "China signals bigger fiscal push for 2027 and gives a nod to a gradually stronger yuan",
-    "fonte": "ForexLive",
-    "publicado": "20/12 18:39",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Um impulso fiscal maior na China pode levar a um aumento na oferta de títulos do governo, pressionando os rendimentos para cima, mesmo com cortes de juros. A menção a um yuan mais forte pode beneficiar moedas de países que são proxies da China, como o dólar australiano.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797850875.9745126,
-    "titulo": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
-    "titulo_original": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
-    "fonte": "Folha Mercado",
-    "publicado": "20/12 16:37",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "externa",
-    "leitura_critica": "As novas restrições à exportação de chips pelos EUA podem intensificar as tensões comerciais com a China e afetar o setor de semicondutores globalmente. Se a China reagir com medidas retaliatórias, isso pode impactar o fluxo de capital e a atividade econômica em ambos os países.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797850875.9749887,
-    "titulo": "Senado dos EUA aprova pacote de restrições a chips da China; Câmara enfrenta votação de dois terços na segunda-feira",
-    "titulo_original": "US Senate clears China chip curbs package, House faces two-thirds vote Monday",
-    "fonte": "ForexLive",
-    "publicado": "20/12 18:28",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A aprovação do pacote de restrições a chips pela Câmara dos Representantes colocaria controles mais rígidos em vigor antes do final do ano. Isso pode gerar pressão sobre ações de empresas de semicondutores e aumentar as tensões comerciais entre EUA e China.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797850875.9753673,
-    "titulo": "Ibovespa B3 fecha praticamente estável no dia e na semana; dólar cai a R$ 5,65",
-    "titulo_original": "Ibovespa B3 fecha praticamente estável no dia e na semana; dólar cai a R$ 5,65 - Bora Investir",
-    "fonte": "Google News Acoes",
-    "publicado": "18/12 19:02",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A estabilidade do Ibovespa sugere um mercado sem direcionamento claro, enquanto a queda do dólar pode ser influenciada por fatores externos ou fluxo de capital. A ausência de um motivo explícito para a estabilidade ou queda limita uma leitura mais aprofundada.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797850875.9758277,
-    "titulo": "Relatório do Banco Mundial aponta que concentração da B3 aumenta risco sistêmico",
-    "titulo_original": "Relatório do Banco Mundial aponta que concentração da B3 aumenta risco sistêmico - Valor Econômico",
-    "fonte": "Google News Acoes",
-    "publicado": "20/12 21:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A concentração da B3 é um fator estrutural que pode aumentar a volatilidade do mercado. Se o Banco Mundial sugere medidas para mitigar esse risco, isso pode ser interpretado como uma potencial intervenção regulatória futura, mas a notícia em si não detalha uma decisão concreta.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797852653.58354,
-    "titulo": "Ajuste fiscal pode ter efeito de política social no governo Lula 4, diz estudo",
-    "titulo_original": "Ajuste fiscal pode ter efeito de política social no governo Lula 4, diz estudo",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 08:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A tese de que um ajuste fiscal pode ter efeitos de política social sugere uma visão de que a estabilidade macroeconômica beneficia os mais vulneráveis. Se o governo conseguir implementar um ajuste fiscal que não gere recessão, isso poderia, de fato, criar um ambiente mais propício para programas sociais. A comparação com 2015, contudo, levanta preocupações sobre a sustentabilidade.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797852658.6601284,
-    "titulo": "Radar de mercado: Os três riscos de mercado que não tiram folga no Natal",
-    "titulo_original": "Market radar: The three market risks that aren't taking a Christmas break",
-    "fonte": "ForexLive",
-    "publicado": "21/12 07:05",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A decisão do Banco do Japão, embora tenha elevado os juros, não foi suficiente para conter a valorização do dólar frente ao iene, mantendo o risco de intervenção cambial. Se o Banco do Japão intervir novamente, isso pode gerar volatilidade no par USD/JPY e impactar outros mercados globais. A ausência de traders no período de festas pode amplificar o efeito de qualquer intervenção.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797852663.6835017,
-    "titulo": "Ouro opera a US$ 3.656 com dólar forte e caminha para maior queda anual desde 2013",
-    "titulo_original": "Ouro opera a US$ 3.656 com dólar forte e caminha para maior queda anual desde 2013 - ADVFN",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 08:06",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A queda acentuada do ouro, associada à força do dólar, sugere um cenário de aversão a ativos de refúgio e maior apetite por ativos denominados na moeda americana. Se o dólar continuar forte, o ouro pode sofrer mais pressão vendedora. A magnitude da queda anual indica um movimento significativo no comportamento dos investidores.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797852669.3165596,
-    "titulo": "Vale e Embraer querem ampliar presença brasileira no Sudeste Asiático",
-    "titulo_original": "Vale e Embraer querem ampliar presença brasileira no Sudeste Asiático",
-    "fonte": "Folha Mercado",
-    "publicado": "21/12 06:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A estratégia de diversificação de mercados por parte de empresas brasileiras visa reduzir a dependência de mercados tradicionais e mitigar riscos tarifários. Se a expansão for bem-sucedida, pode resultar em maior fluxo de exportações e investimentos brasileiros na região. No entanto, barreiras regulatórias e protecionismo local podem representar desafios.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797852669.3171358,
-    "titulo": "Wall Street ensaia rali de Natal e afasta fantasma de 2018",
-    "titulo_original": "Wall Street ensaia rali de Natal e afasta fantasma de 2018",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 07:03",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O possível rali de Natal em Wall Street, impulsionado pela valorização recente, pode indicar um otimismo temporário no mercado acionário americano. Se essa tendência se confirmar, pode haver um efeito positivo em outras bolsas globais. A comparação com 2018 sugere que o mercado busca evitar um cenário de forte retração.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797859017.2772405,
     "titulo": "Tesouro Direto hoje: taxas de prefixados e IPCA+ sobem; papel de 2037 vai a 14,10%",
     "titulo_original": "Tesouro Direto hoje: taxas de prefixados e IPCA+ sobem; papel de 2037 vai a 14,10%",
@@ -1241,6 +1054,68 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "A proximidade do preço do minério de ferro com US$ 85 pode indicar uma mudança de tendência no mercado de commodities. Se o preço romper esse nível, pode haver um impacto positivo nas ações de mineradoras como VALE3 e CMIN3; caso contrário, uma queda pode pressionar esses papéis.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797964254.9604926,
+    "titulo": "Juros altos limitam retomada de fusões e aquisições em bens de consumo em 2027",
+    "titulo_original": "Juros altos limitam retomada de fusões e aquisições em bens de consumo em 2027",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 14:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A persistência de juros altos impacta diretamente a capacidade de financiamento e a atratividade de investimentos em fusões e aquisições. Se a taxa de juros brasileira começar a cair de forma mais acentuada, a atividade de M&A no setor de bens de consumo tende a se recuperar mais rapidamente em 2027.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797964261.952709,
+    "titulo": "Boletim Cambial (22/12): Euro e Dólar PTAX - trademap.com.br",
+    "titulo_original": "Boletim Cambial (22/12): Euro e Dólar PTAX - trademap.com.br",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "22/12 13:42",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "Este é um boletim cambial que apresenta dados sobre a cotação do Euro e Dólar PTAX. Se houver volatilidade significativa ou tendências de alta/baixa marcantes nessas moedas, isso pode indicar movimentos no mercado de câmbio que merecem atenção.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797964270.4731765,
+    "titulo": "Dólar hoje sobe ante real com menor liquidez e dados no radar - InfoMoney",
+    "titulo_original": "Dólar hoje sobe ante real com menor liquidez e dados no radar - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "22/12 12:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A alta do dólar frente ao real, associada à menor liquidez e à expectativa de dados, sugere um ambiente de cautela no mercado de câmbio. Se os dados divulgados forem desfavoráveis à economia brasileira, a tendência de alta do dólar pode se acentuar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797964275.9496846,
+    "titulo": "Dólar impulsiona preço da soja no Brasil em 2026 - Notícias Agrícolas",
+    "titulo_original": "Dólar impulsiona preço da soja no Brasil em 2026 - Notícias Agrícolas",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "22/12 11:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A correlação entre a alta do dólar e o preço da soja indica um impacto direto da variação cambial no setor agrícola brasileiro. Se o dólar continuar em trajetória de alta, isso tende a sustentar os preços da soja, beneficiando os produtores exportadores.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797964282.574921,
+    "titulo": "BCE recomenda manter dinheiro vivo em casa diante do aumento de ciberataques a bancos",
+    "titulo_original": "BCE recomenda manter dinheiro vivo em casa diante do aumento de ciberataques a bancos",
+    "fonte": "Folha Mercado",
+    "publicado": "22/12 14:17",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A recomendação do BCE sinaliza uma preocupação crescente com a segurança cibernética no setor bancário europeu. Se o número de ciberataques continuar a aumentar, isso pode levar a uma maior adoção de medidas de segurança por parte dos bancos e a uma mudança no comportamento dos consumidores em relação ao uso de dinheiro físico.",
     "is_stocks": true
   }
 ]
