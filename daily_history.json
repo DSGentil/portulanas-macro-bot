@@ -1142,5 +1142,105 @@
     "origem": "domestica",
     "leitura_critica": "A solicitação de um plano de adequação pela ANP pode indicar a necessidade de ajustes operacionais na Petrobras. Se o plano for apresentado e executado conforme as exigências, pode garantir a segurança e eficiência da unidade; caso contrário, pode haver sanções ou novas exigências.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797957959.5128722,
+    "titulo": "Confecções buscam tecnologia, mas investimentos devem estagnar em 2027",
+    "titulo_original": "Confecções buscam tecnologia, mas investimentos devem estagnar em 2027",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 13:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A busca por tecnologia no setor de confecções brasileiras pode otimizar processos, mas a estagnação dos investimentos em 2027 pode limitar a competitividade. Se as empresas conseguirem implementar novas tecnologias com os recursos atuais, a eficiência pode aumentar; caso contrário, a falta de investimento pode comprometer a modernização do setor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797957964.3926654,
+    "titulo": "Agro em 2026: juros, crédito restrito e fertilizantes colocaram produtores contra a parede",
+    "titulo_original": "Agro em 2026: juros, crédito restrito e fertilizantes colocaram produtores contra a parede",
+    "fonte": "Money Times",
+    "publicado": "22/12 13:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A combinação de juros altos e crédito restrito em 2026 impactou negativamente os produtores rurais brasileiros. Se os juros permanecerem elevados e o crédito continuar limitado, a rentabilidade do agronegócio pode ser afetada; a dependência de fertilizantes importados também expõe o setor a flutuações de custos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797957969.3657777,
+    "titulo": "Houthis do Iêmen afirmam ter realizado vários ataques contra alvos na Arábia Saudita",
+    "titulo_original": "Houthis do Iêmen afirmam ter realizado vários ataques contra alvos na Arábia Saudita",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 13:38",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A escalada dos ataques houthis pode gerar volatilidade nos preços do petróleo, caso haja interrupções significativas na produção ou transporte. Se a Arábia Saudita responder militarmente de forma mais intensa, o conflito regional pode se agravar, impactando a oferta global.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797957974.162169,
+    "titulo": "Associação de semicondutores da China pede medidas de retaliação contra ações dos EUA",
+    "titulo_original": "Associação de semicondutores da China pede medidas de retaliação contra ações dos EUA",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 13:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O pedido da associação de semicondutores chinesa por contramedidas pode escalar as tensões comerciais entre China e EUA, impactando a cadeia global de suprimentos. Se a China adotar sanções ou tarifas, isso pode gerar volatilidade nos preços de componentes eletrônicos e afetar empresas que dependem desses insumos; a resposta dos EUA a essas contramedidas será crucial.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797957980.9389663,
+    "titulo": "Itália amplia ofensiva de imposto sobre big techs e inclui Spotify, TikTok e Google",
+    "titulo_original": "Itália amplia ofensiva de imposto sobre big techs e inclui Spotify, TikTok e Google",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 12:40",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A ampliação da ofensiva tributária da Itália contra big techs pode levar a um aumento na arrecadação do país e forçar mudanças nos modelos de negócios das empresas. Se outras nações europeias seguirem o exemplo italiano, isso pode criar um precedente para a tributação de empresas digitais; a contestação dessas autuações fiscais pelas empresas será um ponto chave.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797957980.9403806,
+    "titulo": "Sem regulação, EUA podem enfrentar '11 de setembro da IA' em até 18 meses, diz senadora",
+    "titulo_original": "Sem regulação, EUA podem enfrentar \"11 de setembro da IA\" em até 18 meses, diz senadora",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 12:19",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O alerta sobre um potencial '11 de setembro da IA' nos EUA, caso a tecnologia não seja regulamentada, ressalta a urgência de ações legislativas. Se o Congresso não avançar na regulamentação, o risco de ataques cibernéticos sofisticados pode aumentar; a falta de um marco regulatório claro pode dificultar a prevenção e a resposta a incidentes de segurança.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797957980.9418936,
+    "titulo": "Ibovespa Futuro cai com pressão sobre ações de tecnologia e temor sobre IA",
+    "titulo_original": "Ibovespa Futuro cai com pressão sobre ações de tecnologia e temor sobre IA - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "22/12 09:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda do Ibovespa Futuro, influenciada por ações de tecnologia e temores sobre IA, sugere uma aversão ao risco no setor. Se as preocupações com IA se intensificarem, isso pode pressionar ainda mais os índices de tecnologia; por outro lado, avanços concretos e positivos em IA poderiam reverter essa tendência.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797957980.943118,
+    "titulo": "Minério está perto de “ruptura” a US$ 85? Mercado vê impactos para VALE3 e CMIN3",
+    "titulo_original": "Minério está perto de “ruptura” a US$ 85? Mercado vê impactos para VALE3 e CMIN3 - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "22/12 12:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A proximidade do preço do minério de ferro com US$ 85 pode indicar uma mudança de tendência no mercado de commodities. Se o preço romper esse nível, pode haver um impacto positivo nas ações de mineradoras como VALE3 e CMIN3; caso contrário, uma queda pode pressionar esses papéis.",
+    "is_stocks": true
   }
 ]
