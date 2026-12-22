@@ -818,5 +818,107 @@
     "origem": "domestica",
     "leitura_critica": "A notícia informa sobre o resultado de um leilão de petróleo, com a participação de grandes empresas do setor. Isso pode indicar um direcionamento de investimentos e atividade no setor de energia. Se os contratos leiloados forem significativos, podem ter um impacto na produção e oferta de petróleo no futuro.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797939057.3500237,
+    "titulo": "Juros dos Treasuries operam praticamente estáveis em meio à liquidez restrita",
+    "titulo_original": "Juros dos Treasuries operam praticamente estáveis em meio à liquidez restrita",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 08:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A estabilidade dos juros dos Treasuries, combinada com a alta modesta dos títulos europeus, reflete um mercado cauteloso. Se a liquidez restrita persistir, pequenas notícias podem gerar volatilidade; a revisão do PIB britânico para baixo sugere que o Banco da Inglaterra pode ter menos margem para aumentar juros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797939063.3330543,
+    "titulo": "Petróleo sobe com o aumento dos riscos ao fluxo da commodity no Oriente Médio",
+    "titulo_original": "Petróleo sobe com o aumento dos riscos ao fluxo da commodity no Oriente Médio",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 08:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A escalada de tensões no Oriente Médio tende a sustentar os preços do petróleo no curto prazo. Se os esforços diplomáticos forem bem-sucedidos em estabilizar a região, o risco geopolítico pode diminuir, levando a uma correção nos preços.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797939069.2339802,
+    "titulo": "PIB do Reino Unido revisado para baixo no 3º trimestre, mas resiliência dos serviços mantém o crescimento nos trilhos",
+    "titulo_original": "UK Q3 GDP revised lower but services resilience keeps growth on track",
+    "fonte": "ForexLive",
+    "publicado": "22/12 04:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A revisão para baixo do PIB do Reino Unido sugere uma desaceleração econômica mais acentuada do que o inicialmente previsto. Se a resiliência dos serviços continuar, o impacto geral pode ser mitigado; contudo, uma contração mais forte na construção civil pode indicar fragilidade em outros setores.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797939075.1576955,
+    "titulo": "Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros",
+    "titulo_original": "Futuros de NY oscilam com dúvidas sobre ações de IA e trajetória dos juros - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "22/12 05:47",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A oscilação nos futuros de Nova York reflete a cautela do mercado em relação à inteligência artificial e às decisões futuras sobre juros. Se o Federal Reserve sinalizar um aperto monetário mais prolongado, isso pode pressionar negativamente os ativos de risco.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797939082.062682,
+    "titulo": "Day Trade hoje (22): Ibovespa amplia recuperação e dólar futuro perde força",
+    "titulo_original": "Day Trade hoje (22): Ibovespa amplia recuperação e dólar futuro perde força - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "22/12 07:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A recuperação do Ibovespa e a perda de força do dólar futuro indicam um movimento de aversão ao risco no mercado doméstico. Se essa tendência se mantiver, pode sinalizar um fluxo de capital mais favorável a ativos de risco no Brasil.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797939082.064186,
+    "titulo": "Intel mira avanço importante no mercado chinês de chips de IA, enquanto Nvidia tropeça",
+    "titulo_original": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
+    "fonte": "ForexLive",
+    "publicado": "22/12 03:46",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A notícia indica uma potencial mudança no mercado de chips de IA, com a Intel se beneficiando das restrições impostas à Nvidia na China. Se a Intel conseguir concretizar essas vendas, isso pode impulsionar seus resultados; no entanto, a aprovação de legislação para apertar controles de exportação de chips pelos EUA pode afetar ambas as empresas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797939082.065651,
+    "titulo": "Bolsas asiáticas recuam com restrições dos EUA a semicondutores afetando o otimismo com IA",
+    "titulo_original": "Bolsas asiáticas recuam com restrições dos EUA a semicondutores afetando o otimismo com IA",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 08:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "As restrições dos EUA à exportação de semicondutores para a China impactaram negativamente as bolsas asiáticas, especialmente as de Taiwan e Coreia do Sul. Se essas restrições se intensificarem, isso pode afetar a cadeia de suprimentos global de tecnologia e o desenvolvimento da IA.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797939082.0670307,
+    "titulo": "Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22)",
+    "titulo_original": "Mercado entra em ritmo de Natal, mas com reforma tributária no radar; Ibovespa em dólar sobe hoje (22)",
+    "fonte": "Money Times",
+    "publicado": "22/12 07:13",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A baixa liquidez do mercado neste período pode amplificar movimentos de preço, enquanto a reforma tributária continua sendo um fator de atenção. Se a reforma for aprovada com impactos significativos, isso pode alterar o cenário para investimentos no Brasil.",
+    "is_stocks": true
   }
 ]
