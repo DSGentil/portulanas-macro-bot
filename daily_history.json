@@ -1,122 +1,5 @@
 [
   {
-    "_timestamp": 1797871767.3353593,
-    "titulo": "Pix bate novo recorde e chega a 331,3 milhões de transferências em um dia, afirma BC",
-    "titulo_original": "Pix bate novo recorde e chega a 331,3 milhões de transferências em um dia, afirma BC",
-    "fonte": "Folha Mercado",
-    "publicado": "21/12 11:53",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O contínuo crescimento do Pix demonstra sua consolidação como meio de pagamento preferencial no Brasil. Se essa tendência de recordes se mantiver, pode indicar uma redução no uso de outros meios de pagamento e um impacto na velocidade de circulação do dinheiro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797871772.5075214,
-    "titulo": "Semana curta tem liquidez baixa, fluxo de saída de fim de ano e avanço nos juros com piora nas projeções de 2027",
-    "titulo_original": "Semana curta tem liquidez baixa, fluxo de saída de fim de ano e avanço nos juros com piora nas projeções de 2027",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 12:34",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A combinação de baixa liquidez, saída de capital e projeções fiscais deterioradas para 2027 sugere um cenário de pressão sobre o câmbio e os juros. Se os fluxos de saída persistirem, o Banco Central pode ter que intervir para estabilizar o dólar, o que pode pressionar ainda mais os juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797871777.6317031,
-    "titulo": "2027 será um ano de ajustes e baixo crescimento, avalia especialista da GT Capital",
-    "titulo_original": "2027 será um ano de ajustes e baixo crescimento, avalia especialista da GT Capital",
-    "fonte": "Money Times",
-    "publicado": "21/12 12:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva de baixo crescimento e juros elevados para 2027 sugere um cenário desafiador para a economia brasileira. Se as projeções de inflação se mantiverem altas, o Banco Central pode ser forçado a manter os juros em patamares elevados por mais tempo, limitando o investimento.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797871783.023965,
-    "titulo": "Soja dispara em Chicago e supera US$ 13 por bushel, mas dólar e safra recorde pressionam preços no Brasil",
-    "titulo_original": "Soja dispara em Chicago e supera US$ 13 por bushel, mas dólar e safra recorde pressionam preços no Brasil - Portal do Agronegócio",
-    "fonte": "Google News Commodities",
-    "publicado": "21/12 11:20",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A alta da soja em Chicago é um fator positivo, mas a valorização do dólar e a oferta abundante no Brasil criam um cenário de pressão sobre os preços domésticos. Se o dólar continuar a se valorizar, isso pode mitigar o efeito da alta internacional sobre os produtores brasileiros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797871789.0905166,
-    "titulo": "Sessão europeia: Ações aumentam recuperação com dólar em queda para iniciar a semana de Natal",
-    "titulo_original": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-    "fonte": "ForexLive",
-    "publicado": "21/12 10:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A recuperação das ações e a queda do dólar podem indicar um apetite a risco momentâneo nos mercados globais. No entanto, a expectativa para a semana de Natal e a proximidade de dados econômicos importantes podem gerar volatilidade.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797871789.0916817,
-    "titulo": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
-    "titulo_original": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "21/12 09:07",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A inflação nos EUA é um fator externo que impacta diretamente as projeções de juros e, consequentemente, o mercado brasileiro. Se os dados de inflação americana vierem acima do esperado, a pressão sobre o Ibovespa pode aumentar; caso contrário, pode haver uma recuperação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797871789.0928776,
-    "titulo": "Wall Street sobe com ganhos em ações de megacaps",
-    "titulo_original": "Wall Street sobe com ganhos em ações de megacaps - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "21/12 11:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O desempenho positivo de ações de grandes empresas de tecnologia pode indicar um otimismo seletivo no mercado americano. Se essa tendência se mantiver, pode atrair mais capital para o setor de tecnologia, mas é importante observar se outros setores acompanharão essa alta.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797871789.0939236,
-    "titulo": "Ibovespa avança impulsionado por bancos em pregão de liquidez reduzida",
-    "titulo_original": "Ibovespa avança impulsionado por bancos em pregão de liquidez reduzida - Valor Econômico",
-    "fonte": "Google News Acoes",
-    "publicado": "21/12 10:48",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A alta do Ibovespa em um dia de baixa liquidez pode indicar um movimento concentrado em alguns setores, como o bancário. Se a liquidez permanecer baixa, o mercado pode ficar mais suscetível a movimentos bruscos com a entrada de volumes maiores de negociação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797871789.0950084,
-    "titulo": "Wall Street avança com tom positivo do setor de tecnologia e à espera de dados de inflação",
-    "titulo_original": "Wall Street avança com tom positivo do setor de tecnologia e à espera de dados de inflação",
-    "fonte": "Money Times",
-    "publicado": "21/12 11:37",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A alta em Wall Street, com destaque para o setor de tecnologia, demonstra otimismo em relação ao desempenho dessas empresas. No entanto, a atenção aos dados de inflação é crucial, pois um resultado acima do esperado pode reverter essa tendência positiva e impactar as decisões futuras do Fed.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797877852.8163943,
     "titulo": "Análise: Governo resistiu em adiamento porque cálculo favorece arrecadação na partida da reforma",
     "titulo_original": "Análise: Governo resistiu em adiamento porque cálculo favorece arrecadação na partida da reforma",
@@ -1149,6 +1032,84 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A cotação do minério de ferro a US$ 85 impacta diretamente as empresas produtoras, como Vale e CSN Mineração. Se o preço do minério continuar em queda, isso pode afetar os resultados financeiros dessas companhias e, consequentemente, o desempenho de suas ações.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797982245.1636603,
+    "titulo": "Neon Pagamentos teve dados vazados de 471.843 chaves Pix",
+    "titulo_original": "Neon Pagamentos teve dados vazados de 471.843 chaves Pix",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 19:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O vazamento de dados de chaves Pix representa um risco à segurança do sistema financeiro e pode gerar desconfiança nos usuários. Se o Banco Central e as instituições financeiras não demonstrarem agilidade e transparência na resolução do problema, isso pode levar a uma maior regulamentação e a custos adicionais para as empresas do setor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797982250.254126,
+    "titulo": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
+    "titulo_original": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
+    "fonte": "Folha Mercado",
+    "publicado": "22/12 19:58",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A colaboração entre Banco Central e CVM na supervisão de ativos tokenizados e criptoativos visa trazer mais segurança e clareza regulatória ao mercado. Se essa cooperação resultar em um marco regulatório bem definido, isso pode atrair mais investimentos institucionais; caso contrário, a incerteza pode persistir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797982255.3814642,
+    "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+    "titulo_original": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+    "fonte": "Money Times",
+    "publicado": "22/12 19:35",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A comunicação do Banco Central sobre o incidente de segurança na Neon Pagamentos, apesar de afirmar que dados sensíveis não foram expostos, levanta preocupações sobre a robustez dos sistemas de pagamento. Se falhas semelhantes ocorrerem em outras instituições, isso pode exigir uma revisão das normas de segurança e um aumento da fiscalização por parte do regulador.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797982260.4584372,
+    "titulo": "Preços da soja e do milho caem em dezembro com expectativa de safra robusta e pressão da oferta, aponta Rabobank",
+    "titulo_original": "Preços da soja e do milho caem em dezembro com expectativa de safra robusta e pressão da oferta, aponta Rabobank - Portal do Agronegócio",
+    "fonte": "Google News Commodities",
+    "publicado": "22/12 19:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nos preços da soja e do milho pode impactar a rentabilidade dos produtores agrícolas e influenciar os custos de alimentos. Se a oferta continuar alta e a demanda se mantiver estável, os preços podem permanecer baixos no curto prazo; se ocorrerem eventos climáticos adversos, a oferta pode ser reduzida e os preços tender a subir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797982266.5120432,
+    "titulo": "Arrecadação de ICMS do Rio cresce 16% até novembro, mais que o dobro da média nacional",
+    "titulo_original": "Arrecadação de ICMS do Rio cresce 16% até novembro, mais que o dobro da média nacional",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 19:11",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento expressivo na arrecadação de ICMS no Rio de Janeiro, especialmente no setor de combustíveis, pode indicar uma melhora na atividade econômica do estado ou um efeito de políticas fiscais mais rigorosas. Se a tendência de crescimento se mantiver, isso pode aliviar a pressão sobre as contas públicas estaduais; caso contrário, pode sinalizar um pico pontual.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797982266.5138524,
+    "titulo": "Ações de IA caem enquanto Bitcoin e petróleo sobem",
+    "titulo_original": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
+    "fonte": "ForexLive",
+    "publicado": "22/12 19:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A divergência entre o desempenho das ações de IA e o avanço do Bitcoin e petróleo sugere um cenário de incerteza no mercado global. Se a pressão sobre as ações de tecnologia persistir, isso pode indicar uma reavaliação de valuations; se o petróleo continuar subindo, isso pode pressionar a inflação em diversas economias.",
     "is_stocks": true
   }
 ]
