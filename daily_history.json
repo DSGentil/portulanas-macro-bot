@@ -920,5 +920,81 @@
     "origem": "domestica",
     "leitura_critica": "A baixa liquidez do mercado neste período pode amplificar movimentos de preço, enquanto a reforma tributária continua sendo um fator de atenção. Se a reforma for aprovada com impactos significativos, isso pode alterar o cenário para investimentos no Brasil.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1797945351.0517929,
+    "titulo": "Dólar à vista inicia sessão em leve alta, perto da estabilidade",
+    "titulo_original": "Dólar à vista inicia sessão em leve alta, perto da estabilidade",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 09:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A leve alta do dólar, apesar da baixa liquidez, sugere que os fluxos de saída de capital podem estar começando a ter um efeito mais perceptível. Se esses fluxos se intensificarem, o dólar pode apresentar uma valorização mais expressiva, especialmente se os dados econômicos globais não oferecerem um contraponto forte.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797945356.9405072,
+    "titulo": "Dólar sobe ante real com menor liquidez e dados no radar",
+    "titulo_original": "Dólar sobe ante real com menor liquidez e dados no radar - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "22/12 09:22",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A combinação de menor liquidez e a antecipação de dados econômicos pode intensificar a volatilidade do câmbio. Se os dados futuros indicarem um cenário de maior incerteza, o dólar pode continuar sua trajetória de alta, refletindo um movimento de aversão ao risco e impactando o fluxo de capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797945364.6034586,
+    "titulo": "Soja e milho chegam a fases decisivas para a produtividade sob contrastes climáticos no Brasil",
+    "titulo_original": "Soja e milho chegam a fases decisivas para a produtividade sob contrastes climáticos no Brasil - Notícias Agrícolas",
+    "fonte": "Google News Commodities",
+    "publicado": "22/12 08:19",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "Os contrastes climáticos no Brasil colocam a produtividade da soja e do milho em um ponto crítico. Se as condições climáticas não forem favoráveis nas próximas semanas, isso pode impactar a oferta dessas commodities e, consequentemente, seus preços no mercado internacional.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797945370.476649,
+    "titulo": "Soja avança 1,99% em Chicago com preocupações sobre clima no Brasil",
+    "titulo_original": "Soja avança 1,99% em Chicago com preocupações sobre clima no Brasil - Agrimidia",
+    "fonte": "Google News Commodities",
+    "publicado": "22/12 09:06",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "As preocupações climáticas no Brasil podem afetar a oferta global de soja, justificando a alta nos preços em Chicago. Se as condições climáticas adversas persistirem, os preços da commodity podem continuar a subir, impactando os custos de produção para setores que dependem da soja.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797945377.4913003,
+    "titulo": "CSN corre para captar R$ 6 bilhões e adiar pagamento a bancos ainda neste ano, dizem fontes",
+    "titulo_original": "CSN corre para captar R$ 6 bilhões e adiar pagamento a bancos ainda neste ano, dizem fontes",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 09:35",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia indica um esforço da CSN para gerenciar seu fluxo de caixa e adiar pagamentos a bancos. Se as aprovações regulatórias para a venda da CSN Cimentos forem obtidas rapidamente, a operação de captação pode ser concluída conforme o planejado, aliviando pressões financeiras de curto prazo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797945377.4925115,
+    "titulo": "Fusões e aquisições terão mais um ano de destaque em 2027",
+    "titulo_original": "Fusões e aquisições terão mais um ano de destaque em 2027",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 09:09",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A expectativa de um ano forte para fusões e aquisições em 2027, especialmente nos setores de saúde e financeiro, pode indicar um ambiente de consolidação e investimento. Se as projeções se concretizarem, isso pode levar a mudanças significativas na estrutura de mercado dessas indústrias.",
+    "is_stocks": true
   }
 ]
