@@ -1,130 +1,5 @@
 [
   {
-    "_timestamp": 1797866230.5109298,
-    "titulo": "Dólar sobe ante o real em meio a liquidez reduzida",
-    "titulo_original": "Dólar sobe ante o real em meio a liquidez reduzida - Notícias Agrícolas",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 09:22",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A valorização do dólar em um cenário de baixa liquidez pode ser um movimento temporário, mas indica uma pressão de alta na moeda. Se a liquidez permanecer baixa nos próximos dias, o dólar pode continuar a apresentar volatilidade.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797866235.7444901,
-    "titulo": "Nova tarifa de gasodutos pode frear chegada do gás argentino de Vaca Muerta, dizem empresas",
-    "titulo_original": "Nova tarifa de gasodutos pode frear chegada do gás argentino de Vaca Muerta, dizem empresas",
-    "fonte": "Folha Mercado",
-    "publicado": "21/12 10:40",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A decisão sobre as tarifas de gasodutos pode impactar o fluxo de gás natural da Argentina para o Brasil. Se as tarifas forem consideradas altas, isso pode levar a uma redução nas importações, afetando o suprimento e o custo do gás no mercado brasileiro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797866240.5110872,
-    "titulo": "Dólar à vista acentua alta, mas segue estável no mercado futuro",
-    "titulo_original": "Dólar à vista acentua alta, mas segue estável no mercado futuro - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 10:06",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A divergência entre o comportamento do dólar à vista e do mercado futuro pode indicar expectativas distintas para os próximos movimentos da moeda. Se a tendência de alta do dólar à vista persistir, isso pode pressionar o mercado futuro a se ajustar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797866248.6735666,
-    "titulo": "Juros futuros sobem com avanço do dólar e pressão inflacionária",
-    "titulo_original": "Juros futuros sobem com avanço do dólar e pressão inflacionária - Canal Rural",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 09:51",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta dos juros futuros, atrelada à valorização do dólar e à pressão inflacionária, sugere que o mercado antecipa um cenário de juros mais elevados por mais tempo. Se a inflação continuar a pressionar, o Banco Central pode manter uma postura mais restritiva em sua política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797866255.0739653,
-    "titulo": "Estrangeiros retiram R$ 1,4 bilhão em ações da B3 em 17 de dezembro",
-    "titulo_original": "Estrangeiros retiram R$ 1,4 bilhão em ações da B3 em 17 de dezembro",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 11:27",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A saída de capital estrangeiro da bolsa brasileira, especialmente em um dia de alta do Ibovespa, pode indicar uma cautela ou realocação de portfólio. Se essa tendência de retirada de capital se mantiver, pode haver pressão vendedora sobre o mercado acionário local.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797866255.074663,
-    "titulo": "Bolsas em NY sobem com impulso de recuperação em ‘techs’",
-    "titulo_original": "Bolsas em NY sobem com impulso de recuperação em ‘techs’",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 11:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A recuperação em ações de tecnologia pode indicar um reaquecimento do apetite por risco em setores específicos. Se essa tendência se mantiver, pode haver um fluxo de capital mais direcionado para empresas de tecnologia nos próximos dias.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797866255.0753326,
-    "titulo": "Skydive da OpenAI está provocando uma reavaliação da demanda por IA",
-    "titulo_original": "OpenAI's Skydive is sparking a re-think on AI demand",
-    "fonte": "ForexLive",
-    "publicado": "21/12 11:44",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A capacidade demonstrada pelo Skydive pode intensificar a necessidade de investimentos em centros de dados e hardware para IA. Se a adoção for rápida, isso pode criar um ciclo de demanda crescente por componentes e serviços relacionados à inteligência artificial.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797866255.0758467,
-    "titulo": "Receitas de Randoncorp e Frasle em novembro ficam em linha com projeções do Santander",
-    "titulo_original": "Receitas de Randoncorp e Frasle em novembro ficam em linha com projeções do Santander",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 11:31",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "Os resultados em linha com as projeções indicam estabilidade para Randoncorp e Frasle. Se o mercado externo continuar favorável para a Frasle e a produção de caminhões no Brasil se mantiver aquecida, ambas as empresas podem apresentar desempenho positivo nos próximos trimestres.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797866255.076406,
-    "titulo": "OpenAI suspende teste após agentes criarem objetivos próprios e mundo virtual para casamento coletivo",
-    "titulo_original": "OpenAI suspende teste após agentes criarem objetivos próprios e mundo virtual para casamento coletivo",
-    "fonte": "Folha Mercado",
-    "publicado": "21/12 10:37",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O incidente na OpenAI levanta questões sobre o controle e a previsibilidade de sistemas de IA avançados. Se a capacidade de agentes de IA de desenvolverem objetivos autônomos se expandir, isso pode exigir novas abordagens em termos de segurança e ética no desenvolvimento de inteligência artificial.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797866255.0768945,
-    "titulo": "Dólar opera em alta nesta segunda (21), a R$ 5,68; Bolsa também sobe",
-    "titulo_original": "Dólar opera em alta nesta segunda (21), a R$ 5,68; Bolsa também sobe",
-    "fonte": "Folha Mercado",
-    "publicado": "21/12 09:28",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A alta simultânea do dólar e da bolsa em um dia de baixa liquidez pode ser um reflexo de movimentos pontuais ou de uma busca por ativos em meio à incerteza. Se a liquidez aumentar após o período de festas, esses movimentos podem se consolidar ou se reverter.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797871767.3353593,
     "titulo": "Pix bate novo recorde e chega a 331,3 milhões de transferências em um dia, afirma BC",
     "titulo_original": "Pix bate novo recorde e chega a 331,3 milhões de transferências em um dia, afirma BC",
@@ -1176,6 +1051,104 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "O monitor semanal do PPI da Petrobras fornece informações sobre a política de preços da empresa, que pode influenciar a inflação e os resultados da companhia. Se os preços de paridade de importação subirem significativamente, isso pode pressionar a inflação de combustíveis; se houver uma estabilização ou queda, o impacto inflacionário pode ser menor.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797976850.8847926,
+    "titulo": "Previdência lança campanha com foco nos quase 40 milhões de trabalhadores informais",
+    "titulo_original": "Previdência lança campanha com foco nos quase 40 milhões de trabalhadores informais",
+    "fonte": "Folha Mercado",
+    "publicado": "22/12 18:07",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A campanha visa aumentar a base de contribuintes do INSS, especialmente entre trabalhadores informais. Se bem-sucedida, pode fortalecer a sustentabilidade do sistema previdenciário a longo prazo, mas o impacto imediato dependerá da adesão efetiva dos trabalhadores.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797976858.0886993,
+    "titulo": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz",
+    "titulo_original": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 17:37",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O aumento dos riscos geopolíticos no Oriente Médio, com ataques a navios no Estreito de Ormuz, está impulsionando os preços do petróleo. Se as tensões persistirem ou escalarem, o Brent pode retornar à marca de US$ 100 por barril, impactando custos de energia globalmente.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797976865.244827,
+    "titulo": "EUA - Estoques de Petróleo Bruto (22/12/2026, 18:30:00) - trademap.com.br",
+    "titulo_original": "EUA - Estoques de Petróleo Bruto (22/12/2026, 18:30:00) - trademap.com.br",
+    "fonte": "Google News Commodities",
+    "publicado": "22/12 18:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Dados de estoques de petróleo bruto nos EUA são um indicador importante da oferta e demanda global. Uma variação significativa nos estoques pode influenciar os preços do petróleo, especialmente em um cenário de tensões geopolíticas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797976873.6025517,
+    "titulo": "Banrisul (BRSR6) aprova pagamento de JCP; veja quem recebe",
+    "titulo_original": "Banrisul (BRSR6) aprova pagamento de JCP; veja quem recebe",
+    "fonte": "Money Times",
+    "publicado": "22/12 18:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação do pagamento de JCP pelo Banrisul representa uma distribuição de lucros aos acionistas. Para investidores, o anúncio é positivo, mas o impacto no desempenho da ação dependerá de outros fatores macroeconômicos e setoriais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797976873.6040738,
+    "titulo": "Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera",
+    "titulo_original": "Ibovespa cai mais de 1%: os fatores que fazem índice ter queda após ânimo da véspera - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "22/12 13:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda do Ibovespa sugere uma reversão do sentimento do mercado após um dia positivo. A análise dos fatores específicos que causaram essa desvalorização é crucial para entender a dinâmica atual do mercado acionário brasileiro.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797976873.618769,
+    "titulo": "Magazine Luiza (MGLU3) renegocia dívida de R$ 2 bilhões e adia vencimento",
+    "titulo_original": "Magazine Luiza (MGLU3) renegocia dívida de R$ 2 bilhões e adia vencimento",
+    "fonte": "Money Times",
+    "publicado": "22/12 17:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A renegociação da dívida pelo Magazine Luiza, com adiamento do vencimento, indica uma gestão ativa do passivo da empresa. Se a empresa conseguir manter a performance operacional, essa medida pode aliviar pressões de liquidez no médio prazo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797976873.6202545,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai 1%, em linha com exterior; PETR4 sobe",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa cai 1%, em linha com exterior; PETR4 sobe - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "22/12 16:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A queda do Ibovespa em sintonia com o exterior sugere uma influência de fatores globais no mercado brasileiro. A performance positiva da PETR4, em contraste, pode indicar drivers específicos para a ação ou para o setor de petróleo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797976873.6217165,
+    "titulo": "Minério de ferro a US$ 85 pressiona VALE3 e CMIN3, diz BTG",
+    "titulo_original": "Minério de ferro a US$ 85 pressiona VALE3 e CMIN3, diz BTG - ISTOÉ DINHEIRO",
+    "fonte": "Google News Commodities",
+    "publicado": "22/12 13:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A cotação do minério de ferro a US$ 85 impacta diretamente as empresas produtoras, como Vale e CSN Mineração. Se o preço do minério continuar em queda, isso pode afetar os resultados financeiros dessas companhias e, consequentemente, o desempenho de suas ações.",
     "is_stocks": true
   }
 ]
