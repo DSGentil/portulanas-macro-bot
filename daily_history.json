@@ -1,80 +1,5 @@
 [
   {
-    "_timestamp": 1797859017.2772405,
-    "titulo": "Tesouro Direto hoje: taxas de prefixados e IPCA+ sobem; papel de 2037 vai a 14,10%",
-    "titulo_original": "Tesouro Direto hoje: taxas de prefixados e IPCA+ sobem; papel de 2037 vai a 14,10%",
-    "fonte": "InvestNews",
-    "publicado": "21/12 09:59",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta nas taxas de juros de longo prazo reflete expectativas de inflação mais elevada ou um cenário de juros mais altos por mais tempo. Se as projeções de inflação continuarem a piorar, o Banco Central pode ter que manter uma postura mais restritiva, impactando ainda mais os juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797859023.2453547,
-    "titulo": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027 - InfoMoney",
-    "titulo_original": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027 - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 08:34",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A elevação da projeção de inflação, mesmo com a redução da estimativa da Selic para 2027, sugere um cenário de incerteza para o controle de preços. Se a inflação efetivamente se mostrar mais persistente, o Banco Central pode ter que reavaliar sua política monetária futura.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797859029.0449963,
-    "titulo": "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano - Folha de S.Paulo",
-    "titulo_original": "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano - Folha de S.Paulo",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 08:51",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A previsão de inflação mais alta, combinada com uma Selic menor, pode indicar um cenário de estagflação, onde o crescimento econômico é fraco e os preços sobem. Se a inflação se mostrar mais persistente, o Banco Central pode ter que manter juros mais altos por mais tempo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797859034.7847855,
-    "titulo": "Economistas pioram projeções para inflação e PIB de 2027; veja o Focus desta segunda-feira (21)",
-    "titulo_original": "Economistas pioram projeções para inflação e PIB de 2027; veja o Focus desta segunda-feira (21)",
-    "fonte": "Money Times",
-    "publicado": "21/12 08:41",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A piora nas projeções de inflação para 2027, mesmo com a redução do PIB, sugere que o controle de preços pode ser mais desafiador do que o esperado. Se essa tendência se confirmar, pode haver pressão por políticas monetárias mais restritivas no futuro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797859041.145418,
-    "titulo": "Bancos de investimento alertam para saída de empresas da B3 - Poder360",
-    "titulo_original": "Bancos de investimento alertam para saída de empresas da B3 - Poder360",
-    "fonte": "Google News Acoes",
-    "publicado": "21/12 09:19",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A saída de empresas da B3 pode indicar um ambiente de negócios menos atrativo ou oportunidades mais vantajosas em outros mercados. Se essa tendência se confirmar, pode haver um impacto negativo na liquidez e no volume negociado na bolsa brasileira.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797866230.5109298,
     "titulo": "Dólar sobe ante o real em meio a liquidez reduzida",
     "titulo_original": "Dólar sobe ante o real em meio a liquidez reduzida - Notícias Agrícolas",
@@ -1116,6 +1041,141 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "A recomendação do BCE sinaliza uma preocupação crescente com a segurança cibernética no setor bancário europeu. Se o número de ciberataques continuar a aumentar, isso pode levar a uma maior adoção de medidas de segurança por parte dos bancos e a uma mudança no comportamento dos consumidores em relação ao uso de dinheiro físico.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797971462.3361406,
+    "titulo": "Soja: consultoria vê cenário de ajustes nos preços e oportunidades de valorização em 2027 - Canal Rural",
+    "titulo_original": "Soja: consultoria vê cenário de ajustes nos preços e oportunidades de valorização em 2027 - Canal Rural",
+    "fonte": "Google News Commodities",
+    "publicado": "22/12 15:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva de ajustes e valorização nos preços da soja em 2027 pode impactar produtores, exportadores e consumidores de produtos derivados. Se as condições climáticas e a demanda global se mantiverem favoráveis, os preços podem subir, beneficiando os produtores; se houver excesso de oferta ou queda na demanda, os preços podem ser pressionados.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797971472.574121,
+    "titulo": "Irã diz que ataque que matou iranianos no Iraque não ficará sem resposta",
+    "titulo_original": "Irã diz que ataque que matou iranianos no Iraque não ficará sem resposta",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 16:20",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A ameaça de retaliação do Irã em resposta a um ataque no Iraque eleva o risco de escalada de conflito na região. Se o Irã efetivamente retaliar, isso pode desestabilizar o Oriente Médio e impactar os mercados globais de energia; se a diplomacia prevalecer e a situação for contida, o risco de escalada pode diminuir.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797971480.3794024,
+    "titulo": "Ouro recua em meio ao avanço do petróleo e dos receios com a inflação",
+    "titulo_original": "Ouro recua em meio ao avanço do petróleo e dos receios com a inflação",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 16:16",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda do ouro, impulsionada pela alta do petróleo e receios inflacionários, sugere um cenário de aversão ao risco e expectativa de juros mais altos. Se o PCE confirmar pressões inflacionárias, o Fed pode intensificar o aperto monetário, o que tende a desvalorizar o ouro; se a inflação vier controlada, o ouro pode se beneficiar de uma postura mais dovish do Fed.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797971488.1680071,
+    "titulo": "Leilões de títulos do Tesouro dos EUA de 20 anos no valor de US$ 13 bilhões com rendimento de 5,440%",
+    "titulo_original": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
+    "fonte": "ForexLive",
+    "publicado": "22/12 15:05",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O leilão de títulos do Tesouro dos EUA com rendimento de 5,440% e demanda considerada sólida sugere que o mercado está absorvendo a dívida soberana americana. Se os rendimentos de longo prazo continuarem a subir, isso pode pressionar outros mercados de renda fixa globalmente; se a demanda se mantiver forte e os rendimentos estabilizarem, isso pode indicar confiança na capacidade dos EUA de gerenciar sua dívida.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1797971498.5782423,
+    "titulo": "Samuel Pessôa deve fazer parte da equipe de Trabuco no Ministério da Fazenda, diz fonte",
+    "titulo_original": "Samuel Pessôa deve fazer parte da equipe de Trabuco no Ministério da Fazenda, diz fonte",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 17:11",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A nomeação de economistas com foco em macroeconomia e política econômica para a equipe do Ministério da Fazenda pode indicar uma priorização na elaboração de projeções e na formulação do orçamento. Se a equipe mantiver o foco em disciplina fiscal, isso pode sinalizar um cenário de maior controle das contas públicas; caso contrário, a ênfase em projeções pode ser utilizada para justificar maiores gastos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797971498.5798185,
+    "titulo": "Risco fiscal e taxa Selic lideram preocupações dos gestores de FIIs para 2027 - Estadão",
+    "titulo_original": "Risco fiscal e taxa Selic lideram preocupações dos gestores de FIIs para 2027 - Estadão",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "22/12 15:43",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A preocupação com risco fiscal e taxa Selic por parte dos gestores de FIIs sugere que a percepção de estabilidade econômica é crucial para o setor. Se o risco fiscal aumentar, isso pode levar a uma maior volatilidade nos juros e impactar negativamente os FIIs; se o governo demonstrar compromisso com a consolidação fiscal e a Selic se mantiver em patamares adequados, isso pode trazer mais segurança para os investidores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797971498.5813055,
+    "titulo": "Ativos locais apresentam melhora com atenção à equipe de Trabuco",
+    "titulo_original": "Ativos locais apresentam melhora com atenção à equipe de Trabuco",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 16:07",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A melhora nos ativos locais após rumores sobre a equipe do Ministério da Fazenda indica que o mercado reage positivamente a sinais de estabilidade e competência na gestão econômica. Se a equipe de Trabuco confirmar uma agenda fiscal responsável, isso pode sustentar a melhora dos ativos; se houver incertezas ou mudanças de rumo, a confiança do mercado pode ser abalada.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797971498.5827448,
+    "titulo": "PL amplia benefícios tributários para aviação regional",
+    "titulo_original": "PL amplia benefícios tributários para aviação regional",
+    "fonte": "Valor Economico",
+    "publicado": "22/12 16:02",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A ampliação dos benefícios tributários para a aviação, incluindo voos internacionais, pode reduzir custos para o setor e potencialmente baratear passagens. Se essa medida impulsionar o turismo e o comércio, o impacto econômico pode ser positivo; se a isenção para voos internacionais gerar perda de arrecadação significativa sem contrapartidas claras, pode haver questionamentos fiscais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797971498.5842128,
+    "titulo": "Wall Street recua com restrições à exportação de chips, e Nvidia amplia perdas após rebaixamento de nota da S&P",
+    "titulo_original": "Wall Street recua com restrições à exportação de chips, e Nvidia amplia perdas após rebaixamento de nota da S&P",
+    "fonte": "Folha Mercado",
+    "publicado": "22/12 16:46",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Restrições à exportação de chips podem afetar a cadeia de suprimentos de tecnologia e a produção de semicondutores, impactando empresas que dependem desses componentes. Se as restrições se intensificarem, isso pode levar a uma desaceleração na inovação e produção de dispositivos de alta tecnologia; se as empresas encontrarem fornecedores alternativos ou se as restrições forem flexibilizadas, o impacto pode ser mitigado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1797971498.5856674,
+    "titulo": "Data Expert: Monitor semanal de Preço de Paridade de Importação da Petrobras (22/12/2026) - XP",
+    "titulo_original": "Data Expert: Monitor semanal de Preço de Paridade de Importação da Petrobras (22/12/2026) - XP",
+    "fonte": "Google News Acoes",
+    "publicado": "22/12 12:31",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O monitor semanal do PPI da Petrobras fornece informações sobre a política de preços da empresa, que pode influenciar a inflação e os resultados da companhia. Se os preços de paridade de importação subirem significativamente, isso pode pressionar a inflação de combustíveis; se houver uma estabilização ou queda, o impacto inflacionário pode ser menor.",
     "is_stocks": true
   }
 ]
