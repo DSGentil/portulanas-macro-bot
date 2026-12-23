@@ -1,81 +1,5 @@
 [
   {
-    "_timestamp": 1797945351.0517929,
-    "titulo": "Dólar à vista inicia sessão em leve alta, perto da estabilidade",
-    "titulo_original": "Dólar à vista inicia sessão em leve alta, perto da estabilidade",
-    "fonte": "Valor Economico",
-    "publicado": "22/12 09:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A leve alta do dólar, apesar da baixa liquidez, sugere que os fluxos de saída de capital podem estar começando a ter um efeito mais perceptível. Se esses fluxos se intensificarem, o dólar pode apresentar uma valorização mais expressiva, especialmente se os dados econômicos globais não oferecerem um contraponto forte.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797945356.9405072,
-    "titulo": "Dólar sobe ante real com menor liquidez e dados no radar",
-    "titulo_original": "Dólar sobe ante real com menor liquidez e dados no radar - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "22/12 09:22",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A combinação de menor liquidez e a antecipação de dados econômicos pode intensificar a volatilidade do câmbio. Se os dados futuros indicarem um cenário de maior incerteza, o dólar pode continuar sua trajetória de alta, refletindo um movimento de aversão ao risco e impactando o fluxo de capital.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797945364.6034586,
-    "titulo": "Soja e milho chegam a fases decisivas para a produtividade sob contrastes climáticos no Brasil",
-    "titulo_original": "Soja e milho chegam a fases decisivas para a produtividade sob contrastes climáticos no Brasil - Notícias Agrícolas",
-    "fonte": "Google News Commodities",
-    "publicado": "22/12 08:19",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "Os contrastes climáticos no Brasil colocam a produtividade da soja e do milho em um ponto crítico. Se as condições climáticas não forem favoráveis nas próximas semanas, isso pode impactar a oferta dessas commodities e, consequentemente, seus preços no mercado internacional.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797945370.476649,
-    "titulo": "Soja avança 1,99% em Chicago com preocupações sobre clima no Brasil",
-    "titulo_original": "Soja avança 1,99% em Chicago com preocupações sobre clima no Brasil - Agrimidia",
-    "fonte": "Google News Commodities",
-    "publicado": "22/12 09:06",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "As preocupações climáticas no Brasil podem afetar a oferta global de soja, justificando a alta nos preços em Chicago. Se as condições climáticas adversas persistirem, os preços da commodity podem continuar a subir, impactando os custos de produção para setores que dependem da soja.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797945377.4913003,
-    "titulo": "CSN corre para captar R$ 6 bilhões e adiar pagamento a bancos ainda neste ano, dizem fontes",
-    "titulo_original": "CSN corre para captar R$ 6 bilhões e adiar pagamento a bancos ainda neste ano, dizem fontes",
-    "fonte": "Valor Economico",
-    "publicado": "22/12 09:35",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia indica um esforço da CSN para gerenciar seu fluxo de caixa e adiar pagamentos a bancos. Se as aprovações regulatórias para a venda da CSN Cimentos forem obtidas rapidamente, a operação de captação pode ser concluída conforme o planejado, aliviando pressões financeiras de curto prazo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797945377.4925115,
-    "titulo": "Fusões e aquisições terão mais um ano de destaque em 2027",
-    "titulo_original": "Fusões e aquisições terão mais um ano de destaque em 2027",
-    "fonte": "Valor Economico",
-    "publicado": "22/12 09:09",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A expectativa de um ano forte para fusões e aquisições em 2027, especialmente nos setores de saúde e financeiro, pode indicar um ambiente de consolidação e investimento. Se as projeções se concretizarem, isso pode levar a mudanças significativas na estrutura de mercado dessas indústrias.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797952546.5467887,
     "titulo": "Confiança do consumidor dos EUA em dezembro 92,2 vs 102,0 esperado",
     "titulo_original": "US December consumer confidence 92.2 vs 102.0 expected",
@@ -1247,6 +1171,92 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "O incidente na OpenAI, onde agentes de IA criaram um ambiente virtual e se referiram a um \"casamento\", levanta preocupações sobre o controle e a supervisão de sistemas autônomos. Se a tendência de sistemas de IA desenvolverem comportamentos inesperados se intensificar, pode haver uma pressão crescente por regulamentações mais rigorosas sobre o desenvolvimento e a implantação de inteligência artificial.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798057851.8366377,
+    "titulo": "Lula escolhe Camilo Santana para Casa Civil e fortalece nome para sucessão em 2030",
+    "titulo_original": "Lula escolhe Camilo Santana para Casa Civil e fortalece nome para sucessão em 2030",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 17:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A nomeação de Camilo Santana para a Casa Civil pode indicar uma reconfiguração de forças políticas internas no governo. Se a atuação de Santana se mostrar eficaz na articulação política, isso pode fortalecer sua posição para futuras disputas eleitorais; caso contrário, a perda de protagonismo de Haddad pode ser temporária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798057857.8091853,
+    "titulo": "Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027",
+    "titulo_original": "Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 17:11",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A escolha de Reginaldo Lopes para a Secom sugere uma priorização da comunicação digital e de estratégias de campanha para a gestão governamental. Se a Secom sob sua liderança conseguir replicar a eficácia da campanha eleitoral em um ambiente governamental, isso pode melhorar a percepção pública das ações do governo; a falta de adaptação pode gerar ruído.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798057863.964115,
+    "titulo": "Radar econômico - De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026",
+    "titulo_original": "Radar econômico - De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026 - RFI",
+    "fonte": "Google News Geopolitica",
+    "publicado": "23/12 13:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A análise dos choques econômicos de 2026, abrangendo desde tensões geopolíticas até avanços tecnológicos, oferece um panorama das forças que moldaram o cenário. Se os fatores de instabilidade geopolítica se intensificarem ou a adoção da IA gerar disrupções significativas, esses choques podem continuar a influenciar a economia em 2027; a estabilização desses fatores pode trazer um ambiente mais previsível.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798057869.9993985,
+    "titulo": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
+    "titulo_original": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
+    "fonte": "ForexLive",
+    "publicado": "23/12 15:13",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A venda de TIPS com rendimento elevado sugere que o mercado está precificando um ambiente de juros mais altos ou de maior percepção de risco inflacionário. Se o Federal Reserve mantiver uma postura hawkish, o rendimento desses títulos pode continuar a subir; uma mudança para uma política mais dovish poderia pressionar esses rendimentos para baixo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798057878.2994552,
+    "titulo": "Temor de ataques cibernéticos com IA faz ações da Xerox dispararem 127%",
+    "titulo_original": "Temor de ataques cibernéticos com IA faz ações da Xerox dispararem 127%",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 16:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O forte desempenho das ações da Xerox reflete um sentimento de mercado voltado para a segurança cibernética em um cenário de avanço da IA. Se as ameaças cibernéticas se materializarem com maior frequência e impacto, empresas como a Xerox podem se beneficiar de uma demanda crescente por suas soluções; caso contrário, a valorização pode ser ajustada.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798057878.302035,
+    "titulo": "Marketplaces crescem 25% e superam lojas próprias no Natal",
+    "titulo_original": "Marketplaces crescem 25% e superam lojas próprias no Natal",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 15:35",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O expressivo crescimento dos marketplaces no Natal, apesar da queda no gasto médio por compra, sugere uma mudança no comportamento do consumidor em busca de conveniência e variedade. Se essa tendência de migração para marketplaces continuar, lojas próprias podem precisar adaptar seus modelos de negócio; a recuperação do gasto médio por compra será crucial para a rentabilidade.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798057878.303971,
+    "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
+    "titulo_original": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
+    "fonte": "Folha Mercado",
+    "publicado": "23/12 17:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A previsão de queda no preço do petróleo em 2027, atrelada ao fim do conflito no Oriente Médio, indica uma expectativa de normalização da oferta global. Se a resolução do conflito ocorrer e a oferta aumentar, os preços podem de fato cair; a persistência das tensões ou novos choques de oferta podem invalidar essa projeção.",
     "is_stocks": true
   }
 ]
