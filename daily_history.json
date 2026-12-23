@@ -1,151 +1,5 @@
 [
   {
-    "_timestamp": 1797952546.5467887,
-    "titulo": "Confiança do consumidor dos EUA em dezembro 92,2 vs 102,0 esperado",
-    "titulo_original": "US December consumer confidence 92.2 vs 102.0 expected",
-    "fonte": "ForexLive",
-    "publicado": "22/12 12:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Um dado de confiança do consumidor abaixo do esperado pode indicar uma desaceleração no consumo nos EUA. Se essa tendência se confirmar em relatórios futuros, pode haver pressão sobre a atividade econômica americana; se o próximo dado vier acima do esperado, pode sinalizar recuperação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797952558.7880504,
-    "titulo": "Trump e Eisenkot, de Israel, terão 1ª reunião com Irã e Gaza na pauta",
-    "titulo_original": "Trump e Eisenkot, de Israel, terão 1ª reunião com Irã e Gaza na pauta - Valor Econômico",
-    "fonte": "Google News Geopolitica",
-    "publicado": "22/12 08:32",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A reunião entre Trump, Israel, Irã e Gaza pode ter implicações significativas para a estabilidade regional. Se as negociações avançarem positivamente, pode haver uma diminuição das tensões; se houver escalada, o risco geopolítico pode aumentar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797952564.0926886,
-    "titulo": "Ataque no Iraque mata comandante de facção pró-Irã, e Teerã promete 'vingança dolorosa' - Folha de S.Paulo",
-    "titulo_original": "Ataque no Iraque mata comandante de facção pró-Irã, e Teerã promete 'vingança dolorosa' - Folha de S.Paulo",
-    "fonte": "Google News Geopolitica",
-    "publicado": "22/12 10:11",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O incidente no Iraque e a promessa de vingança do Irã aumentam o risco de escalada de tensões na região. Se a retórica se traduzir em ações concretas, pode haver instabilidade geopolítica com potenciais impactos nos mercados globais; se as partes optarem pela diplomacia, o risco pode diminuir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797952570.4100094,
-    "titulo": "Venezuela aprova reforma tributária para atrair investimentos",
-    "titulo_original": "Venezuela aprova reforma tributária para atrair investimentos",
-    "fonte": "Valor Economico",
-    "publicado": "22/12 10:34",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A reforma tributária na Venezuela busca reativar a economia e atrair capital. Se as medidas forem eficazes, podem impulsionar o investimento estrangeiro e a recuperação econômica do país; caso contrário, a falta de confiança pode persistir.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797952579.6709654,
-    "titulo": "Estrangeiros aportam R$ 2,5 bilhões em ações na B3 na primeira entrada de recursos de dezembro",
-    "titulo_original": "Estrangeiros aportam R$ 2,5 bilhões em ações na B3 na primeira entrada de recursos de dezembro",
-    "fonte": "Valor Economico",
-    "publicado": "22/12 11:43",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A entrada de capital estrangeiro em ações pode indicar um aumento no apetite por risco no mercado brasileiro. Se essa tendência se mantiver, pode haver pressão de alta sobre o Ibovespa; caso contrário, uma reversão pode sinalizar cautela.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797952579.672699,
-    "titulo": "Wall Street cai com restrição para exportação de chips e à espera de dados de inflação",
-    "titulo_original": "Wall Street cai com restrição para exportação de chips e à espera de dados de inflação",
-    "fonte": "Money Times",
-    "publicado": "22/12 11:40",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "Restrições à exportação de chips podem impactar o setor de tecnologia globalmente. Se as restrições se aprofundarem, pode haver pressão sobre empresas de tecnologia e seus fornecedores; se houver flexibilização, o setor pode se recuperar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797952579.6744018,
-    "titulo": "Vendas de fim de ano nos EUA sobem 5,7% nos dados da Mastercard, o melhor desde 2022",
-    "titulo_original": "US holiday sales up 5.7% in Mastercard data, the best since 2022",
-    "fonte": "ForexLive",
-    "publicado": "22/12 10:49",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O aumento nas vendas de fim de ano sugere um consumo robusto nos EUA. Se esse padrão de consumo se mantiver, pode indicar uma economia resiliente; se os dados futuros mostrarem desaceleração, pode sinalizar um arrefecimento da atividade econômica.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797952579.676029,
-    "titulo": "Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos - Exame",
-    "titulo_original": "Onde investir em 2027: BTG Pactual vê Selic travada em 13,75% e lista ações, títulos e criptos - Exame",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "22/12 09:39",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de Selic travada em 13,75% sugere um cenário de juros altos por mais tempo. Se essa projeção se concretizar, pode favorecer a renda fixa; se o Banco Central antecipar cortes, pode haver um movimento em direção a ativos de maior risco.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797952579.6776452,
-    "titulo": "Petrobras cai 19% desde outubro, mas Itaú BBA ainda vê espaço para alta de quase 50%",
-    "titulo_original": "Petrobras cai 19% desde outubro, mas Itaú BBA ainda vê espaço para alta de quase 50% - Estadão",
-    "fonte": "Google News Acoes",
-    "publicado": "22/12 10:25",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia apresenta uma divergência de opiniões sobre o futuro das ações da Petrobras. Se os fundamentos da empresa se fortalecerem, a projeção de alta pode se concretizar; se fatores macroeconômicos ou setoriais se deteriorarem, a queda pode continuar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797952579.6792953,
-    "titulo": "Cemig diz que concessões de duas hidrelétricas foram prorrogadas por 30 anos",
-    "titulo_original": "Cemig diz que concessões de duas hidrelétricas foram prorrogadas por 30 anos",
-    "fonte": "Folha Mercado",
-    "publicado": "22/12 09:04",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A prorrogação das concessões de hidrelétricas por 30 anos pode garantir a continuidade da geração de energia e a receita para a Cemig. Se a decisão for confirmada e implementada, pode trazer estabilidade para o setor; se houver questionamentos ou mudanças posteriores, pode gerar incerteza.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797952579.6810555,
-    "titulo": "Gás: ANP quer plano de adequação de unidade da Petrobras em janeiro - Agência iNFRA",
-    "titulo_original": "Gás: ANP quer plano de adequação de unidade da Petrobras em janeiro - Agência iNFRA",
-    "fonte": "Google News Acoes",
-    "publicado": "22/12 12:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A solicitação de um plano de adequação pela ANP pode indicar a necessidade de ajustes operacionais na Petrobras. Se o plano for apresentado e executado conforme as exigências, pode garantir a segurança e eficiência da unidade; caso contrário, pode haver sanções ou novas exigências.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797957959.5128722,
     "titulo": "Confecções buscam tecnologia, mas investimentos devem estagnar em 2027",
     "titulo_original": "Confecções buscam tecnologia, mas investimentos devem estagnar em 2027",
@@ -1257,6 +1111,135 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "A previsão de queda no preço do petróleo em 2027, atrelada ao fim do conflito no Oriente Médio, indica uma expectativa de normalização da oferta global. Se a resolução do conflito ocorrer e a oferta aumentar, os preços podem de fato cair; a persistência das tensões ou novos choques de oferta podem invalidar essa projeção.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798063256.1705058,
+    "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
+    "titulo_original": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
+    "fonte": "Folha Mercado",
+    "publicado": "23/12 17:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A persistência dos choques de oferta, exacerbada pela incerteza fiscal e inflação acima da meta, sugere que o Banco Central pode ter que manter uma postura mais cautelosa. Se a inflação não ceder rapidamente e as expectativas de médio prazo se desancorarem, isso pode forçar o Copom a prolongar o ciclo de juros altos, impactando a atividade econômica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798063263.503014,
+    "titulo": "Soja sobe mais de 17 pontos em Chicago, recupera parte das fortes perdas e mantém clima no Brasil no radar - Notícias Agrícolas",
+    "titulo_original": "Soja sobe mais de 17 pontos em Chicago, recupera parte das fortes perdas e mantém clima no Brasil no radar - Notícias Agrícolas",
+    "fonte": "Google News Commodities",
+    "publicado": "23/12 18:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A recuperação do preço da soja em Chicago, influenciada pelas condições climáticas no Brasil, sugere que a oferta global continua sendo um fator determinante. Se os problemas climáticos no Brasil se agravarem, isso pode sustentar os preços da soja no curto prazo, impactando os custos de produção de alimentos e rações.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798063270.9800043,
+    "titulo": "Brasil produz soja e milho com menor custo por hectare que os EUA, aponta estudo do USDA - Agrimidia",
+    "titulo_original": "Brasil produz soja e milho com menor custo por hectare que os EUA, aponta estudo do USDA - Agrimidia",
+    "fonte": "Google News Commodities",
+    "publicado": "23/12 16:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A constatação de que o Brasil produz soja e milho com menor custo por hectare que os EUA é um indicativo forte da competitividade do agronegócio brasileiro. Se essa vantagem de custo se mantiver, isso pode impulsionar as exportações e fortalecer a posição do Brasil como um dos principais fornecedores globais de commodities agrícolas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798063278.2825615,
+    "titulo": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel - eixos",
+    "titulo_original": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel - eixos",
+    "fonte": "Google News Commodities",
+    "publicado": "23/12 18:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda no preço do petróleo, influenciada por um alinhamento entre EUA e Israel, pode sinalizar uma redução temporária de incertezas geopolíticas que impactam o mercado de energia. Se essa tendência de estabilização se mantiver, isso pode aliviar pressões inflacionárias globais e impactar positivamente setores dependentes de energia.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798063286.8823106,
+    "titulo": "Ibovespa encerra em alta após confirmação da equipe de Trabuco",
+    "titulo_original": "Ibovespa encerra em alta após confirmação da equipe de Trabuco",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 18:28",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A nomeação de Samuel Pessôa para a SPE é vista como um sinal positivo para o mercado, indicando uma possível maior confiança na condução da política econômica. Se os dados econômicos dos EUA continuarem a vir em linha com as expectativas, isso pode sustentar um cenário de menor volatilidade global, permitindo que o foco se mantenha nas dinâmicas domésticas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798063286.8842854,
+    "titulo": "Decisão da Petrobras sobre preços de combustíveis é vista como negativa e ‘gol de mão’ por analistas",
+    "titulo_original": "Decisão da Petrobras sobre preços de combustíveis é vista como negativa e ‘gol de mão’ por analistas",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 17:07",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A extensão do prazo para a política de preços de combustíveis pela Petrobras pode gerar incertezas sobre a previsibilidade da estratégia da empresa. Se a flexibilização for interpretada como uma intervenção para evitar repasses de preços, isso pode impactar a percepção de risco e a relação da empresa com o mercado e com a política de preços adotada anteriormente.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798063286.8861508,
+    "titulo": "Petrobras estende prazo para cumprir política de preços da gasolina e do diesel - O GLOBO",
+    "titulo_original": "Petrobras estende prazo para cumprir política de preços da gasolina e do diesel - O GLOBO",
+    "fonte": "Google News Acoes",
+    "publicado": "23/12 17:51",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão da Petrobras de estender o prazo para a política de preços de combustíveis pode ser interpretada como uma tentativa de gerenciar a volatilidade dos preços internacionais sem repassar imediatamente os custos aos consumidores. Se essa flexibilidade for utilizada para suavizar aumentos, isso pode ter um impacto positivo na inflação de curto prazo, mas levanta questões sobre a transparência da política de preços.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798063286.8880217,
+    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica - InfoMoney",
+    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "23/12 14:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O movimento de alta do Ibovespa, impulsionado pela atenção à equipe econômica, sugere que o mercado está precificando positivamente as indicações de nomes para a Fazenda. Se a equipe mantiver uma comunicação clara e apresentar um plano de ação consistente, isso pode sustentar o otimismo do mercado e atrair mais capital para a bolsa brasileira.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798063286.889876,
+    "titulo": "Conta de computação da OpenAI de US$ 90 bilhões pode forçar seu IPO. O mercado terá outro caso de indigestão?",
+    "titulo_original": "OpenAI's $90 billion computing bill may force its IPO. Will the market have another case of indigestion?",
+    "fonte": "ForexLive",
+    "publicado": "23/12 17:11",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Os altos custos de computação da OpenAI, combinados com uma desaceleração no crescimento da receita, podem pressionar a empresa a buscar capital através de um IPO. Se a oferta pública inicial ocorrer em um momento de cautela do mercado com IPOs de tecnologia, isso pode gerar desafios de precificação e demanda, impactando a avaliação da empresa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798063286.891733,
+    "titulo": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta - InfoMoney",
+    "titulo_original": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "23/12 13:57",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A divergência nos movimentos das ações de PRIO, Brava e Petrobras reflete a complexidade do setor de energia, onde a baixa do petróleo impacta algumas empresas negativamente enquanto outras, como a Petrobras, podem se beneficiar de fatores internos. Se a Petrobras conseguir sustentar sua alta, isso pode indicar força em sua estratégia operacional e de preços.",
     "is_stocks": true
   }
 ]
