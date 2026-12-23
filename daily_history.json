@@ -918,5 +918,111 @@
     "origem": "domestica",
     "leitura_critica": "A perspectiva negativa para o Banco do Brasil, especialmente em relação à inadimplência, pode indicar riscos para o setor bancário como um todo. Se a situação se agravar, pode haver um impacto na oferta de crédito e na saúde financeira do sistema bancário brasileiro.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798031779.736042,
+    "titulo": "Taxas futuras de juros sobem com dólar e de olho na abertura do IPCA-15",
+    "titulo_original": "Taxas futuras de juros sobem com dólar e de olho na abertura do IPCA-15 - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "23/12 09:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A alta nas taxas futuras de juros, impulsionada pela valorização do dólar e pela expectativa de inflação pressionada, sugere que o mercado precifica um cenário de juros mais altos por mais tempo ou uma menor margem para cortes. Se o IPCA-15 vier acima do esperado, essa pressão sobre os juros tende a se intensificar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798031786.3403945,
+    "titulo": "Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada",
+    "titulo_original": "Juros futuros têm alta após IPCA-15 mostrar inflação de serviços pressionada",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 09:31",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A pressão inflacionária nos serviços, evidenciada pelo IPCA-15, aumenta a probabilidade de o Banco Central manter uma postura mais cautelosa em relação aos juros. Se os dados de inflação futuros continuarem a vir acima do esperado, isso pode adiar ou reduzir a magnitude de possíveis cortes na taxa Selic.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798031793.5312643,
+    "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 com alta de 5,08%",
+    "titulo_original": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 com alta de 5,08%",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 09:28",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O IPCA-15 acima do teto da meta de inflação reforça a pressão sobre o Banco Central para manter uma política monetária restritiva. Se a inflação de serviços continuar a surpreender para cima, o BC pode ter menos espaço para cortes de juros, impactando a curva de juros futuros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798031800.4275756,
+    "titulo": "Soja sobe a R$ 166 no porto, mas balcões do Sul recuam",
+    "titulo_original": "Soja sobe a R$ 166 no porto, mas balcões do Sul recuam - Agrolink",
+    "fonte": "Google News Commodities",
+    "publicado": "23/12 06:13",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A divergência nos preços da soja entre o porto e os balcões do Sul pode refletir dinâmicas de oferta e demanda locais ou custos logísticos. Se a alta no porto se mantiver, pode indicar uma demanda externa forte; o recuo nos balcões pode sugerir saturação ou menor demanda interna.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798031808.1586835,
+    "titulo": "China avalia restrições mais amplas à exportação de terras raras em resposta a projeto de chips dos EUA",
+    "titulo_original": "China avalia restrições mais amplas à exportação de terras raras em resposta a projeto de chips dos EUA",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 09:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A potencial retaliação da China com restrições a terras raras pode gerar volatilidade nas cadeias de suprimentos globais de tecnologia e minerais críticos. Se implementadas, essas medidas podem aumentar os custos de produção de semicondutores e outros componentes, impactando a inflação e a atividade econômica global.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798031808.1604018,
+    "titulo": "Sessão europeia: Todas as atenções voltadas para o teste final de inflação dos EUA antes do Natal",
+    "titulo_original": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
+    "fonte": "ForexLive",
+    "publicado": "23/12 09:37",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "O dado de inflação PCE nos EUA é crucial para as expectativas de juros, pois é o índice preferido do Fed. Se o PCE vier acima do esperado, pode reforçar a visão de juros mais altos por mais tempo; se vier abaixo, pode aumentar as apostas em cortes antecipados, impactando o apetite por risco global.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798031808.1619966,
+    "titulo": "Trump põe em dúvida sanção de lei de restrição a chips e defende venda para China de versões menos modernas",
+    "titulo_original": "Trump põe em dúvida sanção de lei de restrição a chips e defende venda para China de versões menos modernas",
+    "fonte": "Folha Mercado",
+    "publicado": "23/12 08:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A hesitação de Trump em sancionar a lei pode indicar uma abordagem mais pragmática ou uma negociação em andamento sobre as restrições tecnológicas. Se a lei for vetada ou modificada, isso pode aliviar as tensões comerciais com a China em relação a semicondutores; caso contrário, pode intensificar a disputa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798031808.1635754,
+    "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+    "titulo_original": "Petróleo hoje: siga ao vivo o valor da cotação - GZH",
+    "fonte": "Google News Commodities",
+    "publicado": "23/12 06:01",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O preço do petróleo é um indicador importante para a inflação e para a atividade econômica global. Flutuações significativas podem ter impacto em custos de produção e transporte, mas a notícia em si não fornece dados específicos ou análises de impacto.",
+    "is_stocks": true
   }
 ]
