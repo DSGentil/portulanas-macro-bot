@@ -1,321 +1,5 @@
 [
   {
-    "_timestamp": 1797877852.8163943,
-    "titulo": "Análise: Governo resistiu em adiamento porque cálculo favorece arrecadação na partida da reforma",
-    "titulo_original": "Análise: Governo resistiu em adiamento porque cálculo favorece arrecadação na partida da reforma",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 13:41",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão de não adiar a reforma tributária, motivada por um cálculo de arrecadação favorável, sugere que o governo prioriza o impacto fiscal imediato. Se a implementação gerar a arrecadação esperada, isso pode fortalecer a credibilidade fiscal do país; caso contrário, pode pressionar o déficit.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797877859.29583,
-    "titulo": "Ex-diretor do BC diz que foi ameaçado por colega para evitar denúncia contra Vorcaro ao MP",
-    "titulo_original": "Ex-diretor do BC diz que foi ameaçado por colega para evitar denúncia contra Vorcaro ao MP",
-    "fonte": "Folha Mercado",
-    "publicado": "21/12 15:07",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A denúncia de ameaça no âmbito do Banco Central levanta questões sobre a integridade e a transparência de processos internos. Se as alegações forem confirmadas, isso pode gerar desconfiança nas instituições financeiras e exigir investigações mais aprofundadas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797877868.0778282,
-    "titulo": "Títulos de empresas brasileiras em dólar pagam o maior prêmio sobre debêntures desde 2023, diz estudo",
-    "titulo_original": "Títulos de empresas brasileiras em dólar pagam o maior prêmio sobre debêntures desde 2023, diz estudo - Money Times",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 12:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O prêmio maior em títulos de empresas brasileiras em dólar pode atrair investidores internacionais em busca de retornos mais elevados. Se essa tendência se consolidar, pode facilitar a captação de recursos por empresas brasileiras no mercado externo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797877874.4992878,
-    "titulo": "Petroleiro que navegava por Ormuz é atingido nas proximidades de Omã",
-    "titulo_original": "Petroleiro que navegava por Ormuz é atingido nas proximidades de Omã - Monitor Mercantil",
-    "fonte": "Google News Geopolitica",
-    "publicado": "21/12 12:36",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O ataque a um petroleiro no Estreito de Ormuz, uma rota marítima crucial para o transporte de petróleo, pode gerar preocupações sobre a segurança da navegação e o fornecimento global de energia. Se o incidente escalar, pode impactar os preços do petróleo e a estabilidade geopolítica da região.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797877883.2814736,
-    "titulo": "2027 será mais desafiador em crescimento econômico e crédito, novo presidente do conselho do Bradesco",
-    "titulo_original": "2027 será mais desafiador em crescimento econômico e crédito, novo presidente do conselho do Bradesco",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 15:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva de um cenário mais desafiador em 2027 pode indicar uma cautela maior por parte das instituições financeiras em relação à concessão de crédito. Se os indicadores econômicos futuros confirmarem essa tendência, o mercado de crédito pode se tornar mais restritivo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797877883.2824538,
-    "titulo": "Análise: O efeito da crise na Casas Bahia — o cliente deu calote após descobrir a má fase",
-    "titulo_original": "Análise: O efeito da crise na Casas Bahia — o cliente deu calote após descobrir a má fase",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 14:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O caso da Casas Bahia ilustra como a percepção de dificuldades financeiras de uma empresa pode impactar diretamente seu fluxo de caixa através da inadimplência dos clientes. Se outras empresas em situação similar enfrentarem o mesmo comportamento do consumidor, isso pode agravar o cenário de crédito no varejo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797877883.2833366,
-    "titulo": "Anthropic caminha para pior queda desde o IPO e interrompe sequência de seis dias de alta",
-    "titulo_original": "Anthropic caminha para pior queda desde o IPO e interrompe sequência de seis dias de alta",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 14:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A volatilidade nas ações da Anthropic, mesmo com uma visão positiva geral do mercado, demonstra a sensibilidade do setor de IA a notícias e expectativas. Se a queda persistir, pode indicar uma reavaliação das projeções de crescimento da empresa ou do setor como um todo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797877883.2842126,
-    "titulo": "Após escândalos, Nvidia enfrenta pressão de acionistas por mudanças na diretoria",
-    "titulo_original": "Após escândalos, Nvidia enfrenta pressão de acionistas por mudanças na diretoria",
-    "fonte": "Folha Mercado",
-    "publicado": "21/12 12:21",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A pressão dos acionistas sobre a Nvidia por mudanças na diretoria pode levar a uma reestruturação na governança corporativa da empresa. Se as propostas forem aceitas, isso pode resultar em maior transparência e controle sobre as operações, impactando a percepção do mercado sobre a empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797877883.2850983,
-    "titulo": "Poucas ideias: CEO da Casas Bahia comenta resultados em 14 minutos e promete plano de RJ na próxima semana",
-    "titulo_original": "Poucas ideias: CEO da Casas Bahia comenta resultados em 14 minutos e promete plano de RJ na próxima semana",
-    "fonte": "Money Times",
-    "publicado": "21/12 14:57",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A brevidade na apresentação dos resultados e a promessa de um plano de recuperação judicial para a próxima semana indicam a urgência da situação da Casas Bahia. Se o plano apresentado não for convincente, a empresa pode enfrentar maiores dificuldades de reestruturação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797877883.2859788,
-    "titulo": "Petrobras e Banco Banestes pagam dividendos nesta segunda-feira; saiba mais",
-    "titulo_original": "Petrobras e Banco Banestes pagam dividendos nesta segunda-feira; saiba mais - Suno - Investimentos Inteligentes",
-    "fonte": "Google News Acoes",
-    "publicado": "21/12 10:04",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O pagamento de dividendos pela Petrobras e pelo Banco Banestes indica a distribuição de lucros aos acionistas. Se esses pagamentos forem consistentes, podem atrair investidores que buscam renda passiva.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797877883.286826,
-    "titulo": "CVM aprova fechamento de capital da Emae e ações deixam a B3",
-    "titulo_original": "CVM aprova fechamento de capital da Emae e ações deixam a B3 - Agência iNFRA",
-    "fonte": "Google News Acoes",
-    "publicado": "21/12 12:56",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O fechamento de capital da Emae e a saída de suas ações da B3 representam uma mudança na estrutura societária da empresa. Se essa decisão for estratégica para a companhia, pode indicar um foco em reestruturação ou em operações privadas.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797885048.0237033,
-    "titulo": "Entenda por que o adiamento da reforma tributária afeta as contas públicas",
-    "titulo_original": "Entenda por que o adiamento da reforma tributária afeta as contas públicas",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 17:17",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O adiamento da reforma tributária, mesmo que por dois meses, representa uma perda de arrecadação esperada pelo governo. Se a homologação pelo STF for confirmada, o impacto fiscal de R$ 10 bilhões se concretizará, exigindo ajustes nas projeções fiscais. Caso haja uma reversão ou nova negociação, o cenário de arrecadação pode mudar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797885055.3700895,
-    "titulo": "Dólar recua a R$ 5,66 em pregão com baixa liquidez na semana de Natal",
-    "titulo_original": "Dólar recua a R$ 5,66 em pregão com baixa liquidez na semana de Natal - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 17:27",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda do dólar em um pregão de baixa liquidez pode ser um movimento pontual, influenciado pela menor atividade de mercado no período de festas. A consolidação dessa tendência dependerá da retomada do fluxo de capital e de fatores macroeconômicos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797885062.5772254,
-    "titulo": "Boletim Cambial (21/12): Euro e Dólar PTAX",
-    "titulo_original": "Boletim Cambial (21/12): Euro e Dólar PTAX - trademap.com.br",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 13:35",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O Boletim Cambial fornece dados sobre a cotação do Euro e Dólar PTAX, informações relevantes para o acompanhamento do mercado de câmbio. A análise detalhada dos números apresentados pode indicar tendências de fluxo de capital.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797885070.3385718,
-    "titulo": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
-    "titulo_original": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 15:00",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento do 13º salário mínimo em reais sugere um ganho de poder de compra interno, mas a perda de força em dólar indica que a inflação e a desvalorização cambial podem ter corroído parte desse ganho em termos internacionais. A análise comparativa com o dólar pode refletir pressões inflacionárias.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797885077.9911861,
-    "titulo": "Ouro recua pressionado pelo avanço nos juros dos Treasuries e dólar forte",
-    "titulo_original": "Ouro recua pressionado pelo avanço nos juros dos Treasuries e dólar forte",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 16:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A queda do ouro reflete a aversão ao risco em um ambiente de juros elevados nos EUA e dólar forte. Se o Fed mantiver uma postura 'hawkish', novas perdas no curto prazo para o ouro são prováveis; uma mudança para uma postura mais 'dovish' poderia reverter essa tendência.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797890454.5688314,
-    "titulo": "Expectativa de juros para 2027 recua para 12,75% em pesquisa do BC - Safra",
-    "titulo_original": "Expectativa de juros para 2027 recua para 12,75% em pesquisa do BC - Safra",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "21/12 16:43",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda na expectativa de juros futuros para 2027 sugere uma percepção de que a política monetária pode se tornar mais branda no médio prazo. Se essa tendência se confirmar nas próximas pesquisas e nas decisões do Copom, pode haver um impacto positivo no custo de capital para empresas e no apetite por risco.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797890460.3241684,
-    "titulo": "Juros futuros se afastam das máximas e longos voltam a cair com fluxo no radar",
-    "titulo_original": "Juros futuros se afastam das máximas e longos voltam a cair com fluxo no radar",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 17:53",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda nas taxas de juros futuros na ponta longa, em meio a um fluxo aplicador, sugere uma mudança na percepção de risco ou nas expectativas de política monetária. Se esse fluxo se intensificar, pode indicar uma maior demanda por títulos de longo prazo, potencialmente reduzindo o custo de financiamento para o governo e empresas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797890466.1426525,
-    "titulo": "Regras para reaproveitamento de plataformas de petróleo são aprovadas - Senado Federal",
-    "titulo_original": "Regras para reaproveitamento de plataformas de petróleo são aprovadas - Senado Federal",
-    "fonte": "Google News Commodities",
-    "publicado": "21/12 18:08",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A aprovação de regras para o reaproveitamento de plataformas de petróleo representa uma decisão regulatória com potencial impacto no setor de óleo e gás. Se essas regras trouxerem maior clareza e incentivos para a indústria, isso pode estimular investimentos e atividades no setor.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797890471.889714,
-    "titulo": "IA deve complicar a vida de Trabuco em 2027",
-    "titulo_original": "IA deve complicar a vida de Trabuco em 2027",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 18:17",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A discussão sobre 'crowding out' e seus efeitos nos juros brasileiros aponta para um cenário onde o endividamento público pode pressionar as taxas de juros. Se o governo não conseguir gerenciar sua dívida de forma eficaz, os juros podem permanecer elevados, impactando o custo de capital para empresas e o investimento.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1797890479.2248888,
-    "titulo": "Bolsas em NY estendem recuperação e sobem com apoio de 'techs'",
-    "titulo_original": "Bolsas em NY estendem recuperação e sobem com apoio de 'techs'",
-    "fonte": "Valor Economico",
-    "publicado": "21/12 18:18",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A recuperação generalizada, além das empresas de IA, pode indicar um apetite a risco mais amplo no mercado. Se o volume de negociações aumentar após o período de festas, a sustentação dessa alta será mais clara.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797890479.2260084,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3 - InfoMoney",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3 - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "21/12 15:16",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A alta do Ibovespa, influenciada pelo exterior e por commodities, sugere um cenário de maior apetite a risco. Se o desempenho das commodities continuar positivo e o cenário externo favorável, o índice pode sustentar os ganhos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797890479.2270503,
-    "titulo": "Wall Street tem alta pelo 3º dia consecutivo com apoio do setor de tecnologia",
-    "titulo_original": "Wall Street tem alta pelo 3º dia consecutivo com apoio do setor de tecnologia",
-    "fonte": "Money Times",
-    "publicado": "21/12 18:02",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A continuidade da alta em Wall Street, liderada pelo setor de tecnologia, sugere um otimismo persistente no mercado americano. Se a narrativa em torno da IA continuar a impulsionar os ganhos, isso pode ter um efeito contágio em outros mercados globais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1797890479.228053,
-    "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem leilão de petróleo da União - CNN Brasil",
-    "titulo_original": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem leilão de petróleo da União - CNN Brasil",
-    "fonte": "Google News Commodities",
-    "publicado": "21/12 18:23",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia informa sobre o resultado de um leilão de petróleo, com a participação de grandes empresas do setor. Isso pode indicar um direcionamento de investimentos e atividade no setor de energia. Se os contratos leiloados forem significativos, podem ter um impacto na produção e oferta de petróleo no futuro.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1797939057.3500237,
     "titulo": "Juros dos Treasuries operam praticamente estáveis em meio à liquidez restrita",
     "titulo_original": "Juros dos Treasuries operam praticamente estáveis em meio à liquidez restrita",
@@ -1110,6 +794,129 @@
     ],
     "origem": "externa",
     "leitura_critica": "A divergência entre o desempenho das ações de IA e o avanço do Bitcoin e petróleo sugere um cenário de incerteza no mercado global. Se a pressão sobre as ações de tecnologia persistir, isso pode indicar uma reavaliação de valuations; se o petróleo continuar subindo, isso pode pressionar a inflação em diversas economias.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798025457.4790218,
+    "titulo": "Inflação e fragilidade fiscal limitam espaço para queda da Selic em 2027",
+    "titulo_original": "Inflação e fragilidade fiscal limitam espaço para queda da Selic em 2027 - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "23/12 05:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A persistência da inflação e os desafios fiscais são fatores cruciais para a política monetária. Se esses fatores não forem controlados, o Banco Central terá um espaço limitado para reduzir a Selic, o que pode manter o custo do crédito elevado e impactar o crescimento econômico.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798025464.1432896,
+    "titulo": "Perspectiva de clima seco no Brasil impulsiona recuperação dos preços da soja",
+    "titulo_original": "Perspectiva de clima seco no Brasil impulsiona recuperação dos preços da soja - Bloomberg Línea Brasil",
+    "fonte": "Google News Commodities",
+    "publicado": "23/12 08:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "Condições climáticas adversas no Brasil, um grande produtor de commodities agrícolas, podem afetar a oferta e, consequentemente, os preços globais. Se a seca se intensificar, isso pode gerar pressão inflacionária em alimentos e impactar as exportações brasileiras.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798025471.7001317,
+    "titulo": "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
+    "titulo_original": "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 08:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A valorização do dólar pode beneficiar setores exportadores ou que dependem de insumos importados, como o mercado de reciclagem de papel, ao tornar seus produtos mais competitivos no mercado internacional. Se o câmbio permanecer em patamares elevados, isso pode sustentar a rentabilidade desses setores.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798025478.5238683,
+    "titulo": "Escolha de Trabuco para Fazenda é vista como ótima ou boa por 34%, diz Datafolha",
+    "titulo_original": "Escolha de Trabuco para Fazenda é vista como ótima ou boa por 34%, diz Datafolha",
+    "fonte": "Folha Mercado",
+    "publicado": "23/12 04:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A percepção pública sobre a escolha do Ministro da Fazenda pode influenciar a confiança do mercado e a expectativa sobre as políticas econômicas futuras. Se a aprovação for baixa, pode gerar incertezas sobre a capacidade do governo em implementar reformas e manter a estabilidade fiscal.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798025486.923218,
+    "titulo": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed",
+    "titulo_original": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "23/12 05:49",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A expectativa em relação ao indicador de inflação preferido do Fed é um gatilho importante para os mercados globais. Se o dado vier acima do esperado, pode reforçar a visão de juros mais altos por mais tempo, impactando negativamente os ativos de risco; caso contrário, pode impulsionar uma alta generalizada.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798025486.92423,
+    "titulo": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
+    "titulo_original": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
+    "fonte": "Folha Mercado",
+    "publicado": "23/12 06:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de arrecadação abaixo do esperado para a tributação de dividendos pode indicar um impacto fiscal menor do que o inicialmente planejado. Se essa tendência se confirmar, pode ser necessário buscar outras fontes de receita ou rever as metas fiscais para o período.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798025486.9251838,
+    "titulo": "Petrobras (PETR4) estende apuração de preços, Axia (AXIA3) resgata R$ 2,2 bi e Copasa (CSMG3) reajusta tarifa",
+    "titulo_original": "Petrobras (PETR4) estende apuração de preços, Axia (AXIA3) resgata R$ 2,2 bi e Copasa (CSMG3) reajusta tarifa - trademap.com.br",
+    "fonte": "Google News Acoes",
+    "publicado": "23/12 08:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "As notícias sobre Petrobras e Copasa envolvem decisões de precificação e reajuste tarifário, que podem ter impacto em seus resultados e nos setores em que atuam. A ação da Axia é um evento corporativo específico.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798025486.9261208,
+    "titulo": "Sob Lula 3, Bolsa brasileira tem menor número de aberturas de capital desde o início do Plano Real",
+    "titulo_original": "Sob Lula 3, Bolsa brasileira tem menor número de aberturas de capital desde o início do Plano Real",
+    "fonte": "Folha Mercado",
+    "publicado": "23/12 04:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O baixo número de IPOs pode indicar um cenário de menor apetite por risco ou dificuldades no ambiente de negócios para novas empresas. Se esse cenário persistir, pode limitar o acesso de empresas a capital e a dinâmica de crescimento do mercado de capitais brasileiro.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798025486.9269984,
+    "titulo": "Banco do Brasil (BBAS3): 2026 foi a coroação do desastre e 2027 pode ser ainda pior, dizem gestores",
+    "titulo_original": "Banco do Brasil (BBAS3): 2026 foi a coroação do desastre e 2027 pode ser ainda pior, dizem gestores",
+    "fonte": "Money Times",
+    "publicado": "23/12 07:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A perspectiva negativa para o Banco do Brasil, especialmente em relação à inadimplência, pode indicar riscos para o setor bancário como um todo. Se a situação se agravar, pode haver um impacto na oferta de crédito e na saúde financeira do sistema bancário brasileiro.",
     "is_stocks": true
   }
 ]
