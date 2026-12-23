@@ -1024,5 +1024,120 @@
     "origem": "externa",
     "leitura_critica": "O preço do petróleo é um indicador importante para a inflação e para a atividade econômica global. Flutuações significativas podem ter impacto em custos de produção e transporte, mas a notícia em si não fornece dados específicos ou análises de impacto.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798038950.289876,
+    "titulo": "Japão eleva previsão de crescimento para ano fiscal de 2027",
+    "titulo_original": "Japão eleva previsão de crescimento para ano fiscal de 2027",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 12:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A elevação da previsão de crescimento sugere um cenário econômico mais otimista para o Japão. Se as medidas fiscais implementadas surtirem o efeito esperado, o país poderá apresentar uma recuperação mais robusta. Caso contrário, a economia pode não atingir os patamares projetados.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798038961.185241,
+    "titulo": "PIB do Canadá em outubro +0,2% contra +0,2% esperado",
+    "titulo_original": "Canada October GDP +0.2% vs +0.2% expected",
+    "fonte": "ForexLive",
+    "publicado": "23/12 10:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "Embora o PIB canadense tenha atingido a expectativa em outubro, a deterioração em setores domésticos e a projeção negativa para novembro sugerem um cenário de desaceleração. Se a fraqueza no consumo e no comércio persistir, o Banco do Canadá pode considerar ajustes em sua política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798038978.7123551,
+    "titulo": "Pedidos iniciais de seguro-desemprego nos EUA 181 mil contra estimativa de 190 mil",
+    "titulo_original": "US Initial jobless claims 181K vs 190K estimate",
+    "fonte": "ForexLive",
+    "publicado": "23/12 10:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A resiliência do mercado de trabalho americano, evidenciada pelos baixos pedidos de seguro-desemprego, sugere que a economia ainda tem fôlego. Essa força pode dar ao Federal Reserve mais margens para manter juros elevados por mais tempo, caso a inflação permaneça persistente.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798038987.414709,
+    "titulo": "Prévia da inflação reforça expectativa de preços pressionados no início de 2027, diz ASA",
+    "titulo_original": "Prévia da inflação reforça expectativa de preços pressionados no início de 2027, diz ASA",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 11:02",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O resultado do IPCA-15 em dezembro sinaliza que a inflação continuará sendo um desafio no início de 2027, o que pode levar o Banco Central a manter uma postura mais cautelosa. Se os riscos mencionados se materializarem com maior intensidade, a pressão sobre os preços pode se estender por mais tempo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798038987.4162571,
+    "titulo": "Bolsas em NY abrem em direções opostas e perto da estabilidade em dia de menor liquidez",
+    "titulo_original": "Bolsas em NY abrem em direções opostas e perto da estabilidade em dia de menor liquidez",
+    "fonte": "Valor Economico",
+    "publicado": "23/12 11:48",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A resiliência da economia americana, indicada pelos dados de PIB e inflação, pode levar o Fed a manter uma postura mais restritiva em relação aos juros. Se novas evidências de desaceleração surgirem, o mercado pode reavaliar essa expectativa, impactando os índices acionários.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798038987.4176772,
+    "titulo": "Vendas de novas casas nos EUA em novembro 562 mil contra 650 mil esperadas",
+    "titulo_original": "US November new home sales 562K vs 650K expected",
+    "fonte": "ForexLive",
+    "publicado": "23/12 12:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O resultado abaixo do esperado nas vendas de novas casas nos EUA pode indicar um arrefecimento na demanda por imóveis, com potenciais reflexos na construção civil e no emprego. Se essa tendência se confirmar em outros indicadores, pode sinalizar uma desaceleração econômica mais ampla.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798038987.4191058,
+    "titulo": "Wall Street tem tom misto com inflação acima do esperado e dúvidas sobre a lei de chips",
+    "titulo_original": "Wall Street tem tom misto com inflação acima do esperado e dúvidas sobre a lei de chips",
+    "fonte": "Money Times",
+    "publicado": "23/12 11:41",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A persistência da inflação nos EUA, aliada às incertezas sobre a política de chips, cria um cenário complexo para Wall Street. Se o Fed mantiver a política monetária restritiva por mais tempo devido à inflação, isso pode frear o crescimento econômico e pressionar os mercados acionários.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798038987.4207418,
+    "titulo": "Ibovespa cai com prévia de inflação e à espera de definição de equipe econômica; 5 coisas para saber antes de investir hoje (23)",
+    "titulo_original": "Ibovespa cai com prévia de inflação e à espera de definição de equipe econômica; 5 coisas para saber antes de investir hoje (23)",
+    "fonte": "Money Times",
+    "publicado": "23/12 10:18",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda do Ibovespa reflete a cautela dos investidores com a inflação e a incerteza política em relação à formação da equipe econômica. Se a definição da equipe trouxer sinais de maior compromisso com a estabilidade fiscal, o mercado pode reagir positivamente; caso contrário, a pressão de venda pode continuar.",
+    "is_stocks": true
   }
 ]
