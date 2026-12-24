@@ -986,5 +986,102 @@
     "origem": "domestica",
     "leitura_critica": "A alta do custo de vida, refletida no índice da FecomercioSP, indica pressões inflacionárias persistentes que podem influenciar as decisões futuras do Banco Central sobre a política monetária. Se os próximos dados de inflação continuarem a mostrar essa tendência de alta, o cenário para cortes de juros pode se tornar menos favorável.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1798130743.6769001,
+    "titulo": "Boletim Cambial (24/12): Euro e Dólar PTAX",
+    "titulo_original": "Boletim Cambial (24/12): Euro e Dólar PTAX - trademap.com.br",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "24/12 13:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O boletim cambial fornece dados sobre a cotação do Euro e do Dólar PTAX. Se os valores apresentados indicarem volatilidade significativa, isso pode sugerir mudanças no fluxo de capital internacional e impactar o mercado de câmbio.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798130749.3103411,
+    "titulo": "Queda do petróleo pode abrir espaço para redução de subsídios aos combustíveis em 2027, diz especialista",
+    "titulo_original": "Queda do petróleo pode abrir espaço para redução de subsídios aos combustíveis em 2027, diz especialista - Times Brasil | CNBC",
+    "fonte": "Google News Commodities",
+    "publicado": "24/12 12:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A possibilidade de redução de subsídios aos combustíveis, caso o preço do petróleo continue em queda, pode ter implicações fiscais e inflacionárias. Se essa redução se concretizar, pode aliviar a pressão sobre os cofres públicos e potencialmente afetar os preços ao consumidor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798130754.9535756,
+    "titulo": "Ajuste fiscal que faz o PIB crescer não é mito",
+    "titulo_original": "Ajuste fiscal que faz o PIB crescer não é mito",
+    "fonte": "Folha Mercado",
+    "publicado": "24/12 12:46",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A discussão sobre um ajuste fiscal que promova o crescimento do PIB sugere um cenário otimista para as finanças públicas. Se as projeções de superávit primário se concretizarem, isso pode indicar uma melhora na confiança dos investidores e um ambiente mais favorável para a economia.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798130760.547491,
+    "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+    "titulo_original": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+    "fonte": "Folha Mercado",
+    "publicado": "24/12 11:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A prorrogação do imposto sobre exportação de petróleo por mais 60 dias representa uma decisão fiscal com impacto na arrecadação. Se essa medida se tornar recorrente, pode influenciar as decisões de investimento de empresas do setor e a competitividade do petróleo brasileiro no mercado internacional.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798130769.4998648,
+    "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
+    "titulo_original": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "24/12 11:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O acompanhamento ao vivo da cotação do dólar é crucial para entender as dinâmicas de fluxo de capital. Se o dólar apresentar movimentos bruscos, isso pode indicar mudanças no apetite por risco ou na percepção de valor de ativos brasileiros.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798130769.50111,
+    "titulo": "Bolsas de NY avançam na véspera de Natal apesar de volume limitado de negócios",
+    "titulo_original": "Bolsas de NY avançam na véspera de Natal apesar de volume limitado de negócios",
+    "fonte": "Valor Economico",
+    "publicado": "24/12 11:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O avanço das bolsas de Nova York, mesmo com baixo volume de negócios, sugere um otimismo cauteloso no mercado, influenciado pela trégua comercial. Se a extensão dessa trégua se mantiver e novas tensões comerciais forem evitadas, isso pode sustentar um sentimento positivo nos mercados globais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798130769.5070612,
+    "titulo": "Balanço atrasado do BRB ainda de 2025 deve ser divulgado em janeiro, diz presidente",
+    "titulo_original": "Balanço atrasado do BRB ainda de 2025 deve ser divulgado em janeiro, diz presidente",
+    "fonte": "Valor Economico",
+    "publicado": "24/12 13:31",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A divulgação tardia do balanço financeiro do BRB pode indicar desafios na reestruturação do banco. Se a divulgação em janeiro de 2027 ocorrer conforme o previsto, isso pode sinalizar uma normalização das operações; caso contrário, pode levantar novas preocupações sobre a saúde financeira da instituição.",
+    "is_stocks": true
   }
 ]
