@@ -1,128 +1,5 @@
 [
   {
-    "_timestamp": 1798025457.4790218,
-    "titulo": "Inflação e fragilidade fiscal limitam espaço para queda da Selic em 2027",
-    "titulo_original": "Inflação e fragilidade fiscal limitam espaço para queda da Selic em 2027 - Valor Econômico",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "23/12 05:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A persistência da inflação e os desafios fiscais são fatores cruciais para a política monetária. Se esses fatores não forem controlados, o Banco Central terá um espaço limitado para reduzir a Selic, o que pode manter o custo do crédito elevado e impactar o crescimento econômico.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798025464.1432896,
-    "titulo": "Perspectiva de clima seco no Brasil impulsiona recuperação dos preços da soja",
-    "titulo_original": "Perspectiva de clima seco no Brasil impulsiona recuperação dos preços da soja - Bloomberg Línea Brasil",
-    "fonte": "Google News Commodities",
-    "publicado": "23/12 08:08",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "Condições climáticas adversas no Brasil, um grande produtor de commodities agrícolas, podem afetar a oferta e, consequentemente, os preços globais. Se a seca se intensificar, isso pode gerar pressão inflacionária em alimentos e impactar as exportações brasileiras.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798025471.7001317,
-    "titulo": "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
-    "titulo_original": "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 08:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A valorização do dólar pode beneficiar setores exportadores ou que dependem de insumos importados, como o mercado de reciclagem de papel, ao tornar seus produtos mais competitivos no mercado internacional. Se o câmbio permanecer em patamares elevados, isso pode sustentar a rentabilidade desses setores.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798025478.5238683,
-    "titulo": "Escolha de Trabuco para Fazenda é vista como ótima ou boa por 34%, diz Datafolha",
-    "titulo_original": "Escolha de Trabuco para Fazenda é vista como ótima ou boa por 34%, diz Datafolha",
-    "fonte": "Folha Mercado",
-    "publicado": "23/12 04:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A percepção pública sobre a escolha do Ministro da Fazenda pode influenciar a confiança do mercado e a expectativa sobre as políticas econômicas futuras. Se a aprovação for baixa, pode gerar incertezas sobre a capacidade do governo em implementar reformas e manter a estabilidade fiscal.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798025486.923218,
-    "titulo": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed",
-    "titulo_original": "Dow Jones Futuro sobe à espera de indicador de inflação preferido do Fed - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "23/12 05:49",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A expectativa em relação ao indicador de inflação preferido do Fed é um gatilho importante para os mercados globais. Se o dado vier acima do esperado, pode reforçar a visão de juros mais altos por mais tempo, impactando negativamente os ativos de risco; caso contrário, pode impulsionar uma alta generalizada.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798025486.92423,
-    "titulo": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
-    "titulo_original": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
-    "fonte": "Folha Mercado",
-    "publicado": "23/12 06:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de arrecadação abaixo do esperado para a tributação de dividendos pode indicar um impacto fiscal menor do que o inicialmente planejado. Se essa tendência se confirmar, pode ser necessário buscar outras fontes de receita ou rever as metas fiscais para o período.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798025486.9251838,
-    "titulo": "Petrobras (PETR4) estende apuração de preços, Axia (AXIA3) resgata R$ 2,2 bi e Copasa (CSMG3) reajusta tarifa",
-    "titulo_original": "Petrobras (PETR4) estende apuração de preços, Axia (AXIA3) resgata R$ 2,2 bi e Copasa (CSMG3) reajusta tarifa - trademap.com.br",
-    "fonte": "Google News Acoes",
-    "publicado": "23/12 08:08",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "As notícias sobre Petrobras e Copasa envolvem decisões de precificação e reajuste tarifário, que podem ter impacto em seus resultados e nos setores em que atuam. A ação da Axia é um evento corporativo específico.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798025486.9261208,
-    "titulo": "Sob Lula 3, Bolsa brasileira tem menor número de aberturas de capital desde o início do Plano Real",
-    "titulo_original": "Sob Lula 3, Bolsa brasileira tem menor número de aberturas de capital desde o início do Plano Real",
-    "fonte": "Folha Mercado",
-    "publicado": "23/12 04:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O baixo número de IPOs pode indicar um cenário de menor apetite por risco ou dificuldades no ambiente de negócios para novas empresas. Se esse cenário persistir, pode limitar o acesso de empresas a capital e a dinâmica de crescimento do mercado de capitais brasileiro.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798025486.9269984,
-    "titulo": "Banco do Brasil (BBAS3): 2026 foi a coroação do desastre e 2027 pode ser ainda pior, dizem gestores",
-    "titulo_original": "Banco do Brasil (BBAS3): 2026 foi a coroação do desastre e 2027 pode ser ainda pior, dizem gestores",
-    "fonte": "Money Times",
-    "publicado": "23/12 07:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A perspectiva negativa para o Banco do Brasil, especialmente em relação à inadimplência, pode indicar riscos para o setor bancário como um todo. Se a situação se agravar, pode haver um impacto na oferta de crédito e na saúde financeira do sistema bancário brasileiro.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798031779.736042,
     "titulo": "Taxas futuras de juros sobem com dólar e de olho na abertura do IPCA-15",
     "titulo_original": "Taxas futuras de juros sobem com dólar e de olho na abertura do IPCA-15 - UOL Economia",
@@ -1082,6 +959,83 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A divulgação tardia do balanço financeiro do BRB pode indicar desafios na reestruturação do banco. Se a divulgação em janeiro de 2027 ocorrer conforme o previsto, isso pode sinalizar uma normalização das operações; caso contrário, pode levantar novas preocupações sobre a saúde financeira da instituição.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798137052.833786,
+    "titulo": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
+    "titulo_original": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
+    "fonte": "Valor Economico",
+    "publicado": "24/12 10:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A mudança nas atribuições do conselho pode impactar a gestão de precatórios e o controle de riscos fiscais. Se a nova estrutura permitir maior eficiência na análise e pagamento, pode haver um alívio na pressão sobre o orçamento; caso contrário, pode gerar incertezas sobre o fluxo de caixa.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798137058.872408,
+    "titulo": "Inflação de serviços pressiona o Fed, e Chile deve subir juros de novo em janeiro",
+    "titulo_original": "Inflação de serviços pressiona o Fed, e Chile deve subir juros de novo em janeiro - Exame",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "24/12 15:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A pressão inflacionária nos EUA pode levar o Fed a manter uma postura mais restritiva, enquanto a decisão do Chile de subir juros indica um cenário de aperto monetário na América Latina. Se o Fed sinalizar novas altas, isso pode reforçar a tendência de juros elevados globalmente; se o Chile continuar a subir juros, pode impactar a atividade econômica local.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798137068.2371948,
+    "titulo": "Bessent anuncia que EUA e China concordaram em estender trégua comercial de Busan por 6 meses",
+    "titulo_original": "Bessent anuncia que EUA e China concordaram em estender trégua comercial de Busan por 6 meses",
+    "fonte": "Money Times",
+    "publicado": "24/12 10:30",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A extensão da trégua comercial entre EUA e China pode trazer alguma estabilidade às relações bilaterais e impactar o comércio global. Se a trégua for efetivamente mantida, pode haver um alívio nas tensões que afetam cadeias de suprimentos; caso contrário, a incerteza pode retornar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798137074.2525294,
+    "titulo": "EUA: Trump assina nova Farm Bill; associações de milho e soja comemoram a medida",
+    "titulo_original": "EUA: Trump assina nova Farm Bill; associações de milho e soja comemoram a medida - UOL Notícias",
+    "fonte": "Google News Commodities",
+    "publicado": "24/12 15:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A assinatura da Farm Bill nos EUA pode ter implicações para o mercado global de commodities agrícolas. Se a legislação favorecer a produção e exportação, pode impactar os preços de milho e soja; a ausência de conexão explícita com juros, inflação ou fiscal limita a classificação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798137080.8384979,
+    "titulo": "Trump diz que assinará amplos controles de exportação de chips. Ações dos EUA caem",
+    "titulo_original": "Trump says he will sign sweeping chip export controls. US stocks move lower",
+    "fonte": "ForexLive",
+    "publicado": "24/12 14:58",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A decisão de Trump sobre controles de exportação de chips para a China pode gerar tensões comerciais e impactar o setor de tecnologia globalmente. Se as restrições forem rigorosas, empresas de semicondutores podem enfrentar desafios de receita; se houver flexibilização posterior, o mercado pode se recuperar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798137080.8402586,
+    "titulo": "Como a crise da Braskem pesou na decisão de encarecer a resina dos EUA e do Canadá",
+    "titulo_original": "Como a crise da Braskem pesou na decisão de encarecer a resina dos EUA e do Canadá",
+    "fonte": "InvestNews",
+    "publicado": "24/12 10:51",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A notícia indica uma decisão de precificação de um produto com potencial impacto em cadeias produtivas. Se a sobretaxa for confirmada, pode haver aumento de custos para a indústria do plástico no Brasil, afetando a inflação de alguns bens; a ausência de uma decisão fiscal explícita limita a classificação.",
     "is_stocks": true
   }
 ]
