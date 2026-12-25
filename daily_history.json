@@ -1,102 +1,5 @@
 [
   {
-    "_timestamp": 1798130743.6769001,
-    "titulo": "Boletim Cambial (24/12): Euro e Dólar PTAX",
-    "titulo_original": "Boletim Cambial (24/12): Euro e Dólar PTAX - trademap.com.br",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "24/12 13:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O boletim cambial fornece dados sobre a cotação do Euro e do Dólar PTAX. Se os valores apresentados indicarem volatilidade significativa, isso pode sugerir mudanças no fluxo de capital internacional e impactar o mercado de câmbio.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798130749.3103411,
-    "titulo": "Queda do petróleo pode abrir espaço para redução de subsídios aos combustíveis em 2027, diz especialista",
-    "titulo_original": "Queda do petróleo pode abrir espaço para redução de subsídios aos combustíveis em 2027, diz especialista - Times Brasil | CNBC",
-    "fonte": "Google News Commodities",
-    "publicado": "24/12 12:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A possibilidade de redução de subsídios aos combustíveis, caso o preço do petróleo continue em queda, pode ter implicações fiscais e inflacionárias. Se essa redução se concretizar, pode aliviar a pressão sobre os cofres públicos e potencialmente afetar os preços ao consumidor.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798130754.9535756,
-    "titulo": "Ajuste fiscal que faz o PIB crescer não é mito",
-    "titulo_original": "Ajuste fiscal que faz o PIB crescer não é mito",
-    "fonte": "Folha Mercado",
-    "publicado": "24/12 12:46",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A discussão sobre um ajuste fiscal que promova o crescimento do PIB sugere um cenário otimista para as finanças públicas. Se as projeções de superávit primário se concretizarem, isso pode indicar uma melhora na confiança dos investidores e um ambiente mais favorável para a economia.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798130760.547491,
-    "titulo": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
-    "titulo_original": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
-    "fonte": "Folha Mercado",
-    "publicado": "24/12 11:23",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A prorrogação do imposto sobre exportação de petróleo por mais 60 dias representa uma decisão fiscal com impacto na arrecadação. Se essa medida se tornar recorrente, pode influenciar as decisões de investimento de empresas do setor e a competitividade do petróleo brasileiro no mercado internacional.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798130769.4998648,
-    "titulo": "Dólar hoje: siga ao vivo o valor da cotação",
-    "titulo_original": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "24/12 11:38",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O acompanhamento ao vivo da cotação do dólar é crucial para entender as dinâmicas de fluxo de capital. Se o dólar apresentar movimentos bruscos, isso pode indicar mudanças no apetite por risco ou na percepção de valor de ativos brasileiros.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798130769.50111,
-    "titulo": "Bolsas de NY avançam na véspera de Natal apesar de volume limitado de negócios",
-    "titulo_original": "Bolsas de NY avançam na véspera de Natal apesar de volume limitado de negócios",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 11:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O avanço das bolsas de Nova York, mesmo com baixo volume de negócios, sugere um otimismo cauteloso no mercado, influenciado pela trégua comercial. Se a extensão dessa trégua se mantiver e novas tensões comerciais forem evitadas, isso pode sustentar um sentimento positivo nos mercados globais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798130769.5070612,
-    "titulo": "Balanço atrasado do BRB ainda de 2025 deve ser divulgado em janeiro, diz presidente",
-    "titulo_original": "Balanço atrasado do BRB ainda de 2025 deve ser divulgado em janeiro, diz presidente",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 13:31",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A divulgação tardia do balanço financeiro do BRB pode indicar desafios na reestruturação do banco. Se a divulgação em janeiro de 2027 ocorrer conforme o previsto, isso pode sinalizar uma normalização das operações; caso contrário, pode levantar novas preocupações sobre a saúde financeira da instituição.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798137052.833786,
     "titulo": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
     "titulo_original": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
@@ -653,5 +556,31 @@
     "origem": "externa",
     "leitura_critica": "A declaração de Milei sobre o fim da inflação na Argentina pode sinalizar uma confiança em suas políticas econômicas. Se a inflação argentina continuar a cair consistentemente, isso pode reforçar a percepção de estabilidade na região; caso contrário, a credibilidade de suas projeções pode ser questionada.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1798241452.6488607,
+    "titulo": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
+    "titulo_original": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
+    "fonte": "Valor Economico",
+    "publicado": "25/12 19:32",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A compra de armamentos, embora seja uma decisão fiscal concreta, não possui impacto direto nos canais de juros, inflação ou atividade econômica. A relevância se restringe ao aspecto orçamentário e regulatório da aquisição.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798241461.0537753,
+    "titulo": "Ibovespa fecha em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12)",
+    "titulo_original": "Ibovespa fecha em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12) - Jovem Pan",
+    "fonte": "Google News Acoes",
+    "publicado": "25/12 18:32",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O desempenho do Ibovespa reflete o sentimento geral do mercado acionário brasileiro. Se a alta for sustentada nos próximos pregões, pode indicar um aumento no apetite por risco; caso contrário, uma reversão pode sinalizar cautela em relação a fatores macroeconômicos ainda não totalmente precificados.",
+    "is_stocks": true
   }
 ]
