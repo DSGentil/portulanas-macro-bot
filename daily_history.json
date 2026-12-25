@@ -639,5 +639,55 @@
     "origem": "externa",
     "leitura_critica": "A queda nas bolsas asiáticas, influenciada pelo setor de tecnologia, pode ser um indicativo de aversão ao risco em mercados emergentes. Se o baixo volume de negócios persistir, a volatilidade pode aumentar em outros mercados.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798211742.906976,
+    "titulo": "Finlândia diz ter abatido provável míssil de cruzeiro russo em seu espaço aéreo",
+    "titulo_original": "Finlândia diz ter abatido provável míssil de cruzeiro russo em seu espaço aéreo",
+    "fonte": "Valor Economico",
+    "publicado": "25/12 11:24",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A interceptação de um míssil russo no espaço aéreo finlandês eleva o nível de tensão na região. Se houver confirmação de que o míssil foi lançado intencionalmente, isso poderia intensificar a retórica e as ações militares entre a Rússia e a OTAN.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798211748.878664,
+    "titulo": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos - G1",
+    "titulo_original": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos - G1",
+    "fonte": "Google News Geopolitica",
+    "publicado": "25/12 07:44",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A troca de acusações e os ataques durante o período de Natal indicam a persistência do conflito entre Rússia e Ucrânia. Se as hostilidades continuarem a escalar, isso pode impactar a segurança energética global e gerar volatilidade nos mercados de commodities, além de aumentar o risco geopolítico.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798211754.8330395,
+    "titulo": "Ações caem no Japão e na China no pregão de Natal",
+    "titulo_original": "Ações caem no Japão e na China no pregão de Natal",
+    "fonte": "Money Times",
+    "publicado": "25/12 11:31",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nas bolsas asiáticas pode ser um reflexo de ajustes após ganhos recentes nos EUA, com a menor liquidez do feriado potencializando movimentos. Se os mercados europeus e americanos abrirem em baixa após o feriado, essa tendência pode se estender para outros mercados globais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798211761.4861639,
+    "titulo": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
+    "titulo_original": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
+    "fonte": "Money Times",
+    "publicado": "25/12 10:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A celebração do fim da escala 6x1 e das bets pelo presidente Lula indica uma consolidação de decisões regulatórias. Se a regulamentação das apostas esportivas for efetivamente implementada com regras claras, isso pode gerar novas fontes de arrecadação fiscal e impactar o setor de entretenimento.",
+    "is_stocks": true
   }
 ]
