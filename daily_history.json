@@ -1,19 +1,5 @@
 [
   {
-    "_timestamp": 1798125344.5640333,
-    "titulo": "Custo de vida sobe 5,11% na Grande SP em 12 meses, diz FecomercioSP",
-    "titulo_original": "Custo de vida sobe 5,11% na Grande SP em 12 meses, diz FecomercioSP",
-    "fonte": "Folha Mercado",
-    "publicado": "24/12 12:11",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta do custo de vida, refletida no índice da FecomercioSP, indica pressões inflacionárias persistentes que podem influenciar as decisões futuras do Banco Central sobre a política monetária. Se os próximos dados de inflação continuarem a mostrar essa tendência de alta, o cenário para cortes de juros pode se tornar menos favorável.",
-    "is_stocks": false
-  },
-  {
     "_timestamp": 1798130743.6769001,
     "titulo": "Boletim Cambial (24/12): Euro e Dólar PTAX",
     "titulo_original": "Boletim Cambial (24/12): Euro e Dólar PTAX - trademap.com.br",
@@ -653,5 +639,19 @@
     "origem": "domestica",
     "leitura_critica": "A decisão de estender o prazo para a política de preços de combustíveis pode indicar uma tentativa da Petrobras de mitigar impactos de volatilidade externa. Se os preços do petróleo continuarem em patamares elevados, a empresa poderá ter que reavaliar essa política mais adiante.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798236045.5549972,
+    "titulo": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
+    "titulo_original": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
+    "fonte": "Folha Mercado",
+    "publicado": "25/12 18:15",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A declaração de Milei sobre o fim da inflação na Argentina pode sinalizar uma confiança em suas políticas econômicas. Se a inflação argentina continuar a cair consistentemente, isso pode reforçar a percepção de estabilidade na região; caso contrário, a credibilidade de suas projeções pode ser questionada.",
+    "is_stocks": false
   }
 ]
