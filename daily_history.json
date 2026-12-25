@@ -559,5 +559,85 @@
     "origem": "ambas",
     "leitura_critica": "A análise comparativa do rendimento de diversos ativos em 2026 oferece um panorama sobre o desempenho de diferentes classes de investimento. Se o cenário de juros altos persistir em 2027, o CDI pode continuar a apresentar retornos consistentes; caso contrário, a Bolsa e o dólar podem apresentar maior volatilidade, com potencial para ganhos ou perdas mais expressivas.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798204546.0070105,
+    "titulo": "GOVERNO PRORROGA POR 60 DIAS IMPOSTO DE 12% SOBRE EXPORTAÇÃO DE PETRÓLEO",
+    "titulo_original": "GOVERNO PRORROGA POR 60 DIAS IMPOSTO DE 12% SOBRE EXPORTAÇÃO DE PETRÓLEO - Bahia Econômica",
+    "fonte": "Google News Commodities",
+    "publicado": "25/12 06:59",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A prorrogação do imposto de 12% sobre a exportação de petróleo pode afetar a rentabilidade das empresas exportadoras e, potencialmente, a arrecadação fiscal do governo. Se essa medida se tornar permanente, pode desestimular investimentos no setor de petróleo e gás no Brasil.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798204553.2826967,
+    "titulo": "Trump diz que sancionará projeto que restringe exportação de chips",
+    "titulo_original": "Trump diz que sancionará projeto que restringe exportação de chips - Poder360",
+    "fonte": "Google News Geopolitica",
+    "publicado": "25/12 05:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A decisão de Trump de sancionar um projeto que restringe a exportação de chips pode gerar tensões comerciais e afetar cadeias de suprimentos globais. Se a restrição for implementada, empresas que dependem desses componentes podem buscar alternativas, impactando a produção e os preços.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798204560.5886245,
+    "titulo": "Guarda Revolucionária ameaça paralisar petróleo e gás do Oriente Médio se o Irã for atacado de novo",
+    "titulo_original": "Guarda Revolucionária ameaça paralisar petróleo e gás do Oriente Médio se o Irã for atacado de novo - Gazeta do Povo",
+    "fonte": "Google News Commodities",
+    "publicado": "25/12 06:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A ameaça da Guarda Revolucionária de paralisar o fornecimento de petróleo e gás do Oriente Médio representa um risco significativo para a estabilidade do mercado energético global. Se um ataque ao Irã ocorrer e essa ameaça for concretizada, os preços do petróleo podem disparar, afetando a inflação mundial e a atividade econômica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798204569.4777877,
+    "titulo": "Novos arranjos redesenham o mercado de trabalho",
+    "titulo_original": "Novos arranjos redesenham o mercado de trabalho",
+    "fonte": "Valor Economico",
+    "publicado": "25/12 09:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A tendência de maior flexibilidade e trabalho autônomo no mercado de trabalho pode impactar a produtividade e a arrecadação fiscal se não for acompanhada por adaptações regulatórias. Se a escassez de mão de obra qualificada se agravar, as empresas podem ter que aumentar salários e benefícios para atrair talentos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798204569.478963,
+    "titulo": "Braskem (BRKM5): Gecex aprova aplicação integral de direitos antidumping sobre resinas dos EUA e Canadá",
+    "titulo_original": "Braskem (BRKM5): Gecex aprova aplicação integral de direitos antidumping sobre resinas dos EUA e Canadá",
+    "fonte": "Money Times",
+    "publicado": "25/12 09:48",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão do Gecex de aplicar integralmente os direitos antidumping sobre resinas dos EUA e Canadá pode aumentar os custos para empresas que utilizam esses insumos no Brasil. Se essa medida encarecer a produção local, pode haver repasse de preços ao consumidor final ou busca por fornecedores alternativos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798204569.4800687,
+    "titulo": "Bolsas asiáticas fecham majoritariamente em queda com peso de tecnologia",
+    "titulo_original": "Bolsas asiáticas fecham majoritariamente em queda com peso de tecnologia",
+    "fonte": "Valor Economico",
+    "publicado": "25/12 10:09",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda nas bolsas asiáticas, influenciada pelo setor de tecnologia, pode ser um indicativo de aversão ao risco em mercados emergentes. Se o baixo volume de negócios persistir, a volatilidade pode aumentar em outros mercados.",
+    "is_stocks": true
   }
 ]
