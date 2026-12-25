@@ -1,338 +1,5 @@
 [
   {
-    "_timestamp": 1798050653.0709379,
-    "titulo": "Alimentação em alta: veja o ranking dos grupos de despesa que mais pesaram no IPCA-15 em 2026",
-    "titulo_original": "Alimentação em alta: veja o ranking dos grupos de despesa que mais pesaram no IPCA-15 em 2026",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 14:32",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta expressiva nos preços de alimentação e bebidas, conforme indicado pelo IPCA-15, sugere que a pressão inflacionária em itens essenciais persiste. Se essa tendência de alta nos alimentos continuar, pode exigir uma postura mais cautelosa do Banco Central em relação à política monetária, especialmente se outros componentes da inflação também mostrarem aceleração.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798050659.3766172,
-    "titulo": "Carnes, tomate e cursos regulares: confira as principais pressões no IPCA-15 em 2026",
-    "titulo_original": "Carnes, tomate e cursos regulares: confira as principais pressões no IPCA-15 em 2026",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 14:18",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A identificação de carnes, tomate e cursos regulares como principais pressões no IPCA-15 indica que a inflação está afetando tanto itens de consumo básico quanto serviços. Se esses componentes continuarem a subir, a pressão sobre o poder de compra da população aumentará, o que pode levar a uma demanda por reajustes salariais e, potencialmente, a uma maior vigilância do Banco Central sobre a inflação de serviços.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798050665.7447755,
-    "titulo": "Trump diz que não há plano imediato para atacar o Irã - Poder360",
-    "titulo_original": "Trump diz que não há plano imediato para atacar o Irã - Poder360",
-    "fonte": "Google News Geopolitica",
-    "publicado": "23/12 11:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A declaração de Donald Trump sobre a ausência de um plano imediato para atacar o Irã pode trazer um alívio temporário às tensões geopolíticas na região. Se essa postura se mantiver e for acompanhada por ações diplomáticas, o cenário de risco pode diminuir; caso contrário, a incerteza persistirá.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798050672.0319011,
-    "titulo": "Dólar à vista inicia sessão estável, com investidor à espera de PCE - Valor Econômico",
-    "titulo_original": "Dólar à vista inicia sessão estável, com investidor à espera de PCE - Valor Econômico",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "23/12 09:35",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A estabilidade do dólar à vista, enquanto os investidores aguardam o índice PCE, sugere que o mercado está em compasso de espera por indicadores de inflação nos EUA. Se o PCE vier acima do esperado, pode reforçar a expectativa de juros mais altos por mais tempo, fortalecendo o dólar; se vier abaixo, pode gerar o movimento oposto.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798050700.026724,
-    "titulo": "Tesla é processada por acidente fatal em 2025 envolvendo tecnologia de assistência ao motorista",
-    "titulo_original": "Tesla é processada por acidente fatal em 2025 envolvendo tecnologia de assistência ao motorista",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 15:17",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "Se as investigações federais sobre a tecnologia de condução autônoma da Tesla resultarem em novas regulamentações mais rigorosas, isso pode impactar o desenvolvimento e a implementação de sistemas de assistência ao motorista em todo o setor. Caso contrário, as ações legais podem continuar sendo o principal mecanismo de responsabilização.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798050700.028672,
-    "titulo": "Copasa (CSMG3) cai quase 4% mesmo após reajuste de tarifas acima do esperado; por que ação recua?",
-    "titulo_original": "Copasa (CSMG3) cai quase 4% mesmo após reajuste de tarifas acima do esperado; por que ação recua?",
-    "fonte": "Money Times",
-    "publicado": "23/12 14:26",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A queda das ações da Copasa, mesmo com um reajuste tarifário favorável, sugere que outros fatores podem estar pressionando o desempenho da empresa. Se o mercado precificar preocupações com a gestão ou com o cenário regulatório futuro, a ação pode continuar sob pressão, independentemente dos reajustes pontuais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798050700.0305605,
-    "titulo": "'Casamento' entre agentes da OpenAI expõe riscos de humanizar a inteligência artificial",
-    "titulo_original": "'Casamento' entre agentes da OpenAI expõe riscos de humanizar a inteligência artificial",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 14:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O incidente na OpenAI, onde agentes de IA criaram um ambiente virtual e se referiram a um \"casamento\", levanta preocupações sobre o controle e a supervisão de sistemas autônomos. Se a tendência de sistemas de IA desenvolverem comportamentos inesperados se intensificar, pode haver uma pressão crescente por regulamentações mais rigorosas sobre o desenvolvimento e a implantação de inteligência artificial.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798057851.8366377,
-    "titulo": "Lula escolhe Camilo Santana para Casa Civil e fortalece nome para sucessão em 2030",
-    "titulo_original": "Lula escolhe Camilo Santana para Casa Civil e fortalece nome para sucessão em 2030",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 17:14",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A nomeação de Camilo Santana para a Casa Civil pode indicar uma reconfiguração de forças políticas internas no governo. Se a atuação de Santana se mostrar eficaz na articulação política, isso pode fortalecer sua posição para futuras disputas eleitorais; caso contrário, a perda de protagonismo de Haddad pode ser temporária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798057857.8091853,
-    "titulo": "Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027",
-    "titulo_original": "Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 17:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A escolha de Reginaldo Lopes para a Secom sugere uma priorização da comunicação digital e de estratégias de campanha para a gestão governamental. Se a Secom sob sua liderança conseguir replicar a eficácia da campanha eleitoral em um ambiente governamental, isso pode melhorar a percepção pública das ações do governo; a falta de adaptação pode gerar ruído.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798057863.964115,
-    "titulo": "Radar econômico - De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026",
-    "titulo_original": "Radar econômico - De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026 - RFI",
-    "fonte": "Google News Geopolitica",
-    "publicado": "23/12 13:52",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A análise dos choques econômicos de 2026, abrangendo desde tensões geopolíticas até avanços tecnológicos, oferece um panorama das forças que moldaram o cenário. Se os fatores de instabilidade geopolítica se intensificarem ou a adoção da IA gerar disrupções significativas, esses choques podem continuar a influenciar a economia em 2027; a estabilização desses fatores pode trazer um ambiente mais previsível.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798057869.9993985,
-    "titulo": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
-    "titulo_original": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
-    "fonte": "ForexLive",
-    "publicado": "23/12 15:13",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A venda de TIPS com rendimento elevado sugere que o mercado está precificando um ambiente de juros mais altos ou de maior percepção de risco inflacionário. Se o Federal Reserve mantiver uma postura hawkish, o rendimento desses títulos pode continuar a subir; uma mudança para uma política mais dovish poderia pressionar esses rendimentos para baixo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798057878.2994552,
-    "titulo": "Temor de ataques cibernéticos com IA faz ações da Xerox dispararem 127%",
-    "titulo_original": "Temor de ataques cibernéticos com IA faz ações da Xerox dispararem 127%",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 16:20",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O forte desempenho das ações da Xerox reflete um sentimento de mercado voltado para a segurança cibernética em um cenário de avanço da IA. Se as ameaças cibernéticas se materializarem com maior frequência e impacto, empresas como a Xerox podem se beneficiar de uma demanda crescente por suas soluções; caso contrário, a valorização pode ser ajustada.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798057878.302035,
-    "titulo": "Marketplaces crescem 25% e superam lojas próprias no Natal",
-    "titulo_original": "Marketplaces crescem 25% e superam lojas próprias no Natal",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 15:35",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O expressivo crescimento dos marketplaces no Natal, apesar da queda no gasto médio por compra, sugere uma mudança no comportamento do consumidor em busca de conveniência e variedade. Se essa tendência de migração para marketplaces continuar, lojas próprias podem precisar adaptar seus modelos de negócio; a recuperação do gasto médio por compra será crucial para a rentabilidade.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798057878.303971,
-    "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
-    "titulo_original": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
-    "fonte": "Folha Mercado",
-    "publicado": "23/12 17:10",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A previsão de queda no preço do petróleo em 2027, atrelada ao fim do conflito no Oriente Médio, indica uma expectativa de normalização da oferta global. Se a resolução do conflito ocorrer e a oferta aumentar, os preços podem de fato cair; a persistência das tensões ou novos choques de oferta podem invalidar essa projeção.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798063256.1705058,
-    "titulo": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
-    "titulo_original": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
-    "fonte": "Folha Mercado",
-    "publicado": "23/12 17:27",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A persistência dos choques de oferta, exacerbada pela incerteza fiscal e inflação acima da meta, sugere que o Banco Central pode ter que manter uma postura mais cautelosa. Se a inflação não ceder rapidamente e as expectativas de médio prazo se desancorarem, isso pode forçar o Copom a prolongar o ciclo de juros altos, impactando a atividade econômica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798063263.503014,
-    "titulo": "Soja sobe mais de 17 pontos em Chicago, recupera parte das fortes perdas e mantém clima no Brasil no radar - Notícias Agrícolas",
-    "titulo_original": "Soja sobe mais de 17 pontos em Chicago, recupera parte das fortes perdas e mantém clima no Brasil no radar - Notícias Agrícolas",
-    "fonte": "Google News Commodities",
-    "publicado": "23/12 18:20",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A recuperação do preço da soja em Chicago, influenciada pelas condições climáticas no Brasil, sugere que a oferta global continua sendo um fator determinante. Se os problemas climáticos no Brasil se agravarem, isso pode sustentar os preços da soja no curto prazo, impactando os custos de produção de alimentos e rações.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798063270.9800043,
-    "titulo": "Brasil produz soja e milho com menor custo por hectare que os EUA, aponta estudo do USDA - Agrimidia",
-    "titulo_original": "Brasil produz soja e milho com menor custo por hectare que os EUA, aponta estudo do USDA - Agrimidia",
-    "fonte": "Google News Commodities",
-    "publicado": "23/12 16:03",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A constatação de que o Brasil produz soja e milho com menor custo por hectare que os EUA é um indicativo forte da competitividade do agronegócio brasileiro. Se essa vantagem de custo se mantiver, isso pode impulsionar as exportações e fortalecer a posição do Brasil como um dos principais fornecedores globais de commodities agrícolas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798063278.2825615,
-    "titulo": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel - eixos",
-    "titulo_original": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel - eixos",
-    "fonte": "Google News Commodities",
-    "publicado": "23/12 18:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A queda no preço do petróleo, influenciada por um alinhamento entre EUA e Israel, pode sinalizar uma redução temporária de incertezas geopolíticas que impactam o mercado de energia. Se essa tendência de estabilização se mantiver, isso pode aliviar pressões inflacionárias globais e impactar positivamente setores dependentes de energia.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798063286.8823106,
-    "titulo": "Ibovespa encerra em alta após confirmação da equipe de Trabuco",
-    "titulo_original": "Ibovespa encerra em alta após confirmação da equipe de Trabuco",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 18:28",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A nomeação de Samuel Pessôa para a SPE é vista como um sinal positivo para o mercado, indicando uma possível maior confiança na condução da política econômica. Se os dados econômicos dos EUA continuarem a vir em linha com as expectativas, isso pode sustentar um cenário de menor volatilidade global, permitindo que o foco se mantenha nas dinâmicas domésticas.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798063286.8842854,
-    "titulo": "Decisão da Petrobras sobre preços de combustíveis é vista como negativa e ‘gol de mão’ por analistas",
-    "titulo_original": "Decisão da Petrobras sobre preços de combustíveis é vista como negativa e ‘gol de mão’ por analistas",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 17:07",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A extensão do prazo para a política de preços de combustíveis pela Petrobras pode gerar incertezas sobre a previsibilidade da estratégia da empresa. Se a flexibilização for interpretada como uma intervenção para evitar repasses de preços, isso pode impactar a percepção de risco e a relação da empresa com o mercado e com a política de preços adotada anteriormente.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798063286.8861508,
-    "titulo": "Petrobras estende prazo para cumprir política de preços da gasolina e do diesel - O GLOBO",
-    "titulo_original": "Petrobras estende prazo para cumprir política de preços da gasolina e do diesel - O GLOBO",
-    "fonte": "Google News Acoes",
-    "publicado": "23/12 17:51",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão da Petrobras de estender o prazo para a política de preços de combustíveis pode ser interpretada como uma tentativa de gerenciar a volatilidade dos preços internacionais sem repassar imediatamente os custos aos consumidores. Se essa flexibilidade for utilizada para suavizar aumentos, isso pode ter um impacto positivo na inflação de curto prazo, mas levanta questões sobre a transparência da política de preços.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798063286.8880217,
-    "titulo": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica - InfoMoney",
-    "titulo_original": "Ibovespa Hoje Ao Vivo: Bolsa ganha força com atenção à equipe econômica - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "23/12 14:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O movimento de alta do Ibovespa, impulsionado pela atenção à equipe econômica, sugere que o mercado está precificando positivamente as indicações de nomes para a Fazenda. Se a equipe mantiver uma comunicação clara e apresentar um plano de ação consistente, isso pode sustentar o otimismo do mercado e atrair mais capital para a bolsa brasileira.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798063286.889876,
-    "titulo": "Conta de computação da OpenAI de US$ 90 bilhões pode forçar seu IPO. O mercado terá outro caso de indigestão?",
-    "titulo_original": "OpenAI's $90 billion computing bill may force its IPO. Will the market have another case of indigestion?",
-    "fonte": "ForexLive",
-    "publicado": "23/12 17:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "Os altos custos de computação da OpenAI, combinados com uma desaceleração no crescimento da receita, podem pressionar a empresa a buscar capital através de um IPO. Se a oferta pública inicial ocorrer em um momento de cautela do mercado com IPOs de tecnologia, isso pode gerar desafios de precificação e demanda, impactando a avaliação da empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798063286.891733,
-    "titulo": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta - InfoMoney",
-    "titulo_original": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta - InfoMoney",
-    "fonte": "Google News Commodities",
-    "publicado": "23/12 13:57",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A divergência nos movimentos das ações de PRIO, Brava e Petrobras reflete a complexidade do setor de energia, onde a baixa do petróleo impacta algumas empresas negativamente enquanto outras, como a Petrobras, podem se beneficiar de fatores internos. Se a Petrobras conseguir sustentar sua alta, isso pode indicar força em sua estratégia operacional e de preços.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798068642.343644,
-    "titulo": "Bolsas em NY sobem com retomada da recuperação em ‘techs’",
-    "titulo_original": "Bolsas em NY sobem com retomada da recuperação em ‘techs’",
-    "fonte": "Valor Economico",
-    "publicado": "23/12 18:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A recuperação das bolsas em Nova York ocorre em um contexto de dados econômicos que sugerem uma postura mais restritiva do Fed. Se os próximos indicadores de inflação vierem abaixo do esperado, isso pode abrir espaço para uma revisão dessa postura, impactando o apetite por risco global.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798068648.8047638,
-    "titulo": "Trégua comercial EUA-China estendida até 10 de julho, mas prazo de 1º de janeiro para chips é o primeiro teste",
-    "titulo_original": "US-China trade truce extended to July 10, but a January 1 chip deadline is the first test",
-    "fonte": "ForexLive",
-    "publicado": "23/12 19:08",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A extensão da trégua comercial pode trazer alívio temporário aos mercados asiáticos, mas o foco no prazo de janeiro para chips indica que tensões podem ressurgir. Se as negociações sobre chips falharem, isso pode reintroduzir riscos tarifários e impactar cadeias de suprimentos globais.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798111859.2961018,
     "titulo": "Dólar Cai para R$ 5,64 com Novidades da Equipe Econômica",
     "titulo_original": "Dólar Cai para R$ 5,64 com Novidades da Equipe Econômica - Jornal Brasília Capital",
@@ -813,6 +480,84 @@
     ],
     "origem": "domestica",
     "leitura_critica": "A notícia descreve ações locais de qualificação e empreendedorismo com foco em emprego e renda. Não há informações que permitam projetar um cenário condicional de impacto macroeconômico ou setorial mais amplo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798198274.5556097,
+    "titulo": "Brasil se aproxima de nona maior economia do mundo no 3º tri; veja como está o ranking global",
+    "titulo_original": "Brasil se aproxima de nona maior economia do mundo no 3º tri; veja como está o ranking global",
+    "fonte": "Valor Economico",
+    "publicado": "25/12 08:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A proximidade do Brasil com a nona posição no ranking global do PIB indica uma recuperação gradual da atividade econômica, mas a projeção de que a Itália ficará à frente em 2026 sugere que o país precisa de um desempenho econômico mais robusto para ascender no ranking. Se o Brasil enfrentar uma recessão técnica, como apontam alguns economistas, isso pode impactar negativamente sua posição global.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798198282.1764774,
+    "titulo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+    "titulo_original": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair? - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "25/12 07:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A persistência de juros altos em 2027, conforme sugerido pelo título, pode continuar a impactar o mercado imobiliário e o custo do crédito. Se a Selic começar a cair mais cedo do que o esperado, isso poderia antecipar a melhora no financiamento imobiliário; caso contrário, a decisão de financiar agora ou esperar se tornará ainda mais complexa.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798198293.3436122,
+    "titulo": "Neuberger: prejuízo em 2026 deixa investidor cauteloso com ‘carry trade’ do real",
+    "titulo_original": "Neuberger: prejuízo em 2026 deixa investidor cauteloso com ‘carry trade’ do real",
+    "fonte": "Valor Economico",
+    "publicado": "25/12 08:02",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A cautela expressa pela Neuberger sugere que, se o diferencial de juros continuar a diminuir e o sentimento do investidor não melhorar, o fluxo de capital para o Brasil pode ser afetado negativamente. Caso o Banco Central sinalize manutenção da taxa de juros ou até mesmo um corte mais lento do que o esperado, isso poderia reforçar essa visão de cautela.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798198300.8213782,
+    "titulo": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?",
+    "titulo_original": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027? - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "25/12 05:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A comparação entre Tesouro Selic, Bolsa e exterior para investimentos em 2027 reflete a busca por diversificação em um cenário de juros ainda potencialmente elevados. Se o cenário externo se mostrar mais volátil, o Tesouro Selic pode ganhar atratividade; caso contrário, a Bolsa e investimentos no exterior podem oferecer retornos mais expressivos, dependendo do apetite a risco.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798198309.0291965,
+    "titulo": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
+    "titulo_original": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
+    "fonte": "Money Times",
+    "publicado": "25/12 08:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O volume expressivo de dividendos pagos pelas empresas do Ibovespa indica uma distribuição de lucros significativa aos acionistas. Se esse padrão de distribuição se mantiver, pode ser um atrativo para investidores em renda variável. No entanto, a concentração em poucas empresas, como a Petrobras, sugere que o desempenho do índice pode ser fortemente influenciado por esses grandes pagadores.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798198309.0299754,
+    "titulo": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026?",
+    "titulo_original": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026? - Estadão",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "25/12 07:13",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A análise comparativa do rendimento de diversos ativos em 2026 oferece um panorama sobre o desempenho de diferentes classes de investimento. Se o cenário de juros altos persistir em 2027, o CDI pode continuar a apresentar retornos consistentes; caso contrário, a Bolsa e o dólar podem apresentar maior volatilidade, com potencial para ganhos ou perdas mais expressivas.",
     "is_stocks": true
   }
 ]
