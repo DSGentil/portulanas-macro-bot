@@ -1,113 +1,5 @@
 [
   {
-    "_timestamp": 1798111859.2961018,
-    "titulo": "Dólar Cai para R$ 5,64 com Novidades da Equipe Econômica",
-    "titulo_original": "Dólar Cai para R$ 5,64 com Novidades da Equipe Econômica - Jornal Brasília Capital",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "24/12 06:02",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda do dólar sugere um aumento da confiança dos investidores no cenário econômico doméstico ou uma melhora no fluxo de capital para o Brasil. Se as novidades da equipe econômica forem concretas e positivas, isso pode sustentar a valorização do real no curto prazo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798111866.1249635,
-    "titulo": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
-    "titulo_original": "IPCA-15 reacende temor do mercado sobre efeito inflacionário do fim da 6x1",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 08:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A preocupação com o efeito inflacionário da mudança na jornada de trabalho pode levar o Banco Central a manter uma postura mais cautelosa em relação à política monetária. Se as pressões inflacionárias se confirmarem, isso pode adiar ou reduzir futuros cortes na taxa de juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798111873.0094607,
-    "titulo": "Governo prorroga imposto de exportação de petróleo por dois meses",
-    "titulo_original": "Governo prorroga imposto de exportação de petróleo por dois meses - CNN Brasil",
-    "fonte": "Google News Commodities",
-    "publicado": "24/12 08:20",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A prorrogação do imposto de exportação de petróleo pode afetar a competitividade do setor e a arrecadação governamental. Se essa medida for acompanhada de outras decisões fiscais, pode impactar o fluxo de investimentos no setor de energia.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798111887.1769106,
-    "titulo": "Bolsas europeias atingem máxima de cinco semanas em pregão com baixo volume devido a feriados",
-    "titulo_original": "Bolsas europeias atingem máxima de cinco semanas em pregão com baixo volume devido a feriados",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 08:22",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A trégua comercial entre EUA e China tende a reduzir a aversão ao risco global, o que pode sustentar um fluxo de capital para mercados de renda variável. Se a trégua for quebrada ou novas tensões surgirem, o cenário pode se inverter rapidamente.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798111896.437224,
-    "titulo": "CSN (CSNA3) vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
-    "titulo_original": "CSN (CSNA3) vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
-    "fonte": "Money Times",
-    "publicado": "24/12 08:18",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A venda de ativos por parte da CSN pode indicar uma estratégia de reestruturação ou foco em seus negócios principais. Se a transação gerar caixa significativo, isso pode ser utilizado para reduzir endividamento ou investir em novas oportunidades, impactando a saúde financeira da empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798111896.4385328,
-    "titulo": "Ações de tecnologia sustentam a recuperação de Wall Street na véspera do Natal",
-    "titulo_original": "Ações de tecnologia sustentam a recuperação de Wall Street na véspera do Natal - Bloomberg Línea Brasil",
-    "fonte": "Google News Acoes",
-    "publicado": "24/12 07:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A performance positiva das ações de tecnologia em Wall Street pode indicar um fluxo de capital direcionado para esse setor específico. Se essa tendência se mantiver, pode haver um contágio para outros mercados de renda variável, especialmente aqueles com forte componente tecnológico.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798111896.4397378,
-    "titulo": "O ano em que tudo deu certo para Petrobras (PETR4): o que explica o salto de 40% das ações em 2026?",
-    "titulo_original": "O ano em que tudo deu certo para Petrobras (PETR4): o que explica o salto de 40% das ações em 2026?",
-    "fonte": "Money Times",
-    "publicado": "24/12 08:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O desempenho positivo da Petrobras, impulsionado por fatores externos como o preço do petróleo, pode atrair fluxo de capital para o setor de energia brasileiro. Se os preços do petróleo se mantiverem elevados, a empresa pode continuar a apresentar bons resultados, sustentando o interesse dos investidores.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798111896.440935,
-    "titulo": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa",
-    "titulo_original": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa - Seu Dinheiro",
-    "fonte": "Google News Acoes",
-    "publicado": "24/12 08:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O alto pagamento de dividendos pela Petrobras pode ser um atrativo para investidores que buscam renda. Se a empresa mantiver essa política de distribuição, isso pode sustentar o interesse em suas ações, especialmente em um cenário de juros mais baixos.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798118145.3054333,
     "titulo": "Lula assina decreto que fixa novo salário mínimo; veja valor",
     "titulo_original": "Lula assina decreto que fixa novo salário mínimo; veja valor",
@@ -730,6 +622,66 @@
     ],
     "origem": "domestica",
     "leitura_critica": "O fluxo de capital estrangeiro é um fator determinante para a performance da bolsa brasileira; se houver uma entrada robusta e consistente, o Ibovespa pode apresentar valorização. Uma saída de capital, por outro lado, tenderia a pressionar o índice para baixo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798223442.8485966,
+    "titulo": "Frete dispara até 11% em MT com avanço da soja e disputa por caminhões",
+    "titulo_original": "Frete dispara até 11% em MT com avanço da soja e disputa por caminhões - VG Notícias",
+    "fonte": "Google News Commodities",
+    "publicado": "25/12 14:34",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O aumento do frete pode impactar os custos de produção e escoamento da soja, afetando a rentabilidade do agronegócio. Se a disputa por caminhões persistir, isso pode gerar gargalos logísticos e pressionar ainda mais os preços, influenciando indiretamente a inflação de alimentos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798223448.7943137,
+    "titulo": "Democratas dizem que irão se opor a qualquer ação militar dos EUA em Cuba",
+    "titulo_original": "Democratas dizem que irão se opor a qualquer ação militar dos EUA em Cuba",
+    "fonte": "Valor Economico",
+    "publicado": "25/12 10:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A posição dos democratas pode criar um obstáculo para a Casa Branca caso haja uma escalada na retórica contra Cuba. Se a tensão diplomática aumentar, o mercado pode precificar um risco geopolítico maior na região, impactando ativos de países com relações comerciais com os EUA e Cuba.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798223454.7134933,
+    "titulo": "Trump cogita atacar Cuba, mas ilha aposta em ação de guerrilha para resistir a invasão",
+    "titulo_original": "Trump cogita atacar Cuba, mas ilha aposta em ação de guerrilha para resistir a invasão - Bloomberg Línea Brasil",
+    "fonte": "Google News Geopolitica",
+    "publicado": "25/12 11:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A possibilidade de um ataque militar dos EUA a Cuba eleva o risco geopolítico na região. Se tal ação se concretizar, isso pode gerar instabilidade regional e impactar o fluxo de capitais para países com relações comerciais com ambos os envolvidos, além de potencialmente afetar o preço de commodities.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798223460.652256,
+    "titulo": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
+    "titulo_original": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior - InfoMoney",
+    "fonte": "Google News Geopolitica",
+    "publicado": "25/12 13:11",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A intenção de Trump de reter empregos nos EUA pode levar a políticas protecionistas, como tarifas ou incentivos fiscais para empresas que mantêm operações no país. Se implementadas, tais medidas podem afetar o comércio internacional e as cadeias produtivas globais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798223467.026689,
+    "titulo": "Exclusivo: Fora do radar do mercado, bilionário Carlos Slim avança sobre a Braskem",
+    "titulo_original": "Exclusivo: Fora do radar do mercado, bilionário Carlos Slim avança sobre a Braskem",
+    "fonte": "InvestNews",
+    "publicado": "25/12 14:11",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A movimentação de Carlos Slim na Braskem pode indicar uma estratégia de consolidação ou influência na empresa. Se a aquisição de ações se intensificar, isso pode gerar volatilidade no papel e atrair a atenção de outros investidores institucionais.",
     "is_stocks": true
   }
 ]
