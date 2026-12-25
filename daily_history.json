@@ -1,73 +1,5 @@
 [
   {
-    "_timestamp": 1798118145.3054333,
-    "titulo": "Lula assina decreto que fixa novo salário mínimo; veja valor",
-    "titulo_original": "Lula assina decreto que fixa novo salário mínimo; veja valor",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 10:07",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A definição do novo salário mínimo impacta diretamente as contas públicas, servindo de base para aposentadorias, pensões e benefícios. Se o ritmo de reajuste se mantiver acima da inflação nos próximos anos, pode haver pressão adicional sobre o orçamento federal; caso contrário, o poder de compra pode ser corroído.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798118150.7089126,
-    "titulo": "Real entra em 2027 mais dependente dos juros elevados, avalia GMO",
-    "titulo_original": "Real entra em 2027 mais dependente dos juros elevados, avalia GMO",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 10:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A sustentação do real por juros elevados sugere que qualquer sinal de corte de juros antecipado pode pressionar a moeda. Se a desaceleração econômica for mais severa que o esperado, o Banco Central pode ser forçado a antecipar cortes, o que tenderia a desvalorizar o real.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798118155.9883566,
-    "titulo": "Otimista com o real, Standard Chartered enfatiza necessidade de ajuste fiscal",
-    "titulo_original": "Otimista com o real, Standard Chartered enfatiza necessidade de ajuste fiscal",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 07:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A visão do Standard Chartered sugere que a percepção de risco fiscal é um fator chave para a valorização do real. Se o governo conseguir apresentar um plano fiscal crível e reduzir a dívida pública, o real tende a se fortalecer; caso contrário, a moeda pode sofrer pressões.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798118161.3252432,
-    "titulo": "Petróleo opera sem direção única com alta dos estoques nos EUA e tensões no Oriente Médio",
-    "titulo_original": "Petróleo opera sem direção única com alta dos estoques nos EUA e tensões no Oriente Médio - ADVFN",
-    "fonte": "Google News Commodities",
-    "publicado": "24/12 07:47",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A dualidade de fatores (aumento de estoques nos EUA pressionando para baixo e tensões no Oriente Médio puxando para cima) cria volatilidade no preço do petróleo. Se as tensões no Oriente Médio escalarem, o preço do petróleo pode subir significativamente; se os estoques continuarem a crescer e as tensões diminuírem, o preço pode cair.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798118167.2434142,
-    "titulo": "Braskem obtém antidumping integral sobre polietileno dos EUA e Canadá até 2031",
-    "titulo_original": "Braskem obtém antidumping integral sobre polietileno dos EUA e Canadá até 2031",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 09:17",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão de aplicar direitos antidumping integrais pode proteger a produção nacional de polietileno e polipropileno, mas também pode resultar em aumento de custos para indústrias que utilizam essas matérias-primas. Se a modulação das medidas fosse mantida, o custo de importação seria menor, beneficiando a indústria transformadora.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798125344.5640333,
     "titulo": "Custo de vida sobe 5,11% na Grande SP em 12 meses, diz FecomercioSP",
     "titulo_original": "Custo de vida sobe 5,11% na Grande SP em 12 meses, diz FecomercioSP",
@@ -682,6 +614,44 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A movimentação de Carlos Slim na Braskem pode indicar uma estratégia de consolidação ou influência na empresa. Se a aquisição de ações se intensificar, isso pode gerar volatilidade no papel e atrair a atenção de outros investidores institucionais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798230641.242353,
+    "titulo": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
+    "titulo_original": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia - InfoMoney",
+    "fonte": "Google News Geopolitica",
+    "publicado": "25/12 13:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A escalada de conflitos e a violação de cessar-fogo na Ucrânia podem gerar volatilidade nos mercados globais de energia e commodities. Se as tensões aumentarem, isso pode pressionar a inflação e afetar o fluxo de capital para mercados emergentes.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798230646.5370386,
+    "titulo": "Irã classifica marinha australiana como “organização terrorista” em medida recíproca",
+    "titulo_original": "Irã classifica marinha australiana como “organização terrorista” em medida recíproca - InfoMoney",
+    "fonte": "Google News Geopolitica",
+    "publicado": "25/12 14:15",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A escalada retórica entre o Irã e a Austrália pode aumentar a percepção de risco geopolítico na região do Oriente Médio. Se essa tensão se traduzir em restrições ao fluxo de petróleo ou em sanções mais amplas, isso pode impactar os preços globais de energia e a inflação.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798230653.3064556,
+    "titulo": "Petrobras aprova extensão do prazo para política de preços de combustíveis",
+    "titulo_original": "A diretoria da Petrobras aprovou na terça-feira (22) uma extensão do prazo para cumprimento da política de preços dos combustíveis, prejudicada este ano pela escalada do preço do petróleo após o início da guerra no Irã. A empresa informou que terá até 3 - Instagram",
+    "fonte": "Google News Acoes",
+    "publicado": "25/12 17:17",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão de estender o prazo para a política de preços de combustíveis pode indicar uma tentativa da Petrobras de mitigar impactos de volatilidade externa. Se os preços do petróleo continuarem em patamares elevados, a empresa poderá ter que reavaliar essa política mais adiante.",
     "is_stocks": true
   }
 ]
