@@ -509,5 +509,81 @@
     "origem": "domestica",
     "leitura_critica": "A licença concedida pelo Banco Central à SafraPay representa um avanço na expansão de serviços financeiros. Se a SafraPay conseguir capturar uma parcela significativa do mercado de meios de pagamento, isso pode intensificar a concorrência no setor.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798482646.9767652,
+    "titulo": "Boletim Cambial (28/12): Euro e Dólar PTAX - TradeMap",
+    "titulo_original": "Boletim Cambial (28/12): Euro e Dólar PTAX - TradeMap",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "28/12 13:26",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O boletim cambial com os valores do Euro e Dólar PTAX é um dado de referência para o mercado. Acompanhar a evolução desses valores é crucial para entender a dinâmica do câmbio e suas possíveis influências em outros ativos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798482657.1669004,
+    "titulo": "Juros em 2027: quais fatores podem influenciar as decisões do BC sobre a Selic? - InvesTalk",
+    "titulo_original": "Juros em 2027: quais fatores podem influenciar as decisões do BC sobre a Selic? - InvesTalk",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "28/12 10:14",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A discussão sobre os fatores que influenciarão as decisões do BC sobre a Selic em 2027 aponta para a necessidade de monitorar indicadores econômicos e declarações futuras. Se a inflação apresentar surpresas ou a atividade econômica desacelerar, o cenário para a taxa de juros pode mudar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798482664.8698978,
+    "titulo": "Juros futuros operam em alta, alinhados ao dólar e aos Treasuries - UOL Economia",
+    "titulo_original": "Juros futuros operam em alta, alinhados ao dólar e aos Treasuries - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "28/12 10:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A alta dos juros futuros, em sintonia com o dólar e os Treasuries, indica uma expectativa de juros mais altos no mercado. Se essa tendência se mantiver, pode haver pressão sobre o custo de crédito no Brasil e impactar decisões de investimento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798482671.269976,
+    "titulo": "Dólar à vista ronda a estabilidade e real vai na contramão em dia de cautela externa - Valor Econômico",
+    "titulo_original": "Dólar à vista ronda a estabilidade e real vai na contramão em dia de cautela externa - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "28/12 09:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A desvalorização do real em um dia de cautela externa sugere que o apetite por risco global está diminuindo. Se essa cautela se intensificar, o dólar pode continuar se fortalecendo frente a moedas de emergentes como o real.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798482679.6316204,
+    "titulo": "Bolsas europeias sobem com menor exposição às preocupações com IA",
+    "titulo_original": "Bolsas europeias sobem com menor exposição às preocupações com IA",
+    "fonte": "Valor Economico",
+    "publicado": "28/12 13:56",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A alta das bolsas europeias, impulsionada pela menor exposição a riscos de IA, sugere um movimento de aversão a setores específicos. Se as preocupações com IA se intensificarem globalmente, isso poderia impactar outros mercados de forma mais ampla.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798482679.632512,
+    "titulo": "Ações da Nvidia enfrentam tempestade de notícias negativas e caminham para 1ª queda anual desde 2022",
+    "titulo_original": "Ações da Nvidia enfrentam tempestade de notícias negativas e caminham para 1ª queda anual desde 2022",
+    "fonte": "Valor Economico",
+    "publicado": "28/12 13:03",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda nas ações da Nvidia, um player chave em semicondutores, pode indicar um cenário de maior restrição comercial. Se os controles de exportação se tornarem mais rigorosos, isso pode afetar a cadeia de suprimentos global de tecnologia.",
+    "is_stocks": true
   }
 ]
