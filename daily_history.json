@@ -693,5 +693,94 @@
     "origem": "domestica",
     "leitura_critica": "O expressivo volume de negociação e o crescimento dos ETFs de ouro na B3 refletem uma busca por ativos de refúgio em meio a incertezas econômicas. Se o cenário de instabilidade persistir, o fluxo de capital para ETFs de ouro pode continuar elevado.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798495274.7235484,
+    "titulo": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Agência Brasil",
+    "titulo_original": "Mercado eleva previsão de inflação e reduz a de crescimento econômico - Agência Brasil",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "28/12 15:13",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A elevação da previsão de inflação, combinada com a redução do crescimento econômico, sugere um cenário de stagflation, o que pode levar o Banco Central a manter uma postura mais cautelosa em relação à política monetária. Se os dados de inflação futuros vierem abaixo do esperado, o cenário de crescimento pode ser revisado para cima.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798495282.015689,
+    "titulo": "Ouro cai com fortalecimento do dólar e expectativa de juros mais altos nos EUA",
+    "titulo_original": "Ouro cai com fortalecimento do dólar e expectativa de juros mais altos nos EUA",
+    "fonte": "Valor Economico",
+    "publicado": "28/12 16:48",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda do ouro, atrelada ao fortalecimento do dólar e à expectativa de juros mais altos nos EUA, sugere que o mercado precifica um cenário de aperto monetário mais prolongado. Se a ata do Fed indicar um ritmo de alta de juros mais lento do que o esperado, o ouro pode se recuperar; caso contrário, a pressão vendedora pode continuar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798495292.3533955,
+    "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio; confira as cotações",
+    "titulo_original": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio; confira as cotações",
+    "fonte": "Money Times",
+    "publicado": "28/12 17:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda do petróleo, apesar dos eventos geopolíticos, pode indicar que o mercado está mais sensível a fatores de oferta e demanda no curto prazo, ou que as tensões não foram percebidas como um risco iminente ao suprimento global. Se houver uma escalada significativa no Oriente Médio, o preço do petróleo pode reagir mais fortemente.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798495299.5750833,
+    "titulo": "Soja fecha com mais de20 pts de baixa em Chicago com novas tensões entre China e EUA e pressão do farelo - Notícias Agrícolas",
+    "titulo_original": "Soja fecha com mais de20 pts de baixa em Chicago com novas tensões entre China e EUA e pressão dofarelo - Notícias Agrícolas",
+    "fonte": "Google News Commodities",
+    "publicado": "28/12 17:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A queda da soja em Chicago, ligada a tensões comerciais entre China e EUA, pode indicar um impacto negativo no agronegócio brasileiro caso essas tensões se intensifiquem e afetem as exportações. Se as relações comerciais entre os dois países melhorarem, o preço da soja pode se recuperar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798495307.8994346,
+    "titulo": "Ibovespa se recupera e fecha estável com virada positiva de blue chips em dia de menor liquidez",
+    "titulo_original": "Ibovespa se recupera e fecha estável com virada positiva de blue chips em dia de menor liquidez",
+    "fonte": "Valor Economico",
+    "publicado": "28/12 18:44",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A recuperação do Ibovespa em um dia de menor liquidez sugere que o mercado local pode ter precificado o evento geopolítico de forma mais contida. Se a tensão geopolítica se agravar, o fluxo de capital para ativos de risco pode ser mais afetado; caso contrário, a estabilidade pode ser mantida.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798495307.900421,
+    "titulo": "Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e Cuba - Suno - Investimentos Inteligentes",
+    "titulo_original": "Petrobras (PETR4) salva Ibovespa de queda em dia de tensão entre EUA e Cuba - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Acoes",
+    "publicado": "28/12 18:43",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "O desempenho da Petrobras atuando como suporte para o Ibovespa demonstra a influência de empresas específicas no comportamento do índice geral. Se os resultados da Petrobras continuarem positivos, ela pode seguir sendo um fator de sustentação para a bolsa; caso contrário, outros setores podem precisar assumir esse papel.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798495307.9018776,
+    "titulo": "Lula se reúne com Tarciana Medeiros em meio a rumores sobre troca na presidência do BB",
+    "titulo_original": "Lula se reúne com Tarciana Medeiros em meio a rumores sobre troca na presidência do BB",
+    "fonte": "Valor Economico",
+    "publicado": "28/12 17:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A reunião entre Lula e a presidente do BB, em meio a rumores de troca, pode indicar uma avaliação da gestão da estatal. Se houver uma mudança na presidência, o mercado pode reagir dependendo do perfil do substituto e das expectativas para a política de crédito do banco. A continuidade de Medeiros pode sinalizar estabilidade na gestão atual.",
+    "is_stocks": true
   }
 ]
