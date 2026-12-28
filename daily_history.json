@@ -122,5 +122,104 @@
     "origem": "domestica",
     "leitura_critica": "A crítica do PT ao editorial da Folha sobre a política econômica reflete um debate político em torno do desempenho do governo. Se a percepção de aumento de juros e inflação se consolidar, isso pode pressionar o governo a ajustar suas estratégias.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798457461.4422567,
+    "titulo": "Crédito vai desacelerar em 2027 em meio a juros e inadimplência elevados, dizem bancos",
+    "titulo_original": "Crédito vai desacelerar em 2027 em meio a juros e inadimplência elevados, dizem bancos",
+    "fonte": "Folha Mercado",
+    "publicado": "28/12 04:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de desaceleração do crédito, atrelada a juros elevados e inadimplência, indica um cenário de menor atividade econômica. Se a inadimplência continuar a crescer, pode pressionar o sistema financeiro e exigir medidas de política monetária ou fiscal.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798457468.7068417,
+    "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
+    "titulo_original": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1 - Estadão",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "28/12 06:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de queda da Selic está diretamente ligada à condicionalidade fiscal. Se o governo não apresentar um quadro fiscal sólido, a expectativa de corte de juros pode ser frustrada, impactando o cenário de investimento e o custo do crédito.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798457475.6472456,
+    "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
+    "titulo_original": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
+    "fonte": "Money Times",
+    "publicado": "28/12 07:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A volatilidade do dólar, explicada por fatores como diferencial de juros e decisões do Fed, impacta diretamente o fluxo de capital e as expectativas de inflação. Se a volatilidade persistir, pode gerar incertezas para investimentos e comércio internacional.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798457482.712228,
+    "titulo": "Ataque dos EUA a Cuba é mais um risco de manchete do que um risco macro, por enquanto",
+    "titulo_original": "US attack on Cuba more of a headline risk than a macro risk, for now",
+    "fonte": "ForexLive",
+    "publicado": "28/12 04:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "Embora o evento seja geopolítico, a análise sugere que o impacto macroeconômico imediato é limitado. Se a situação escalar e afetar rotas de comércio ou produção de commodities relevantes, a relevância macro poderia aumentar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798457490.657329,
+    "titulo": "Ibovespa pode voltar aos 200 mil pontos em 2027? Veja as barreiras pelo caminho",
+    "titulo_original": "Ibovespa pode voltar aos 200 mil pontos em 2027? Veja as barreiras pelo caminho - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "28/12 07:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A análise do potencial de alta do Ibovespa está condicionada a fatores macroeconômicos e estruturais. Se as barreiras mencionadas estiverem relacionadas a incertezas fiscais ou a um cenário de baixa atividade econômica, isso pode limitar o desempenho do mercado acionário.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798457490.6579106,
+    "titulo": "Ibovespa entra na última semana de 2026 de olho nos primeiros sinais da equipe de Trabuco",
+    "titulo_original": "Ibovespa entra na última semana de 2026 de olho nos primeiros sinais da equipe de Trabuco - Estadão",
+    "fonte": "Google News Acoes",
+    "publicado": "28/12 04:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia foca na expectativa do mercado em relação a uma equipe de gestão específica, o que pode influenciar o desempenho da bolsa. A relevância macro dependerá se esses 'sinais' estiverem atrelados a decisões de política econômica ou a projeções de atividade.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798457490.6586425,
+    "titulo": "Um IPO solitário e a onda de despedidas na B3: o esvaziamento que marcou a bolsa brasileira em 2026",
+    "titulo_original": "Um IPO solitário e a onda de despedidas na B3: o esvaziamento que marcou a bolsa brasileira em 2026 - Seu Dinheiro",
+    "fonte": "Google News Acoes",
+    "publicado": "28/12 06:40",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O esvaziamento da bolsa, com poucos IPOs e muitas saídas, sugere um ambiente de menor apetite por risco ou incertezas econômicas que afetam a confiança dos investidores. Se esse cenário persistir, pode indicar uma desaceleração na atividade econômica e no investimento.",
+    "is_stocks": true
   }
 ]
