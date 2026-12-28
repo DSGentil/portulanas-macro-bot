@@ -1,586 +1,126 @@
 [
   {
-    "_timestamp": 1798137052.833786,
-    "titulo": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
-    "titulo_original": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 10:33",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A mudança nas atribuições do conselho pode impactar a gestão de precatórios e o controle de riscos fiscais. Se a nova estrutura permitir maior eficiência na análise e pagamento, pode haver um alívio na pressão sobre o orçamento; caso contrário, pode gerar incertezas sobre o fluxo de caixa.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798137058.872408,
-    "titulo": "Inflação de serviços pressiona o Fed, e Chile deve subir juros de novo em janeiro",
-    "titulo_original": "Inflação de serviços pressiona o Fed, e Chile deve subir juros de novo em janeiro - Exame",
+    "_timestamp": 1798455649.3920956,
+    "titulo": "Copom projeta inflação de 5,1% em 2027; veja o que muda para juros, crédito e investimentos",
+    "titulo_original": "Copom projeta inflação de 5,1% em 2027; veja o que muda para juros, crédito e investimentos - Times Brasil | CNBC",
     "fonte": "Google News Cambio Juros",
-    "publicado": "24/12 15:17",
+    "publicado": "27/12 18:30",
     "relevancia": "ALTA",
     "canais_afetados": [
       "inflacao",
       "juros"
     ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de inflação do Copom para 2027 é um indicador importante para a política monetária futura. Se a inflação se mantiver acima da meta, o Banco Central pode precisar manter uma postura mais restritiva nos juros, impactando o custo do crédito e os retornos de investimentos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798455654.5937972,
+    "titulo": "Tendências 28/dez/2026 | das principais ações da Bolsa",
+    "titulo_original": "Tendências 28/dez/2026 | das principais ações da Bolsa - XP Investimentos",
+    "fonte": "Google News Acoes",
+    "publicado": "27/12 19:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "Acompanhar as tendências das principais ações da bolsa é fundamental para entender o sentimento do mercado no final do ano. A análise pode fornecer insights sobre setores que se destacaram ou enfrentaram desafios.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798455660.811068,
+    "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+    "titulo_original": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+    "fonte": "Folha Mercado",
+    "publicado": "27/12 15:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O desempenho contrastante dos fundos em 2026, com destaque para IA e perdas em criptoativos, aponta para um mercado volátil e seletivo. A busca por ativos de crescimento em tecnologia se contrapõe à aversão a riscos em outras classes de ativos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798455666.0532274,
+    "titulo": "Agenda de mercados: ata do Fed e dados fiscais do Brasil marcam última semana do ano",
+    "titulo_original": "Agenda de mercados: ata do Fed e dados fiscais do Brasil marcam última semana do ano - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "27/12 07:55",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
     "origem": "ambas",
-    "leitura_critica": "A pressão inflacionária nos EUA pode levar o Fed a manter uma postura mais restritiva, enquanto a decisão do Chile de subir juros indica um cenário de aperto monetário na América Latina. Se o Fed sinalizar novas altas, isso pode reforçar a tendência de juros elevados globalmente; se o Chile continuar a subir juros, pode impactar a atividade econômica local.",
+    "leitura_critica": "A ata do Fed fornecerá mais detalhes sobre a perspectiva de juros nos EUA, enquanto os dados fiscais brasileiros indicarão o cenário orçamentário do país. A combinação desses fatores pode gerar volatilidade nos mercados doméstico e internacional.",
     "is_stocks": false
   },
   {
-    "_timestamp": 1798137068.2371948,
-    "titulo": "Bessent anuncia que EUA e China concordaram em estender trégua comercial de Busan por 6 meses",
-    "titulo_original": "Bessent anuncia que EUA e China concordaram em estender trégua comercial de Busan por 6 meses",
-    "fonte": "Money Times",
-    "publicado": "24/12 10:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A extensão da trégua comercial entre EUA e China pode trazer alguma estabilidade às relações bilaterais e impactar o comércio global. Se a trégua for efetivamente mantida, pode haver um alívio nas tensões que afetam cadeias de suprimentos; caso contrário, a incerteza pode retornar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798137074.2525294,
-    "titulo": "EUA: Trump assina nova Farm Bill; associações de milho e soja comemoram a medida",
-    "titulo_original": "EUA: Trump assina nova Farm Bill; associações de milho e soja comemoram a medida - UOL Notícias",
-    "fonte": "Google News Commodities",
-    "publicado": "24/12 15:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A assinatura da Farm Bill nos EUA pode ter implicações para o mercado global de commodities agrícolas. Se a legislação favorecer a produção e exportação, pode impactar os preços de milho e soja; a ausência de conexão explícita com juros, inflação ou fiscal limita a classificação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798137080.8384979,
-    "titulo": "Trump diz que assinará amplos controles de exportação de chips. Ações dos EUA caem",
-    "titulo_original": "Trump says he will sign sweeping chip export controls. US stocks move lower",
+    "_timestamp": 1798455673.244837,
+    "titulo": "Produção industrial do Japão sobe apenas 0,2% em novembro, abaixo das previsões, com vendas no varejo em baixa",
+    "titulo_original": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
     "fonte": "ForexLive",
-    "publicado": "24/12 14:58",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A decisão de Trump sobre controles de exportação de chips para a China pode gerar tensões comerciais e impactar o setor de tecnologia globalmente. Se as restrições forem rigorosas, empresas de semicondutores podem enfrentar desafios de receita; se houver flexibilização posterior, o mercado pode se recuperar.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798137080.8402586,
-    "titulo": "Como a crise da Braskem pesou na decisão de encarecer a resina dos EUA e do Canadá",
-    "titulo_original": "Como a crise da Braskem pesou na decisão de encarecer a resina dos EUA e do Canadá",
-    "fonte": "InvestNews",
-    "publicado": "24/12 10:51",
+    "publicado": "27/12 20:54",
     "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A notícia indica uma decisão de precificação de um produto com potencial impacto em cadeias produtivas. Se a sobretaxa for confirmada, pode haver aumento de custos para a indústria do plástico no Brasil, afetando a inflação de alguns bens; a ausência de uma decisão fiscal explícita limita a classificação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798144248.381983,
-    "titulo": "Alívio nos DTAs: O que muda com a nova regra de ativos diferidos dos bancos",
-    "titulo_original": "Alívio nos DTAs: O que muda com a nova regra de ativos diferidos dos bancos",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 16:45",
-    "relevancia": "ALTA",
     "canais_afetados": [
-      "decisao_fiscal_regulatoria"
+      "atividade_emprego"
     ],
-    "origem": "domestica",
-    "leitura_critica": "A nova regra para DTAs representa uma mudança significativa no aproveitamento de créditos fiscais por bancos. Se a adesão for ampla, pode haver um alívio na carga tributária do setor. Caso contrário, o impacto será mais restrito às instituições que optarem pela mudança.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798144255.3143246,
-    "titulo": "Petróleo fecha sem direção única com fluxo relevante por Ormuz apesar de ataques do Irã",
-    "titulo_original": "Petróleo fecha sem direção única com fluxo relevante por Ormuz apesar de ataques do Irã",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 16:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
     "origem": "externa",
-    "leitura_critica": "A falta de direção única nos preços do petróleo sugere que os fatores geopolíticos na região do Estreito de Ormuz estão sendo ponderados em relação à oferta global. Se as tensões aumentarem significativamente, o Brent pode testar novos patamares de alta; se a oferta se mantiver estável, os preços podem oscilar em torno dos níveis atuais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798144263.4831114,
-    "titulo": "Plataforma P-79 da Petrobras atinge 180 mil bpd e antecipa topo de produção em 2 meses",
-    "titulo_original": "Plataforma P-79 da Petrobras atinge 180 mil bpd e antecipa topo de produção em 2 meses",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 15:43",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O rápido atingimento do topo de produção pela P-79 demonstra eficiência operacional da Petrobras. Se a plataforma conseguir superar esse limite nos próximos meses, como sugerido, isso pode impulsionar os resultados de produção da empresa além das projeções atuais.",
+    "leitura_critica": "A produção industrial abaixo do esperado pode indicar uma recuperação mais lenta da economia japonesa. Se os planos de produção para os próximos meses se confirmarem, a reação do mercado pode ser limitada, mas a fragilidade atual sugere cautela.",
     "is_stocks": true
   },
   {
-    "_timestamp": 1798149648.2534158,
-    "titulo": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
-    "titulo_original": "Governo formaliza prorrogação por 60 dias do imposto sobre exportação de petróleo",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 14:00",
-    "relevancia": "ALTA",
+    "_timestamp": 1798455673.245273,
+    "titulo": "Agenda da semana: Fed, desemprego e dividendos movimentam os últimos pregões de 2026",
+    "titulo_original": "Agenda da semana: Fed, desemprego e dividendos movimentam os últimos pregões de 2026 - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "27/12 22:29",
+    "relevancia": "MEDIA",
     "canais_afetados": [
-      "decisao_fiscal_regulatoria"
+      "juros",
+      "atividade_emprego"
     ],
-    "origem": "domestica",
-    "leitura_critica": "A prorrogação do imposto sobre exportação de petróleo indica uma necessidade contínua de arrecadação fiscal por parte do governo. Se a situação fiscal se agravar, o governo pode buscar novas fontes de receita ou aumentar alíquotas; caso contrário, a tendência seria de normalização gradual da tributação.",
-    "is_stocks": false
+    "origem": "externa",
+    "leitura_critica": "A ata do Fed e os dados de desemprego dos EUA são pontos cruciais para a definição do cenário de juros no curto prazo. Se as decisões do Fed sinalizarem uma postura mais restritiva, isso pode impactar o apetite por risco global.",
+    "is_stocks": true
   },
   {
-    "_timestamp": 1798149654.3277173,
-    "titulo": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
-    "titulo_original": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
+    "_timestamp": 1798455673.2457418,
+    "titulo": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
+    "titulo_original": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
     "fonte": "Folha Mercado",
-    "publicado": "24/12 18:00",
+    "publicado": "27/12 23:00",
     "relevancia": "MEDIA",
     "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A mudança na isenção de IR para LCIs e LCAs a partir de 2027 altera o cenário de investimentos em renda fixa. Investidores que buscam esses benefícios precisarão se atentar aos prazos de emissão e aquisição dos títulos.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798455673.2461445,
+    "titulo": "Trump diz que permitirá que projeto de lei sobre controle de exportações se torne lei sem sua assinatura",
+    "titulo_original": "Trump diz que permitirá que projeto de lei sobre controle de exportações se torne lei sem sua assinatura",
+    "fonte": "Folha Mercado",
+    "publicado": "27/12 19:29",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A decisão de Trump de não vetar a lei de controle de exportações, mesmo com ressalvas, pode manter um certo nível de restrição comercial entre EUA e China. A forma como essa lei será implementada e suas consequências práticas merecem atenção.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798455673.2466273,
+    "titulo": "Presidente do PT critica editorial da Folha sobre política econômica do governo Lula",
+    "titulo_original": "Presidente do PT critica editorial da Folha sobre política econômica do governo Lula",
+    "fonte": "Folha Mercado",
+    "publicado": "27/12 18:26",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
       "inflacao"
     ],
     "origem": "domestica",
-    "leitura_critica": "O texto levanta a questão da relevância da inflação oficial versus a inflação percebida pelo consumidor em seus hábitos de compra. Se a inflação de bens essenciais continuar a superar a média, pode haver uma pressão por reajustes salariais ou políticas de controle de preços mais direcionadas, impactando o poder de compra de forma desigual.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798149660.9042788,
-    "titulo": "Na véspera de Natal, Wall Street sobe com recuperação de ações de IA e chance de rali de final de ano",
-    "titulo_original": "Na véspera de Natal, Wall Street sobe com recuperação de ações de IA e chance de rali de final de ano",
-    "fonte": "Valor Economico",
-    "publicado": "24/12 15:27",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A alta em Wall Street, especialmente em ações de IA, sugere um otimismo renovado em setores de tecnologia de ponta. Se essa tendência se mantiver, pode indicar um fluxo de capital mais direcionado a ativos de crescimento, embora a baixa liquidez do período possa distorcer a percepção de força do movimento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798149660.9057114,
-    "titulo": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
-    "titulo_original": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "24/12 15:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A valorização das ações da CSN em Nova York sugere que o mercado reagiu positivamente à notícia da venda de ativo, possivelmente interpretando como um movimento estratégico para otimização de portfólio ou redução de endividamento. Se o acordo for concluído com sucesso e gerar os resultados esperados, pode haver um impacto positivo contínuo no desempenho da empresa.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798155041.634963,
-    "titulo": "Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros",
-    "titulo_original": "Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros",
-    "fonte": "Folha Mercado",
-    "publicado": "24/12 19:45",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Se a pressão inflacionária decorrente da demanda por IA se mantiver, o Banco do Japão poderá adiar ou moderar o ritmo de cortes de juros. Caso a tecnologia apresente ganhos de produtividade que compensem a pressão de demanda, o cenário para flexibilização monetária pode se reabrir mais rapidamente.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798155048.5597959,
-    "titulo": "Balanço 2026: Fundat avança na geração de emprego e renda com ações de qualificação e empreendedorismo - Prefeitura de Aracaju",
-    "titulo_original": "Balanço 2026: Fundat avança na geração de emprego e renda com ações de qualificação e empreendedorismo - Prefeitura de Aracaju",
-    "fonte": "Google News Acoes",
-    "publicado": "24/12 19:11",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia descreve ações locais de qualificação e empreendedorismo com foco em emprego e renda. Não há informações que permitam projetar um cenário condicional de impacto macroeconômico ou setorial mais amplo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798198274.5556097,
-    "titulo": "Brasil se aproxima de nona maior economia do mundo no 3º tri; veja como está o ranking global",
-    "titulo_original": "Brasil se aproxima de nona maior economia do mundo no 3º tri; veja como está o ranking global",
-    "fonte": "Valor Economico",
-    "publicado": "25/12 08:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A proximidade do Brasil com a nona posição no ranking global do PIB indica uma recuperação gradual da atividade econômica, mas a projeção de que a Itália ficará à frente em 2026 sugere que o país precisa de um desempenho econômico mais robusto para ascender no ranking. Se o Brasil enfrentar uma recessão técnica, como apontam alguns economistas, isso pode impactar negativamente sua posição global.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798198282.1764774,
-    "titulo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
-    "titulo_original": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair? - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "25/12 07:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A persistência de juros altos em 2027, conforme sugerido pelo título, pode continuar a impactar o mercado imobiliário e o custo do crédito. Se a Selic começar a cair mais cedo do que o esperado, isso poderia antecipar a melhora no financiamento imobiliário; caso contrário, a decisão de financiar agora ou esperar se tornará ainda mais complexa.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798198293.3436122,
-    "titulo": "Neuberger: prejuízo em 2026 deixa investidor cauteloso com ‘carry trade’ do real",
-    "titulo_original": "Neuberger: prejuízo em 2026 deixa investidor cauteloso com ‘carry trade’ do real",
-    "fonte": "Valor Economico",
-    "publicado": "25/12 08:02",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A cautela expressa pela Neuberger sugere que, se o diferencial de juros continuar a diminuir e o sentimento do investidor não melhorar, o fluxo de capital para o Brasil pode ser afetado negativamente. Caso o Banco Central sinalize manutenção da taxa de juros ou até mesmo um corte mais lento do que o esperado, isso poderia reforçar essa visão de cautela.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798198300.8213782,
-    "titulo": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?",
-    "titulo_original": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027? - InfoMoney",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "25/12 05:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A comparação entre Tesouro Selic, Bolsa e exterior para investimentos em 2027 reflete a busca por diversificação em um cenário de juros ainda potencialmente elevados. Se o cenário externo se mostrar mais volátil, o Tesouro Selic pode ganhar atratividade; caso contrário, a Bolsa e investimentos no exterior podem oferecer retornos mais expressivos, dependendo do apetite a risco.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798198309.0291965,
-    "titulo": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
-    "titulo_original": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
-    "fonte": "Money Times",
-    "publicado": "25/12 08:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O volume expressivo de dividendos pagos pelas empresas do Ibovespa indica uma distribuição de lucros significativa aos acionistas. Se esse padrão de distribuição se mantiver, pode ser um atrativo para investidores em renda variável. No entanto, a concentração em poucas empresas, como a Petrobras, sugere que o desempenho do índice pode ser fortemente influenciado por esses grandes pagadores.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798198309.0299754,
-    "titulo": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026?",
-    "titulo_original": "Quanto R$ 1 milhão teria rendido em CDI, Bolsa, dólar, ouro, bitcoin e FIIs ao longo de 2026? - Estadão",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "25/12 07:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "ambas",
-    "leitura_critica": "A análise comparativa do rendimento de diversos ativos em 2026 oferece um panorama sobre o desempenho de diferentes classes de investimento. Se o cenário de juros altos persistir em 2027, o CDI pode continuar a apresentar retornos consistentes; caso contrário, a Bolsa e o dólar podem apresentar maior volatilidade, com potencial para ganhos ou perdas mais expressivas.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798204546.0070105,
-    "titulo": "GOVERNO PRORROGA POR 60 DIAS IMPOSTO DE 12% SOBRE EXPORTAÇÃO DE PETRÓLEO",
-    "titulo_original": "GOVERNO PRORROGA POR 60 DIAS IMPOSTO DE 12% SOBRE EXPORTAÇÃO DE PETRÓLEO - Bahia Econômica",
-    "fonte": "Google News Commodities",
-    "publicado": "25/12 06:59",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A prorrogação do imposto de 12% sobre a exportação de petróleo pode afetar a rentabilidade das empresas exportadoras e, potencialmente, a arrecadação fiscal do governo. Se essa medida se tornar permanente, pode desestimular investimentos no setor de petróleo e gás no Brasil.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798204553.2826967,
-    "titulo": "Trump diz que sancionará projeto que restringe exportação de chips",
-    "titulo_original": "Trump diz que sancionará projeto que restringe exportação de chips - Poder360",
-    "fonte": "Google News Geopolitica",
-    "publicado": "25/12 05:15",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A decisão de Trump de sancionar um projeto que restringe a exportação de chips pode gerar tensões comerciais e afetar cadeias de suprimentos globais. Se a restrição for implementada, empresas que dependem desses componentes podem buscar alternativas, impactando a produção e os preços.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798204560.5886245,
-    "titulo": "Guarda Revolucionária ameaça paralisar petróleo e gás do Oriente Médio se o Irã for atacado de novo",
-    "titulo_original": "Guarda Revolucionária ameaça paralisar petróleo e gás do Oriente Médio se o Irã for atacado de novo - Gazeta do Povo",
-    "fonte": "Google News Commodities",
-    "publicado": "25/12 06:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A ameaça da Guarda Revolucionária de paralisar o fornecimento de petróleo e gás do Oriente Médio representa um risco significativo para a estabilidade do mercado energético global. Se um ataque ao Irã ocorrer e essa ameaça for concretizada, os preços do petróleo podem disparar, afetando a inflação mundial e a atividade econômica.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798204569.4777877,
-    "titulo": "Novos arranjos redesenham o mercado de trabalho",
-    "titulo_original": "Novos arranjos redesenham o mercado de trabalho",
-    "fonte": "Valor Economico",
-    "publicado": "25/12 09:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A tendência de maior flexibilidade e trabalho autônomo no mercado de trabalho pode impactar a produtividade e a arrecadação fiscal se não for acompanhada por adaptações regulatórias. Se a escassez de mão de obra qualificada se agravar, as empresas podem ter que aumentar salários e benefícios para atrair talentos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798204569.478963,
-    "titulo": "Braskem (BRKM5): Gecex aprova aplicação integral de direitos antidumping sobre resinas dos EUA e Canadá",
-    "titulo_original": "Braskem (BRKM5): Gecex aprova aplicação integral de direitos antidumping sobre resinas dos EUA e Canadá",
-    "fonte": "Money Times",
-    "publicado": "25/12 09:48",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão do Gecex de aplicar integralmente os direitos antidumping sobre resinas dos EUA e Canadá pode aumentar os custos para empresas que utilizam esses insumos no Brasil. Se essa medida encarecer a produção local, pode haver repasse de preços ao consumidor final ou busca por fornecedores alternativos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798204569.4800687,
-    "titulo": "Bolsas asiáticas fecham majoritariamente em queda com peso de tecnologia",
-    "titulo_original": "Bolsas asiáticas fecham majoritariamente em queda com peso de tecnologia",
-    "fonte": "Valor Economico",
-    "publicado": "25/12 10:09",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A queda nas bolsas asiáticas, influenciada pelo setor de tecnologia, pode ser um indicativo de aversão ao risco em mercados emergentes. Se o baixo volume de negócios persistir, a volatilidade pode aumentar em outros mercados.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798211742.906976,
-    "titulo": "Finlândia diz ter abatido provável míssil de cruzeiro russo em seu espaço aéreo",
-    "titulo_original": "Finlândia diz ter abatido provável míssil de cruzeiro russo em seu espaço aéreo",
-    "fonte": "Valor Economico",
-    "publicado": "25/12 11:24",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A interceptação de um míssil russo no espaço aéreo finlandês eleva o nível de tensão na região. Se houver confirmação de que o míssil foi lançado intencionalmente, isso poderia intensificar a retórica e as ações militares entre a Rússia e a OTAN.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798211748.878664,
-    "titulo": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos - G1",
-    "titulo_original": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos - G1",
-    "fonte": "Google News Geopolitica",
-    "publicado": "25/12 07:44",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A troca de acusações e os ataques durante o período de Natal indicam a persistência do conflito entre Rússia e Ucrânia. Se as hostilidades continuarem a escalar, isso pode impactar a segurança energética global e gerar volatilidade nos mercados de commodities, além de aumentar o risco geopolítico.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798211754.8330395,
-    "titulo": "Ações caem no Japão e na China no pregão de Natal",
-    "titulo_original": "Ações caem no Japão e na China no pregão de Natal",
-    "fonte": "Money Times",
-    "publicado": "25/12 11:31",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A queda nas bolsas asiáticas pode ser um reflexo de ajustes após ganhos recentes nos EUA, com a menor liquidez do feriado potencializando movimentos. Se os mercados europeus e americanos abrirem em baixa após o feriado, essa tendência pode se estender para outros mercados globais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798211761.4861639,
-    "titulo": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
-    "titulo_original": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
-    "fonte": "Money Times",
-    "publicado": "25/12 10:43",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A celebração do fim da escala 6x1 e das bets pelo presidente Lula indica uma consolidação de decisões regulatórias. Se a regulamentação das apostas esportivas for efetivamente implementada com regras claras, isso pode gerar novas fontes de arrecadação fiscal e impactar o setor de entretenimento.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798217140.1372962,
-    "titulo": "Alíquota zero de PIS e Cofins não é condicionada à destinação do óleo de soja",
-    "titulo_original": "Alíquota zero de PIS e Cofins não é condicionada à destinação do óleo de soja - Consultor Jurídico",
-    "fonte": "Google News Commodities",
-    "publicado": "25/12 12:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão judicial sobre a alíquota zero de PIS e Cofins para o óleo de soja pode ter impacto na carga tributária do setor. Se a interpretação for ampliada para outros produtos ou setores, isso poderia gerar um alívio fiscal mais generalizado.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798217146.15292,
-    "titulo": "Maior seletividade de investidor pode deixar real mais dependente da política fiscal, diz banco suíço",
-    "titulo_original": "Maior seletividade de investidor pode deixar real mais dependente da política fiscal, diz banco suíço",
-    "fonte": "Valor Economico",
-    "publicado": "25/12 12:36",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "Se o endividamento público brasileiro apresentar melhora nas métricas, o real pode se beneficiar da maior seletividade dos investidores. Caso contrário, a dependência de fatores fiscais pode expor a moeda a maior volatilidade.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798217152.8199053,
-    "titulo": "Ibovespa em 2027 – o peso do capital estrangeiro na Bolsa",
-    "titulo_original": "Ibovespa em 2027 – o peso do capital estrangeiro na Bolsa - ISTOÉ DINHEIRO",
-    "fonte": "Google News Acoes",
-    "publicado": "25/12 11:28",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O fluxo de capital estrangeiro é um fator determinante para a performance da bolsa brasileira; se houver uma entrada robusta e consistente, o Ibovespa pode apresentar valorização. Uma saída de capital, por outro lado, tenderia a pressionar o índice para baixo.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798223442.8485966,
-    "titulo": "Frete dispara até 11% em MT com avanço da soja e disputa por caminhões",
-    "titulo_original": "Frete dispara até 11% em MT com avanço da soja e disputa por caminhões - VG Notícias",
-    "fonte": "Google News Commodities",
-    "publicado": "25/12 14:34",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O aumento do frete pode impactar os custos de produção e escoamento da soja, afetando a rentabilidade do agronegócio. Se a disputa por caminhões persistir, isso pode gerar gargalos logísticos e pressionar ainda mais os preços, influenciando indiretamente a inflação de alimentos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798223448.7943137,
-    "titulo": "Democratas dizem que irão se opor a qualquer ação militar dos EUA em Cuba",
-    "titulo_original": "Democratas dizem que irão se opor a qualquer ação militar dos EUA em Cuba",
-    "fonte": "Valor Economico",
-    "publicado": "25/12 10:43",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A posição dos democratas pode criar um obstáculo para a Casa Branca caso haja uma escalada na retórica contra Cuba. Se a tensão diplomática aumentar, o mercado pode precificar um risco geopolítico maior na região, impactando ativos de países com relações comerciais com os EUA e Cuba.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798223454.7134933,
-    "titulo": "Trump cogita atacar Cuba, mas ilha aposta em ação de guerrilha para resistir a invasão",
-    "titulo_original": "Trump cogita atacar Cuba, mas ilha aposta em ação de guerrilha para resistir a invasão - Bloomberg Línea Brasil",
-    "fonte": "Google News Geopolitica",
-    "publicado": "25/12 11:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A possibilidade de um ataque militar dos EUA a Cuba eleva o risco geopolítico na região. Se tal ação se concretizar, isso pode gerar instabilidade regional e impactar o fluxo de capitais para países com relações comerciais com ambos os envolvidos, além de potencialmente afetar o preço de commodities.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798223460.652256,
-    "titulo": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
-    "titulo_original": "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior - InfoMoney",
-    "fonte": "Google News Geopolitica",
-    "publicado": "25/12 13:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A intenção de Trump de reter empregos nos EUA pode levar a políticas protecionistas, como tarifas ou incentivos fiscais para empresas que mantêm operações no país. Se implementadas, tais medidas podem afetar o comércio internacional e as cadeias produtivas globais.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798223467.026689,
-    "titulo": "Exclusivo: Fora do radar do mercado, bilionário Carlos Slim avança sobre a Braskem",
-    "titulo_original": "Exclusivo: Fora do radar do mercado, bilionário Carlos Slim avança sobre a Braskem",
-    "fonte": "InvestNews",
-    "publicado": "25/12 14:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A movimentação de Carlos Slim na Braskem pode indicar uma estratégia de consolidação ou influência na empresa. Se a aquisição de ações se intensificar, isso pode gerar volatilidade no papel e atrair a atenção de outros investidores institucionais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798230641.242353,
-    "titulo": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia",
-    "titulo_original": "Ataque russo mata dois em meio a acusações de violação de cessar-fogo com Ucrânia - InfoMoney",
-    "fonte": "Google News Geopolitica",
-    "publicado": "25/12 13:33",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A escalada de conflitos e a violação de cessar-fogo na Ucrânia podem gerar volatilidade nos mercados globais de energia e commodities. Se as tensões aumentarem, isso pode pressionar a inflação e afetar o fluxo de capital para mercados emergentes.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798230646.5370386,
-    "titulo": "Irã classifica marinha australiana como “organização terrorista” em medida recíproca",
-    "titulo_original": "Irã classifica marinha australiana como “organização terrorista” em medida recíproca - InfoMoney",
-    "fonte": "Google News Geopolitica",
-    "publicado": "25/12 14:15",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A escalada retórica entre o Irã e a Austrália pode aumentar a percepção de risco geopolítico na região do Oriente Médio. Se essa tensão se traduzir em restrições ao fluxo de petróleo ou em sanções mais amplas, isso pode impactar os preços globais de energia e a inflação.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798230653.3064556,
-    "titulo": "Petrobras aprova extensão do prazo para política de preços de combustíveis",
-    "titulo_original": "A diretoria da Petrobras aprovou na terça-feira (22) uma extensão do prazo para cumprimento da política de preços dos combustíveis, prejudicada este ano pela escalada do preço do petróleo após o início da guerra no Irã. A empresa informou que terá até 3 - Instagram",
-    "fonte": "Google News Acoes",
-    "publicado": "25/12 17:17",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A decisão de estender o prazo para a política de preços de combustíveis pode indicar uma tentativa da Petrobras de mitigar impactos de volatilidade externa. Se os preços do petróleo continuarem em patamares elevados, a empresa poderá ter que reavaliar essa política mais adiante.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798236045.5549972,
-    "titulo": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
-    "titulo_original": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
-    "fonte": "Folha Mercado",
-    "publicado": "25/12 18:15",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A declaração de Milei sobre o fim da inflação na Argentina pode sinalizar uma confiança em suas políticas econômicas. Se a inflação argentina continuar a cair consistentemente, isso pode reforçar a percepção de estabilidade na região; caso contrário, a credibilidade de suas projeções pode ser questionada.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798241452.6488607,
-    "titulo": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
-    "titulo_original": "Governo brasileiro fecha compra de armas de Israel após Netanyahu deixar o cargo de premiê",
-    "fonte": "Valor Economico",
-    "publicado": "25/12 19:32",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A compra de armamentos, embora seja uma decisão fiscal concreta, não possui impacto direto nos canais de juros, inflação ou atividade econômica. A relevância se restringe ao aspecto orçamentário e regulatório da aquisição.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798241461.0537753,
-    "titulo": "Ibovespa fecha em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12)",
-    "titulo_original": "Ibovespa fecha em alta de 0,63%, aos 166.987 pontos, nesta sexta-feira (25/12) - Jovem Pan",
-    "fonte": "Google News Acoes",
-    "publicado": "25/12 18:32",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O desempenho do Ibovespa reflete o sentimento geral do mercado acionário brasileiro. Se a alta for sustentada nos próximos pregões, pode indicar um aumento no apetite por risco; caso contrário, uma reversão pode sinalizar cautela em relação a fatores macroeconômicos ainda não totalmente precificados.",
+    "leitura_critica": "A crítica do PT ao editorial da Folha sobre a política econômica reflete um debate político em torno do desempenho do governo. Se a percepção de aumento de juros e inflação se consolidar, isso pode pressionar o governo a ajustar suas estratégias.",
     "is_stocks": true
   }
 ]
