@@ -1,228 +1,5 @@
 [
   {
-    "_timestamp": 1798455649.3920956,
-    "titulo": "Copom projeta inflação de 5,1% em 2027; veja o que muda para juros, crédito e investimentos",
-    "titulo_original": "Copom projeta inflação de 5,1% em 2027; veja o que muda para juros, crédito e investimentos - Times Brasil | CNBC",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "27/12 18:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de inflação do Copom para 2027 é um indicador importante para a política monetária futura. Se a inflação se mantiver acima da meta, o Banco Central pode precisar manter uma postura mais restritiva nos juros, impactando o custo do crédito e os retornos de investimentos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798455654.5937972,
-    "titulo": "Tendências 28/dez/2026 | das principais ações da Bolsa",
-    "titulo_original": "Tendências 28/dez/2026 | das principais ações da Bolsa - XP Investimentos",
-    "fonte": "Google News Acoes",
-    "publicado": "27/12 19:52",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "Acompanhar as tendências das principais ações da bolsa é fundamental para entender o sentimento do mercado no final do ano. A análise pode fornecer insights sobre setores que se destacaram ou enfrentaram desafios.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798455660.811068,
-    "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
-    "titulo_original": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
-    "fonte": "Folha Mercado",
-    "publicado": "27/12 15:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "O desempenho contrastante dos fundos em 2026, com destaque para IA e perdas em criptoativos, aponta para um mercado volátil e seletivo. A busca por ativos de crescimento em tecnologia se contrapõe à aversão a riscos em outras classes de ativos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798455666.0532274,
-    "titulo": "Agenda de mercados: ata do Fed e dados fiscais do Brasil marcam última semana do ano",
-    "titulo_original": "Agenda de mercados: ata do Fed e dados fiscais do Brasil marcam última semana do ano - Valor Econômico",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "27/12 07:55",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A ata do Fed fornecerá mais detalhes sobre a perspectiva de juros nos EUA, enquanto os dados fiscais brasileiros indicarão o cenário orçamentário do país. A combinação desses fatores pode gerar volatilidade nos mercados doméstico e internacional.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798455673.244837,
-    "titulo": "Produção industrial do Japão sobe apenas 0,2% em novembro, abaixo das previsões, com vendas no varejo em baixa",
-    "titulo_original": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
-    "fonte": "ForexLive",
-    "publicado": "27/12 20:54",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A produção industrial abaixo do esperado pode indicar uma recuperação mais lenta da economia japonesa. Se os planos de produção para os próximos meses se confirmarem, a reação do mercado pode ser limitada, mas a fragilidade atual sugere cautela.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798455673.245273,
-    "titulo": "Agenda da semana: Fed, desemprego e dividendos movimentam os últimos pregões de 2026",
-    "titulo_original": "Agenda da semana: Fed, desemprego e dividendos movimentam os últimos pregões de 2026 - Suno - Investimentos Inteligentes",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "27/12 22:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A ata do Fed e os dados de desemprego dos EUA são pontos cruciais para a definição do cenário de juros no curto prazo. Se as decisões do Fed sinalizarem uma postura mais restritiva, isso pode impactar o apetite por risco global.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798455673.2457418,
-    "titulo": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
-    "titulo_original": "LCIs e LCAs emitidas ou adquiridas neste ano garantem isenção do Imposto de Renda; entenda",
-    "fonte": "Folha Mercado",
-    "publicado": "27/12 23:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A mudança na isenção de IR para LCIs e LCAs a partir de 2027 altera o cenário de investimentos em renda fixa. Investidores que buscam esses benefícios precisarão se atentar aos prazos de emissão e aquisição dos títulos.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798455673.2461445,
-    "titulo": "Trump diz que permitirá que projeto de lei sobre controle de exportações se torne lei sem sua assinatura",
-    "titulo_original": "Trump diz que permitirá que projeto de lei sobre controle de exportações se torne lei sem sua assinatura",
-    "fonte": "Folha Mercado",
-    "publicado": "27/12 19:29",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A decisão de Trump de não vetar a lei de controle de exportações, mesmo com ressalvas, pode manter um certo nível de restrição comercial entre EUA e China. A forma como essa lei será implementada e suas consequências práticas merecem atenção.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798455673.2466273,
-    "titulo": "Presidente do PT critica editorial da Folha sobre política econômica do governo Lula",
-    "titulo_original": "Presidente do PT critica editorial da Folha sobre política econômica do governo Lula",
-    "fonte": "Folha Mercado",
-    "publicado": "27/12 18:26",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A crítica do PT ao editorial da Folha sobre a política econômica reflete um debate político em torno do desempenho do governo. Se a percepção de aumento de juros e inflação se consolidar, isso pode pressionar o governo a ajustar suas estratégias.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798457461.4422567,
-    "titulo": "Crédito vai desacelerar em 2027 em meio a juros e inadimplência elevados, dizem bancos",
-    "titulo_original": "Crédito vai desacelerar em 2027 em meio a juros e inadimplência elevados, dizem bancos",
-    "fonte": "Folha Mercado",
-    "publicado": "28/12 04:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de desaceleração do crédito, atrelada a juros elevados e inadimplência, indica um cenário de menor atividade econômica. Se a inadimplência continuar a crescer, pode pressionar o sistema financeiro e exigir medidas de política monetária ou fiscal.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798457468.7068417,
-    "titulo": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1",
-    "titulo_original": "Selic pode cair a 12% em 2027, mas governo precisa fazer ‘dever de casa’ no fiscal, vê Asset 1 - Estadão",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "28/12 06:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de queda da Selic está diretamente ligada à condicionalidade fiscal. Se o governo não apresentar um quadro fiscal sólido, a expectativa de corte de juros pode ser frustrada, impactando o cenário de investimento e o custo do crédito.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798457475.6472456,
-    "titulo": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
-    "titulo_original": "Dólar: seis fatores explicam a montanha-russa do câmbio em 2026",
-    "fonte": "Money Times",
-    "publicado": "28/12 07:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A volatilidade do dólar, explicada por fatores como diferencial de juros e decisões do Fed, impacta diretamente o fluxo de capital e as expectativas de inflação. Se a volatilidade persistir, pode gerar incertezas para investimentos e comércio internacional.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798457482.712228,
-    "titulo": "Ataque dos EUA a Cuba é mais um risco de manchete do que um risco macro, por enquanto",
-    "titulo_original": "US attack on Cuba more of a headline risk than a macro risk, for now",
-    "fonte": "ForexLive",
-    "publicado": "28/12 04:50",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "Embora o evento seja geopolítico, a análise sugere que o impacto macroeconômico imediato é limitado. Se a situação escalar e afetar rotas de comércio ou produção de commodities relevantes, a relevância macro poderia aumentar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798457490.657329,
-    "titulo": "Ibovespa pode voltar aos 200 mil pontos em 2027? Veja as barreiras pelo caminho",
-    "titulo_original": "Ibovespa pode voltar aos 200 mil pontos em 2027? Veja as barreiras pelo caminho - InfoMoney",
-    "fonte": "Google News Acoes",
-    "publicado": "28/12 07:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A análise do potencial de alta do Ibovespa está condicionada a fatores macroeconômicos e estruturais. Se as barreiras mencionadas estiverem relacionadas a incertezas fiscais ou a um cenário de baixa atividade econômica, isso pode limitar o desempenho do mercado acionário.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798457490.6579106,
-    "titulo": "Ibovespa entra na última semana de 2026 de olho nos primeiros sinais da equipe de Trabuco",
-    "titulo_original": "Ibovespa entra na última semana de 2026 de olho nos primeiros sinais da equipe de Trabuco - Estadão",
-    "fonte": "Google News Acoes",
-    "publicado": "28/12 04:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia foca na expectativa do mercado em relação a uma equipe de gestão específica, o que pode influenciar o desempenho da bolsa. A relevância macro dependerá se esses 'sinais' estiverem atrelados a decisões de política econômica ou a projeções de atividade.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798457490.6586425,
-    "titulo": "Um IPO solitário e a onda de despedidas na B3: o esvaziamento que marcou a bolsa brasileira em 2026",
-    "titulo_original": "Um IPO solitário e a onda de despedidas na B3: o esvaziamento que marcou a bolsa brasileira em 2026 - Seu Dinheiro",
-    "fonte": "Google News Acoes",
-    "publicado": "28/12 06:40",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O esvaziamento da bolsa, com poucos IPOs e muitas saídas, sugere um ambiente de menor apetite por risco ou incertezas econômicas que afetam a confiança dos investidores. Se esse cenário persistir, pode indicar uma desaceleração na atividade econômica e no investimento.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798463751.0311673,
     "titulo": "Analistas preveem inflação maior e PIB menor em 2026 na última pesquisa Focus do ano",
     "titulo_original": "Analistas preveem inflação maior e PIB menor em 2026 na última pesquisa Focus do ano",
@@ -1218,6 +995,92 @@
     ],
     "origem": "ambas",
     "leitura_critica": "A alta do Ibovespa, mesmo com a pressão externa dos ataques a Cuba, sugere que os fatores domésticos, como a 'inflação do aluguel' e dados do mercado de trabalho, estão tendo um peso maior no sentimento do investidor. Se os dados do mercado de trabalho vierem fortes, isso pode sustentar a alta da bolsa, mas se a 'inflação do aluguel' acelerar, pode gerar preocupações.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798569054.4496124,
+    "titulo": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
+    "titulo_original": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
+    "fonte": "Folha Mercado",
+    "publicado": "29/12 14:40",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O déficit de R$ 47 bilhões nas contas públicas até novembro representa uma melhora em relação a períodos anteriores, o que pode ser interpretado como um sinal de controle fiscal. No entanto, se o déficit continuar a crescer nos próximos meses, isso pode pressionar a dívida pública e gerar preocupações sobre a sustentabilidade fiscal. A análise futura dependerá da capacidade do governo em manter ou aprimorar esse resultado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798569061.241049,
+    "titulo": "Dívida pública ainda vai depender muito da Selic e por que isso é um problema - VEJA",
+    "titulo_original": "Dívida pública ainda vai depender muito da Selic e por que isso é um problema - VEJA",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "29/12 14:13",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A forte dependência da dívida pública em relação à taxa Selic é um ponto crítico para a gestão fiscal brasileira. Se a Selic permanecer em patamares elevados por mais tempo, o custo da rolagem da dívida aumentará, pressionando o orçamento. Uma queda mais rápida da Selic poderia aliviar essa pressão, mas isso dependerá das decisões futuras do Banco Central e do cenário inflacionário.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798569067.783567,
+    "titulo": "Mudança no Estatuto do Aprendiz pode ampliar informalidade e dificultar contratações, diz CIEE",
+    "titulo_original": "Mudança no Estatuto do Aprendiz pode ampliar informalidade e dificultar contratações, diz CIEE",
+    "fonte": "Folha Mercado",
+    "publicado": "29/12 15:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A preocupação do CIEE com o Estatuto do Aprendiz aponta para um potencial impacto negativo no mercado de trabalho formal, especialmente para jovens. Se essa mudança regulatória se concretizar e levar a um aumento da informalidade, isso pode afetar os dados de emprego e, consequentemente, o consumo e a atividade econômica. Acompanhar a implementação e os efeitos práticos dessa mudança será crucial para avaliar seu impacto.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798569075.269665,
+    "titulo": "Ações de empregabilidade da assistência social somam 167 inserções no mercado de trabalho em 2026 - Prefeitura de Porto Alegre",
+    "titulo_original": "Ações de empregabilidade da assistência social somam 167 inserções no mercado de trabalho em 2026 - Prefeitura de Porto Alegre",
+    "fonte": "Google News Acoes",
+    "publicado": "29/12 14:34",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia informa sobre iniciativas locais de empregabilidade, com um número específico de inserções no mercado de trabalho. Embora contribua para a análise do cenário de emprego em nível municipal, o impacto macroeconômico direto é limitado. Se ações similares fossem replicadas em larga escala ou se houvesse um programa nacional com resultados expressivos, a relevância para os canais macro seria maior.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798569081.6512427,
+    "titulo": "Número de investidores ativos no Tesouro Direto supera 4 milhões pela 1ª vez",
+    "titulo_original": "Número de investidores ativos no Tesouro Direto supera 4 milhões pela 1ª vez",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 14:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento expressivo no número de investidores ativos no Tesouro Direto, especialmente em títulos atrelados à Selic, sugere uma busca por rentabilidade em renda fixa em um cenário de juros ainda elevados. Se a taxa Selic começar a cair de forma mais acentuada, a demanda por títulos prefixados ou indexados à inflação pode aumentar, indicando uma mudança nas expectativas de juros e inflação futuras.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798569081.6529958,
+    "titulo": "Hashdex estreia ETF de dividendos ligado à Strategy na B3",
+    "titulo_original": "Hashdex estreia ETF de dividendos ligado à Strategy na B3",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 15:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A estreia de um ETF com exposição a ativos ligados a criptomoedas, mesmo que indiretamente via ações de uma empresa com reservas de bitcoin, pode indicar um interesse contínuo do mercado em diversificar para ativos alternativos. Se a demanda por este tipo de produto se mantiver forte, isso pode sinalizar um fluxo de capital para novas classes de ativos, embora a proteção cambial também sugira uma gestão de risco em relação à volatilidade do dólar.",
     "is_stocks": true
   }
 ]
