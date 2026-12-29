@@ -1,76 +1,5 @@
 [
   {
-    "_timestamp": 1798463751.0311673,
-    "titulo": "Analistas preveem inflação maior e PIB menor em 2026 na última pesquisa Focus do ano",
-    "titulo_original": "Analistas preveem inflação maior e PIB menor em 2026 na última pesquisa Focus do ano",
-    "fonte": "Folha Mercado",
-    "publicado": "28/12 10:04",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A revisão das projeções para inflação e PIB em 2026 indica um cenário de maior cautela para a economia brasileira. Se a inflação realmente se mostrar mais persistente, o Banco Central pode ter que manter uma postura mais restritiva nos juros; caso contrário, uma desaceleração mais acentuada do PIB pode forçar uma política monetária mais expansionista.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798463758.4853082,
-    "titulo": "Inadimplência sobe para 5,2% em novembro, novo recorde",
-    "titulo_original": "Inadimplência sobe para 5,2% em novembro, novo recorde",
-    "fonte": "Valor Economico",
-    "publicado": "28/12 09:39",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O recorde na inadimplência, especialmente entre as famílias, sinaliza um aperto nas condições financeiras da população. Se essa tendência de alta persistir, pode haver uma desaceleração do consumo e um aumento da pressão sobre o sistema financeiro; caso contrário, uma melhora na renda e no emprego poderia reverter esse quadro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798463765.9519236,
-    "titulo": "Juros preocupam 70% dos executivos, e automação lidera prioridades para 2027, mostra Amcham",
-    "titulo_original": "Juros preocupam 70% dos executivos, e automação lidera prioridades para 2027, mostra Amcham",
-    "fonte": "Valor Economico",
-    "publicado": "28/12 09:34",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A alta preocupação dos executivos com juros e inflação reflete um cenário de incerteza econômica que pode afetar decisões de investimento e planejamento. Se as taxas de juros permanecerem elevadas e a inflação persistir, as empresas podem adiar expansões; caso haja uma melhora no cenário macroeconômico, o investimento em automação pode impulsionar a produtividade.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798463773.6540792,
-    "titulo": "Mercado eleva projeção de alta do IPCA de 2026 para 5,21% e reduz do PIB para 1,67%, aponta Focus",
-    "titulo_original": "Mercado eleva projeção de alta do IPCA de 2026 para 5,21% e reduz do PIB para 1,67%, aponta Focus",
-    "fonte": "Valor Economico",
-    "publicado": "28/12 08:49",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao",
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A revisão das projeções do Focus, com inflação em alta e PIB em desaceleração para 2026, reforça um cenário de desafios para a economia brasileira. Se a inflação se mostrar mais persistente, o Banco Central pode ter que manter juros elevados, impactando o crescimento; caso contrário, uma melhora nas expectativas pode levar a um cenário mais favorável.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798463783.8659217,
-    "titulo": "CEO da Nvidia desenha nova estratégia para empresa que perdeu US$ 1,7 tri na bolsa",
-    "titulo_original": "CEO da Nvidia desenha nova estratégia para empresa que perdeu US$ 1,7 tri na bolsa",
-    "fonte": "Valor Economico",
-    "publicado": "28/12 09:50",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A reorientação estratégica da Nvidia em direção a modelos de IA especializados pode ser uma resposta à saturação do mercado de chips de IA de uso geral. Se essa nova estratégia for bem-sucedida, a empresa pode recuperar parte de seu valor de mercado; contudo, a concorrência acirrada no setor de IA representa um risco significativo para a execução do plano.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798470942.5816648,
     "titulo": "Fachin encaminha a ministros do STF proposta para evitar conflito de decisões individuais",
     "titulo_original": "Fachin encaminha a ministros do STF proposta para evitar conflito de decisões individuais",
@@ -1081,6 +1010,94 @@
     ],
     "origem": "ambas",
     "leitura_critica": "A estreia de um ETF com exposição a ativos ligados a criptomoedas, mesmo que indiretamente via ações de uma empresa com reservas de bitcoin, pode indicar um interesse contínuo do mercado em diversificar para ativos alternativos. Se a demanda por este tipo de produto se mantiver forte, isso pode sinalizar um fluxo de capital para novas classes de ativos, embora a proteção cambial também sugira uma gestão de risco em relação à volatilidade do dólar.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798576247.1832144,
+    "titulo": "É factível esforço fiscal para entregar superávit primário acima de R$ 80 bilhões em 2027, diz Leal",
+    "titulo_original": "É factível esforço fiscal para entregar superávit primário acima de R$ 80 bilhões em 2027, diz Leal",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 17:08",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A meta de superávit primário para 2027, embora ambiciosa, é considerada factível pelo Tesouro Nacional, com potencial de superação através de contingenciamento de despesas. Se o governo conseguir implementar as medidas fiscais necessárias, isso pode sinalizar maior controle da dívida pública; caso contrário, a meta pode se tornar um desafio de difícil cumprimento.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798576252.6607435,
+    "titulo": "Subvenção aos combustíveis soma R$ 52,1 bi em 2026, até 27 de dezembro",
+    "titulo_original": "Subvenção aos combustíveis soma R$ 52,1 bi em 2026, até 27 de dezembro",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 15:25",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O gasto com subvenção aos combustíveis em 2026 atingiu R$ 52,1 bilhões, com o diesel sendo o principal beneficiado. Se a política de subvenção continuar, pode haver pressão sobre as contas públicas; a redução ou eliminação gradual dessas subvenções, caso ocorra, poderia aliviar o déficit fiscal, mas impactar o preço final dos combustíveis para o consumidor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798576258.1307487,
+    "titulo": "Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje - Money Times",
+    "titulo_original": "Dólar fecha em queda de 0,03%; entenda o que mexeu com a moeda hoje - Money Times",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "29/12 17:23",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A leve queda do dólar sugere um movimento de ajuste ou a influência de fatores pontuais no mercado cambial. Se os fatores que levaram à desvalorização da moeda se mantiverem, podemos observar uma tendência de queda; caso contrário, a moeda pode retomar sua trajetória de valorização, dependendo das dinâmicas internas e externas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798576265.8701813,
+    "titulo": "Dólar à vista fecha em baixa de 0,07%, a R$5,6766 na venda - UOL Economia",
+    "titulo_original": "Dólar à vista fecha em baixa de 0,07%, a R$5,6766 na venda - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "29/12 17:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A leve desvalorização do dólar em relação ao real sugere um movimento de ajuste no mercado cambial. Se os fatores que impulsionaram essa queda se mantiverem, podemos observar uma tendência de enfraquecimento da moeda americana; caso contrário, a volatilidade pode persistir, com o dólar reagindo a notícias econômicas e políticas internas e externas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798576272.1724064,
+    "titulo": "Rossano Maranhão será novo presidente do BB no lugar de Tarciana Medeiros",
+    "titulo_original": "Rossano Maranhão será novo presidente do BB no lugar de Tarciana Medeiros",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 16:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A mudança na presidência do Banco do Brasil, com a indicação de um nome técnico, pode ser vista como um movimento para reforçar a governança da instituição. Se a transição ocorrer de forma suave e o novo presidente mantiver a linha de atuação do banco, o mercado pode reagir positivamente; uma instabilidade na sucessão, no entanto, poderia gerar incertezas.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798576272.1738832,
+    "titulo": "Magazine Luiza nega acordo com JD.com, e ações recuam até 12,5%",
+    "titulo_original": "Magazine Luiza nega acordo com JD.com, e ações recuam até 12,5%",
+    "fonte": "Folha Mercado",
+    "publicado": "29/12 11:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A negação de um acordo com a JD.com impactou negativamente as ações do Magazine Luiza, indicando que o mercado precificava essa possibilidade. Se a empresa não conseguir apresentar novas estratégias de crescimento ou parcerias que compensem a ausência desse potencial investimento, a pressão sobre suas ações pode persistir; a busca por alternativas para fortalecer sua posição no mercado será crucial.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798576272.175279,
+    "titulo": "CSN busca fechar empréstimo de até R$ 6 bi ligado à venda de unidade de cimento, dizem fontes",
+    "titulo_original": "CSN busca fechar empréstimo de até R$ 6 bi ligado à venda de unidade de cimento, dizem fontes",
+    "fonte": "Money Times",
+    "publicado": "29/12 15:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A busca da CSN por um empréstimo volumoso, atrelado à venda de sua unidade de cimento, indica uma necessidade de liquidez de curto prazo. Se a operação de venda for concluída com sucesso e dentro do prazo esperado, a empresa poderá honrar o empréstimo; a falha na venda ou atrasos significativos poderiam gerar dificuldades financeiras para a CSN.",
     "is_stocks": true
   }
 ]
