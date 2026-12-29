@@ -946,5 +946,74 @@
     "origem": "externa",
     "leitura_critica": "O desempenho positivo das bolsas asiáticas, apesar das tensões geopolíticas, sugere resiliência do mercado de tecnologia. Se as preocupações com as restrições de chips para a China diminuírem, o setor de tecnologia pode continuar a impulsionar os mercados; caso contrário, a volatilidade pode retornar.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798550285.5554242,
+    "titulo": "Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados",
+    "titulo_original": "Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados",
+    "fonte": "Folha Mercado",
+    "publicado": "29/12 08:48",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento da inadimplência empresarial é um reflexo direto do cenário de juros altos, que encarece o crédito e pressiona as finanças das companhias. Se os juros começarem a cair de forma consistente, a inadimplência pode apresentar uma trajetória de recuo; caso contrário, o problema pode se agravar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798550290.7940087,
+    "titulo": "Desemprego fica em 5% no trimestre encerrado em novembro, menor da série iniciada em 2012, diz IBGE",
+    "titulo_original": "Desemprego fica em 5% no trimestre encerrado em novembro, menor da série iniciada em 2012, diz IBGE",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 09:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A queda do desemprego para o menor nível histórico é um indicador positivo para a atividade econômica. Se essa tendência de melhora no mercado de trabalho se mantiver, isso pode sustentar o consumo e a confiança; caso contrário, uma reversão pode sinalizar desaceleração.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798550295.965488,
+    "titulo": "PPSA terá remuneração descontada das receitas de petróleo da União - MegaWhat",
+    "titulo_original": "PPSA terá remuneração descontada das receitas de petróleo da União - MegaWhat",
+    "fonte": "Google News Commodities",
+    "publicado": "29/12 09:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia descreve uma alteração na forma de remuneração da PPSA. Se essa mudança impactar significativamente as finanças da empresa ou a arrecadação da União, isso pode gerar repercussões. Caso contrário, o impacto pode ser pontual.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798550301.167118,
+    "titulo": "Société Générale aposta em recuperação do câmbio, mas vê risco em eventual isolamento de Trabuco",
+    "titulo_original": "Société Générale aposta em recuperação do câmbio, mas vê risco em eventual isolamento de Trabuco",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 10:02",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "fluxo_capital"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "Se a projeção do Société Générale se concretizar, o real pode apresentar um desempenho superior a outras moedas emergentes. Caso o dólar globalmente perca força na segunda metade de 2027, isso pode aliviar a pressão sobre o câmbio brasileiro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798550306.307522,
+    "titulo": "Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco - UOL Economia",
+    "titulo_original": "Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "29/12 09:58",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A oscilação do dólar reflete a influência de fatores externos, como a geopolítica e as expectativas sobre os juros nos EUA. Se o Fed adotar uma postura mais hawkish, o dólar pode continuar a subir; se a tensão geopolítica diminuir, a moeda pode perder força.",
+    "is_stocks": false
   }
 ]
