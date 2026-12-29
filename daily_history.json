@@ -1015,5 +1015,95 @@
     "origem": "ambas",
     "leitura_critica": "A oscilação do dólar reflete a influência de fatores externos, como a geopolítica e as expectativas sobre os juros nos EUA. Se o Fed adotar uma postura mais hawkish, o dólar pode continuar a subir; se a tensão geopolítica diminuir, a moeda pode perder força.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1798557348.778792,
+    "titulo": "Mercado de trabalho aponta para acomodação em 2027 e desemprego seguirá nas mínimas, diz FGV Ibre",
+    "titulo_original": "Mercado de trabalho aponta para acomodação em 2027 e desemprego seguirá nas mínimas, diz FGV Ibre",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 11:54",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de acomodação do mercado de trabalho com desemprego em mínimas sugere um cenário de estabilidade, mas com menor dinamismo de criação de vagas. Se a desaceleração da atividade econômica se intensificar mais do que o previsto, pode haver pressão sobre os indicadores de emprego, mesmo com os fatores estruturais positivos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798557354.8173919,
+    "titulo": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
+    "titulo_original": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
+    "fonte": "Folha Mercado",
+    "publicado": "29/12 08:54",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A desaceleração menos acentuada do IGP-M em dezembro, com uma alta anual de 6,73%, indica que a pressão inflacionária em alguns setores, como o de aluguéis, pode persistir. Se essa tendência se mantiver, pode impactar o poder de compra e as decisões de política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798557360.7337961,
+    "titulo": "Três bancos holandeses restringem serviços por ameaças à segurança digital",
+    "titulo_original": "Três bancos holandeses restringem serviços por ameaças à segurança digital",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 11:51",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A restrição de serviços por ameaças cibernéticas em bancos holandeses destaca a crescente vulnerabilidade do setor financeiro a ataques digitais. Se os ataques se tornarem mais frequentes ou sofisticados, pode haver um impacto na confiança dos clientes e na estabilidade do sistema financeiro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798557366.7831979,
+    "titulo": "Coreia do Norte roubou US$ 6,9 bilhões em ativos virtuais neste ano, afirma Seul",
+    "titulo_original": "Coreia do Norte roubou US$ 6,9 bilhões em ativos virtuais neste ano, afirma Seul",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 10:25",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O roubo de ativos virtuais pela Coreia do Norte, estimado em US$ 6,9 bilhões, destaca a persistência de atividades cibernéticas ilícitas para financiamento estatal. Se as medidas de segurança cibernética não forem aprimoradas, o país pode continuar a explorar vulnerabilidades no mercado de criptoativos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798557374.498066,
+    "titulo": "China retomará subsídios para carros elétricos em 2027 em tentativa de reaquecer vendas",
+    "titulo_original": "China retomará subsídios para carros elétricos em 2027 em tentativa de reaquecer vendas",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 12:01",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A retomada de subsídios para carros elétricos na China pode estimular a demanda por esses veículos, beneficiando fabricantes com forte presença no mercado chinês. Se a medida for eficaz, pode sinalizar uma recuperação no setor automotivo chinês.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798557374.4993308,
+    "titulo": "Iniciando a sessão NA: rendimentos sobem à medida que os mercados enfrentam um crescente muro de preocupações",
+    "titulo_original": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
+    "fonte": "ForexLive",
+    "publicado": "29/12 10:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A alta nos rendimentos do Tesouro dos EUA, impulsionada por preocupações geopolíticas e tensões comerciais, pode indicar um aumento da aversão ao risco nos mercados. Se as tensões com a China em relação aos chips de IA escalarem, isso pode impactar negativamente o setor de tecnologia e as bolsas globais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798557374.500447,
+    "titulo": "Magazine Luiza nega acordo com JD.com, e ações recuam até 10,9%",
+    "titulo_original": "Magazine Luiza nega acordo com JD.com, e ações recuam até 10,9%",
+    "fonte": "Folha Mercado",
+    "publicado": "29/12 11:38",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A queda expressiva nas ações do Magazine Luiza após a negação de um acordo com a JD.com demonstra a sensibilidade do mercado a notícias de potenciais investimentos e parcerias estratégicas. Se a empresa não apresentar novas estratégias de crescimento, a pressão sobre as ações pode persistir.",
+    "is_stocks": true
   }
 ]
