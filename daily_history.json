@@ -1105,5 +1105,119 @@
     "origem": "domestica",
     "leitura_critica": "A queda expressiva nas ações do Magazine Luiza após a negação de um acordo com a JD.com demonstra a sensibilidade do mercado a notícias de potenciais investimentos e parcerias estratégicas. Se a empresa não apresentar novas estratégias de crescimento, a pressão sobre as ações pode persistir.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798562783.5952067,
+    "titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
+    "titulo_original": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
+    "fonte": "Folha Mercado",
+    "publicado": "29/12 12:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão de retirar gradualmente o subsídio à gasolina pode ter um impacto direto no custo de vida e na inflação de transportes. Se a retirada for mais rápida do que o planejado, isso pode gerar pressão inflacionária e descontentamento social, enquanto uma retirada gradual pode mitigar esses efeitos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798562789.9214184,
+    "titulo": "Calor extremo ameaça soja, milho e café; veja onde a safra 2026/27 corre mais risco - Notícias Agrícolas",
+    "titulo_original": "Calor extremo ameaça soja, milho e café; veja onde a safra 2026/27 corre mais risco - Notícias Agrícolas",
+    "fonte": "Google News Commodities",
+    "publicado": "29/12 09:24",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O calor extremo representa um risco iminente para as principais commodities agrícolas brasileiras, podendo impactar a oferta e os preços. Se as condições climáticas adversas persistirem, a produção agrícola pode sofrer perdas significativas, afetando a balança comercial do país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798562796.3800008,
+    "titulo": "Safra de soja pode ser 4 milhões de toneladas menor do que estima a Conab - Globo Rural",
+    "titulo_original": "Safra de soja pode ser 4 milhões de toneladas menor do que estima a Conab - Globo Rural",
+    "fonte": "Google News Commodities",
+    "publicado": "29/12 13:20",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A potencial redução de 4 milhões de toneladas na safra de soja brasileira, abaixo da estimativa da Conab, representa um impacto negativo na produção agrícola do país. Se essa redução se concretizar, pode haver um aumento nos preços da soja no mercado interno e externo, afetando a cadeia produtiva.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798562802.4972763,
+    "titulo": "El Niño com chuvas no sul e seca no Matopiba é risco para a soja no Brasil e favorece produtor nos EUA",
+    "titulo_original": "El Niño com chuvas no sul e seca no Matopiba é risco para a soja no Brasil e favorece produtor nos EUA",
+    "fonte": "InvestNews",
+    "publicado": "29/12 12:09",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "As condições climáticas adversas no Brasil, causadas pelo El Niño, representam um risco significativo para a safra de soja, enquanto os EUA se beneficiam. Se a seca no Matopiba se intensificar, isso pode levar a uma redução na oferta global de soja, impactando os preços internacionais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798562809.5912352,
+    "titulo": "B3 conclui investimento na dona do Idex, referência em crédito privado no Brasil",
+    "titulo_original": "B3 conclui investimento na dona do Idex, referência em crédito privado no Brasil",
+    "fonte": "Valor Economico",
+    "publicado": "29/12 13:08",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O investimento da B3 na IDEX Analytics visa expandir sua atuação em renda fixa, o que pode sinalizar um movimento de consolidação e desenvolvimento de infraestrutura de dados para o mercado de crédito privado. Se a B3 conseguir integrar efetivamente as soluções da IDEX, isso pode atrair mais participantes para este segmento do mercado de renda fixa.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798562809.5926049,
+    "titulo": "Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026",
+    "titulo_original": "Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026",
+    "fonte": "Money Times",
+    "publicado": "29/12 11:50",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O aumento no volume de negociação de ativos fora do Ibovespa pode indicar uma busca por diversificação ou oportunidades em empresas de menor capitalização. Se essa tendência se mantiver, pode sinalizar um amadurecimento do mercado de capitais brasileiro, com maior liquidez em segmentos menos explorados.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798562809.5937912,
+    "titulo": "Ibovespa ganha força com Petrobras e bancos; dólar fica parado no penúltimo pregão do ano - Exame",
+    "titulo_original": "Ibovespa ganha força com Petrobras e bancos; dólar fica parado no penúltimo pregão do ano - Exame",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "29/12 12:24",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A força do Ibovespa, ancorada em Petrobras e bancos, indica a influência de setores específicos no desempenho do índice. Se a estabilidade do dólar se mantiver, isso pode contribuir para um ambiente de menor volatilidade no mercado cambial no curto prazo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798562809.594976,
+    "titulo": "Ibovespa futuro segue em queda com pressão exterior e novas projeções econômicas - InfoMoney",
+    "titulo_original": "Ibovespa futuro segue em queda com pressão exterior e novas projeções econômicas - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "29/12 09:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "ambas",
+    "leitura_critica": "A queda do Ibovespa futuro, atribuída a pressões externas e projeções econômicas, sugere um cenário de cautela para o mercado acionário brasileiro. Se as projeções econômicas se deteriorarem, isso pode intensificar a pressão vendedora no índice.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798562809.5961645,
+    "titulo": "Ibovespa sobe de olho na ‘inflação do aluguel’ e dados do mercado de trabalho; 5 coisas para saber antes de investir hoje (29)",
+    "titulo_original": "Ibovespa sobe de olho na ‘inflação do aluguel’ e dados do mercado de trabalho; 5 coisas para saber antes de investir hoje (29)",
+    "fonte": "Money Times",
+    "publicado": "29/12 10:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A alta do Ibovespa, mesmo com a pressão externa dos ataques a Cuba, sugere que os fatores domésticos, como a 'inflação do aluguel' e dados do mercado de trabalho, estão tendo um peso maior no sentimento do investidor. Se os dados do mercado de trabalho vierem fortes, isso pode sustentar a alta da bolsa, mas se a 'inflação do aluguel' acelerar, pode gerar preocupações.",
+    "is_stocks": true
   }
 ]
