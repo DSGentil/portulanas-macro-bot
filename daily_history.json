@@ -1,74 +1,5 @@
 [
   {
-    "_timestamp": 1798550285.5554242,
-    "titulo": "Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados",
-    "titulo_original": "Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados",
-    "fonte": "Folha Mercado",
-    "publicado": "29/12 08:48",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "O aumento da inadimplência empresarial é um reflexo direto do cenário de juros altos, que encarece o crédito e pressiona as finanças das companhias. Se os juros começarem a cair de forma consistente, a inadimplência pode apresentar uma trajetória de recuo; caso contrário, o problema pode se agravar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798550290.7940087,
-    "titulo": "Desemprego fica em 5% no trimestre encerrado em novembro, menor da série iniciada em 2012, diz IBGE",
-    "titulo_original": "Desemprego fica em 5% no trimestre encerrado em novembro, menor da série iniciada em 2012, diz IBGE",
-    "fonte": "Valor Economico",
-    "publicado": "29/12 09:22",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A queda do desemprego para o menor nível histórico é um indicador positivo para a atividade econômica. Se essa tendência de melhora no mercado de trabalho se mantiver, isso pode sustentar o consumo e a confiança; caso contrário, uma reversão pode sinalizar desaceleração.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798550295.965488,
-    "titulo": "PPSA terá remuneração descontada das receitas de petróleo da União - MegaWhat",
-    "titulo_original": "PPSA terá remuneração descontada das receitas de petróleo da União - MegaWhat",
-    "fonte": "Google News Commodities",
-    "publicado": "29/12 09:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia descreve uma alteração na forma de remuneração da PPSA. Se essa mudança impactar significativamente as finanças da empresa ou a arrecadação da União, isso pode gerar repercussões. Caso contrário, o impacto pode ser pontual.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798550301.167118,
-    "titulo": "Société Générale aposta em recuperação do câmbio, mas vê risco em eventual isolamento de Trabuco",
-    "titulo_original": "Société Générale aposta em recuperação do câmbio, mas vê risco em eventual isolamento de Trabuco",
-    "fonte": "Valor Economico",
-    "publicado": "29/12 10:02",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "Se a projeção do Société Générale se concretizar, o real pode apresentar um desempenho superior a outras moedas emergentes. Caso o dólar globalmente perca força na segunda metade de 2027, isso pode aliviar a pressão sobre o câmbio brasileiro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798550306.307522,
-    "titulo": "Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco - UOL Economia",
-    "titulo_original": "Dólar abre em queda, mas ganha força e sobe com geopolítica e Fed no foco - UOL Economia",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "29/12 09:58",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A oscilação do dólar reflete a influência de fatores externos, como a geopolítica e as expectativas sobre os juros nos EUA. Se o Fed adotar uma postura mais hawkish, o dólar pode continuar a subir; se a tensão geopolítica diminuir, a moeda pode perder força.",
-    "is_stocks": false
-  },
-  {
     "_timestamp": 1798557348.778792,
     "titulo": "Mercado de trabalho aponta para acomodação em 2027 e desemprego seguirá nas mínimas, diz FGV Ibre",
     "titulo_original": "Mercado de trabalho aponta para acomodação em 2027 e desemprego seguirá nas mínimas, diz FGV Ibre",
@@ -1060,6 +991,100 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A leve alta do Ibovespa no último pregão do ano, com o setor bancário como destaque, sugere um otimismo cauteloso para o fechamento do período. Se o desempenho dos bancos continuar positivo no início do próximo ano, isso poderá sustentar o índice. A ausência de notícias macroeconômicas relevantes pode ter contribuído para um movimento mais técnico do mercado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798662652.36764,
+    "titulo": "Ajuda do petróleo não muda trajetória da dívida, e economistas cobram ajuste maior",
+    "titulo_original": "Ajuda do petróleo não muda trajetória da dívida, e economistas cobram ajuste maior - InfoMoney",
+    "fonte": "Google News Commodities",
+    "publicado": "30/12 11:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A notícia aponta para uma preocupação persistente com a sustentabilidade da dívida pública, mesmo com a contribuição do setor de petróleo. Se os economistas conseguirem pressionar por um ajuste fiscal mais robusto, isso poderia levar a cortes de gastos ou aumento de impostos, com potenciais impactos na atividade econômica. A falta de um ajuste maior pode manter a trajetória de alta da dívida sob vigilância.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798662658.954267,
+    "titulo": "Marinho diz não enxergar recessão em 2027 e diz que emprego não deve ser diferente de 2026",
+    "titulo_original": "Marinho diz não enxergar recessão em 2027 e diz que emprego não deve ser diferente de 2026",
+    "fonte": "Money Times",
+    "publicado": "30/12 16:37",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção do ministro Marinho sugere um cenário de estabilidade econômica e do mercado de trabalho nos próximos anos, mesmo com o impacto dos juros altos. Se a economia brasileira conseguir evitar a recessão e manter o emprego estável, isso reforçaria a confiança dos agentes econômicos; uma desaceleração maior do que o esperado, contudo, poderia desafiar essas projeções.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798662665.7662988,
+    "titulo": "Trump aponta representante para participar da posse de Lula",
+    "titulo_original": "Trump aponta representante para participar da posse de Lula - Congresso em Foco",
+    "fonte": "Google News Geopolitica",
+    "publicado": "30/12 14:44",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A indicação de um representante por Trump para a posse de Lula sugere um gesto de reconhecimento formal, apesar das tensões políticas anteriores. Se essa participação for vista como um sinal de normalização das relações diplomáticas, pode abrir espaço para diálogos futuros entre Brasil e Estados Unidos. A presença de um representante americano na posse pode ser interpretada como um aceno para a cooperação bilateral.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798662674.6755013,
+    "titulo": "Redução do colchão de liquidez é explicada por sazonalidade e concentração de vencimentos, diz Tesouro",
+    "titulo_original": "Redução do colchão de liquidez é explicada por sazonalidade e  concentração de vencimentos, diz Tesouro",
+    "fonte": "Valor Economico",
+    "publicado": "30/12 15:52",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A explicação do Tesouro sobre a redução do colchão de liquidez, atrelada à sazonalidade e a vencimentos concentrados em 2027, sugere uma gestão ativa da dívida pública. Se essa concentração de vencimentos em 2027 se confirmar como um ponto de atenção, o Tesouro precisará de estratégias robustas para rolagem da dívida; a comunicação do Tesouro visa tranquilizar o mercado sobre a gestão da liquidez.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798662682.3217077,
+    "titulo": "Estrangeiros retiram R$ 533 milhões na B3 em 28 de dezembro",
+    "titulo_original": "Estrangeiros retiram R$ 533 milhões na B3 em 28 de dezembro",
+    "fonte": "Valor Economico",
+    "publicado": "30/12 16:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A retirada de capital estrangeiro em 28 de dezembro, embora significativa, ainda mantém o saldo anual positivo. Se essa tendência de retirada se intensificar nos próximos dias, pode pressionar o Ibovespa; caso contrário, a reversão do fluxo pode impulsionar o mercado acionário brasileiro.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798662682.3229651,
+    "titulo": "ANP recusa proposta da Petrobras e volta a cobrar antecipação da adequação da UTGCA",
+    "titulo_original": "ANP recusa proposta da Petrobras e volta a cobrar antecipação da adequação da UTGCA - eixos",
+    "fonte": "Google News Acoes",
+    "publicado": "30/12 16:12",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A recusa da ANP em relação à proposta da Petrobras indica um possível impasse regulatório que pode afetar as operações da empresa. Se a Petrobras não cumprir as exigências da ANP, pode haver implicações operacionais ou financeiras para a companhia, dependendo da natureza da adequação solicitada.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798662682.3240767,
+    "titulo": "Aeroporto do Galeão registra em dezembro o maior volume mensal de cargas desde 2014",
+    "titulo_original": "Aeroporto do Galeão registra em dezembro o maior volume mensal de cargas desde 2014",
+    "fonte": "Valor Economico",
+    "publicado": "30/12 16:21",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O recorde de volume de cargas no Galeão em dezembro sugere uma retomada ou fortalecimento da atividade logística e comercial, especialmente nos setores de petróleo e gás e e-commerce. Se essa tendência se mantiver, pode indicar um aquecimento da economia ou um aumento no fluxo de importações e exportações. O desempenho do aeroporto pode ser um termômetro da atividade econômica.",
     "is_stocks": true
   }
 ]
