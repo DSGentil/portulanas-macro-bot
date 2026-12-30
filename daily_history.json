@@ -811,5 +811,33 @@
     "origem": "ambas",
     "leitura_critica": "O avanço das bolsas europeias, apesar da expectativa pela ata do Fed, sugere um otimismo pontual ou uma rotação de portfólio. A divulgação da ata do Fed pode alterar esse cenário, especialmente se indicar um aperto monetário mais agressivo, impactando o fluxo de capital para a Europa.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798636547.4963784,
+    "titulo": "Alta do dólar por risco local pesa mais sobre inflação, indica estudo - Valor Econômico",
+    "titulo_original": "Alta do dólar por risco local pesa mais sobre inflação, indica estudo - Valor Econômico",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/12 05:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A constatação de que o risco local e a consequente alta do dólar impactam mais a inflação do que outros fatores sugere que a estabilidade macroeconômica e a percepção de risco no Brasil são determinantes para o controle de preços. Se o risco local aumentar, a pressão inflacionária tende a se intensificar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798636555.4499469,
+    "titulo": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
+    "titulo_original": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
+    "fonte": "ForexLive",
+    "publicado": "30/12 08:06",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A quietude nos mercados europeus no final do ano pode indicar uma pausa antes de movimentos mais significativos em 2027. A persistência das pressões inflacionárias centrais na Espanha, apesar da queda geral, sugere que o cenário de inflação pode continuar a ser um ponto de atenção.",
+    "is_stocks": true
   }
 ]
