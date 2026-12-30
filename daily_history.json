@@ -945,5 +945,117 @@
     "origem": "domestica",
     "leitura_critica": "O furto de diesel de um duto da Petrobras representa uma perda para a empresa e pode gerar custos adicionais com segurança e reparos. Se incidentes como este se tornarem frequentes, podem impactar a logística de distribuição de combustíveis e a lucratividade da companhia.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798649154.5811892,
+    "titulo": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
+    "titulo_original": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
+    "fonte": "Folha Mercado",
+    "publicado": "30/12 10:21",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento da dívida bruta pode pressionar as contas públicas e gerar preocupações sobre a sustentabilidade fiscal. Se os gastos com juros continuarem a crescer, isso pode limitar a capacidade do governo de investir em outras áreas ou exigir medidas de austeridade no futuro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798649160.1606376,
+    "titulo": "Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax",
+    "titulo_original": "Dólar hoje abre em alta, mas recua em dia de disputa pela Ptax - InfoMoney",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/12 09:41",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A volatilidade do dólar em dia de disputa pela Ptax indica a influência de fatores de curto prazo no câmbio. Se a disputa pela Ptax resultar em uma taxa mais alta do que o esperado, isso pode pressionar a inflação e influenciar decisões futuras de política monetária.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798649169.2099705,
+    "titulo": "Boletim Cambial (30/12): Euro e Dólar PTAX",
+    "titulo_original": "Boletim Cambial (30/12): Euro e Dólar PTAX - TradeMap",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/12 13:10",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A divulgação do boletim cambial com as cotações do Euro e Dólar em relação à Ptax é um indicador importante para o mercado de câmbio. Se a Ptax apresentar volatilidade significativa, isso pode refletir incertezas sobre a política monetária e o fluxo de capitais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798649179.7768185,
+    "titulo": "Ata do Fed e contas públicas brasileiras em foco",
+    "titulo_original": "Ata do Fed e contas públicas brasileiras em foco - XP Investimentos",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/12 08:44",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A atenção simultânea à ata do Fed e às contas públicas brasileiras demonstra a interconexão entre as políticas monetárias internacionais e a situação fiscal doméstica. Se a ata do Fed indicar um aperto monetário, isso pode pressionar os juros brasileiros; se as contas públicas não apresentarem melhora, o risco fiscal do país pode aumentar.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798649186.2929943,
+    "titulo": "Morning Kickstart: Dólar americano majoritariamente mais alto enquanto mercados aguardam minutos do Fed",
+    "titulo_original": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+    "fonte": "ForexLive",
+    "publicado": "30/12 10:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A divulgação dos minutos do Fed pode fornecer pistas sobre a futura trajetória da política monetária, influenciando o valor do dólar e os rendimentos dos Treasuries. Se os minutos indicarem uma postura mais hawkish, isso pode sustentar o dólar e pressionar os mercados de ações; se forem mais dovish, o cenário pode se inverter.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798649186.2946684,
+    "titulo": "Wall Street opera sem direção única de olho na ata do Fed",
+    "titulo_original": "Wall Street opera sem direção única de olho na ata do Fed",
+    "fonte": "Money Times",
+    "publicado": "30/12 12:17",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A ausência de uma direção única em Wall Street reflete a cautela dos investidores antes da divulgação da ata do Fed. Se a ata confirmar a expectativa de continuidade no aperto monetário, isso pode gerar volatilidade nos mercados acionários; caso contrário, pode haver um alívio e busca por ativos de maior risco.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798649186.2962334,
+    "titulo": "Bolsas de NY recuam à espera da ata do Fed, em meio a liquidez reduzida",
+    "titulo_original": "Bolsas de NY recuam à espera da ata do Fed, em meio a liquidez reduzida",
+    "fonte": "Valor Economico",
+    "publicado": "30/12 12:01",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda das bolsas de Nova York reflete a cautela dos investidores antes da divulgação da ata do Fed, especialmente em um ambiente de baixa liquidez. Se a ata indicar um aperto monetário mais agressivo do que o esperado, isso pode intensificar a pressão vendedora nos mercados acionários; caso contrário, pode haver uma recuperação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798649186.2978082,
+    "titulo": "Alertas sobre riscos da IA aceleram corrida global para substituir sistemas de criptografia",
+    "titulo_original": "Alertas sobre riscos da IA aceleram corrida global para substituir sistemas de criptografia",
+    "fonte": "Valor Economico",
+    "publicado": "30/12 12:16",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O aumento da demanda por criptografia pós-quântica indica uma preocupação crescente com a segurança de dados na era da inteligência artificial. Se as empresas não conseguirem atualizar seus sistemas a tempo, o risco de vazamentos de dados e ataques cibernéticos pode aumentar significativamente.",
+    "is_stocks": true
   }
 ]
