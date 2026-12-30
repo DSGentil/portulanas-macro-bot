@@ -1,95 +1,5 @@
 [
   {
-    "_timestamp": 1798557348.778792,
-    "titulo": "Mercado de trabalho aponta para acomodação em 2027 e desemprego seguirá nas mínimas, diz FGV Ibre",
-    "titulo_original": "Mercado de trabalho aponta para acomodação em 2027 e desemprego seguirá nas mínimas, diz FGV Ibre",
-    "fonte": "Valor Economico",
-    "publicado": "29/12 11:54",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A projeção de acomodação do mercado de trabalho com desemprego em mínimas sugere um cenário de estabilidade, mas com menor dinamismo de criação de vagas. Se a desaceleração da atividade econômica se intensificar mais do que o previsto, pode haver pressão sobre os indicadores de emprego, mesmo com os fatores estruturais positivos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798557354.8173919,
-    "titulo": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
-    "titulo_original": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
-    "fonte": "Folha Mercado",
-    "publicado": "29/12 08:54",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A desaceleração menos acentuada do IGP-M em dezembro, com uma alta anual de 6,73%, indica que a pressão inflacionária em alguns setores, como o de aluguéis, pode persistir. Se essa tendência se mantiver, pode impactar o poder de compra e as decisões de política monetária.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798557360.7337961,
-    "titulo": "Três bancos holandeses restringem serviços por ameaças à segurança digital",
-    "titulo_original": "Três bancos holandeses restringem serviços por ameaças à segurança digital",
-    "fonte": "Valor Economico",
-    "publicado": "29/12 11:51",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A restrição de serviços por ameaças cibernéticas em bancos holandeses destaca a crescente vulnerabilidade do setor financeiro a ataques digitais. Se os ataques se tornarem mais frequentes ou sofisticados, pode haver um impacto na confiança dos clientes e na estabilidade do sistema financeiro.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798557366.7831979,
-    "titulo": "Coreia do Norte roubou US$ 6,9 bilhões em ativos virtuais neste ano, afirma Seul",
-    "titulo_original": "Coreia do Norte roubou US$ 6,9 bilhões em ativos virtuais neste ano, afirma Seul",
-    "fonte": "Valor Economico",
-    "publicado": "29/12 10:25",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O roubo de ativos virtuais pela Coreia do Norte, estimado em US$ 6,9 bilhões, destaca a persistência de atividades cibernéticas ilícitas para financiamento estatal. Se as medidas de segurança cibernética não forem aprimoradas, o país pode continuar a explorar vulnerabilidades no mercado de criptoativos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798557374.498066,
-    "titulo": "China retomará subsídios para carros elétricos em 2027 em tentativa de reaquecer vendas",
-    "titulo_original": "China retomará subsídios para carros elétricos em 2027 em tentativa de reaquecer vendas",
-    "fonte": "Valor Economico",
-    "publicado": "29/12 12:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A retomada de subsídios para carros elétricos na China pode estimular a demanda por esses veículos, beneficiando fabricantes com forte presença no mercado chinês. Se a medida for eficaz, pode sinalizar uma recuperação no setor automotivo chinês.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798557374.4993308,
-    "titulo": "Iniciando a sessão NA: rendimentos sobem à medida que os mercados enfrentam um crescente muro de preocupações",
-    "titulo_original": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
-    "fonte": "ForexLive",
-    "publicado": "29/12 10:32",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A alta nos rendimentos do Tesouro dos EUA, impulsionada por preocupações geopolíticas e tensões comerciais, pode indicar um aumento da aversão ao risco nos mercados. Se as tensões com a China em relação aos chips de IA escalarem, isso pode impactar negativamente o setor de tecnologia e as bolsas globais.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798557374.500447,
-    "titulo": "Magazine Luiza nega acordo com JD.com, e ações recuam até 10,9%",
-    "titulo_original": "Magazine Luiza nega acordo com JD.com, e ações recuam até 10,9%",
-    "fonte": "Folha Mercado",
-    "publicado": "29/12 11:38",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A queda expressiva nas ações do Magazine Luiza após a negação de um acordo com a JD.com demonstra a sensibilidade do mercado a notícias de potenciais investimentos e parcerias estratégicas. Se a empresa não apresentar novas estratégias de crescimento, a pressão sobre as ações pode persistir.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798562783.5952067,
     "titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
     "titulo_original": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
@@ -1085,6 +995,83 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "O recorde de volume de cargas no Galeão em dezembro sugere uma retomada ou fortalecimento da atividade logística e comercial, especialmente nos setores de petróleo e gás e e-commerce. Se essa tendência se mantiver, pode indicar um aquecimento da economia ou um aumento no fluxo de importações e exportações. O desempenho do aeroporto pode ser um termômetro da atividade econômica.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798668062.6809876,
+    "titulo": "PTax fecha a R$ 5,6768, com queda de 0,05% no dia, mas sobe 2,28% em dezembro e 3,17% em 2026",
+    "titulo_original": "Ptax fecha a R$ 5,6768, com queda de 0,05% no dia, mas sobe 2,28% em dezembro e 3,17% em 2026 - UOL Economia",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/12 15:50",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A Ptax apresentou uma leve queda diária, mas a valorização acumulada em dezembro e no ano de 2026 indica uma tendência de desvalorização do real frente ao dólar. Se essa tendência se mantiver, pode pressionar a inflação de importados e afetar o fluxo de capital para o país.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798668070.1160061,
+    "titulo": "Dólar e Bolsa viveram dois anos em um. Qual cenário deve prevalecer em 2027?",
+    "titulo_original": "Dólar e Bolsa viveram dois anos em um. Qual cenário deve prevalecer em 2027? - Estadão",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "30/12 18:31",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A volatilidade observada no dólar e na bolsa nos últimos dois anos sugere um ambiente de incerteza econômica e política. A análise do cenário para 2027 dependerá da evolução das políticas monetárias e fiscais, bem como de fatores externos que possam influenciar o fluxo de capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798668077.549505,
+    "titulo": "Calor extremo e seca ameaçam safra de soja 2026/27 e elevam risco de cortes na produção brasileira",
+    "titulo_original": "Calor extremo e seca ameaçam safra de soja 2026/27 e elevam risco de cortes na produção brasileira - Portal do Agronegócio",
+    "fonte": "Google News Commodities",
+    "publicado": "30/12 17:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "As condições climáticas adversas, como calor extremo e seca, podem impactar significativamente a produção de soja no Brasil, afetando a oferta e os preços no mercado internacional. Se os cortes na produção se confirmarem, isso pode gerar oportunidades para outros produtores e influenciar o custo de commodities agrícolas.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798668084.8854475,
+    "titulo": "Juros futuros recuam com Caged fraco, mas ata do Fed limita queda",
+    "titulo_original": "Juros futuros recuam com Caged fraco, mas ata do Fed limita queda",
+    "fonte": "Valor Economico",
+    "publicado": "30/12 17:20",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "atividade_emprego"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "O dado fraco do Caged sugere uma desaceleração econômica doméstica, o que favorece a precificação de uma Selic mais baixa. Contudo, a postura mais restritiva do Fed pode impor um limite à queda dos juros brasileiros, especialmente no longo prazo, caso a política monetária americana permaneça contracionista.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798668093.0114746,
+    "titulo": "Bolsas de NY caem com preocupações sobre IA e perspectiva de juros mais altos",
+    "titulo_original": "Bolsas de NY caem com preocupações sobre IA e perspectiva de juros mais altos",
+    "fonte": "Valor Economico",
+    "publicado": "30/12 18:36",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A queda nas bolsas de Nova York, influenciada por preocupações com IA e juros mais altos, pode indicar um cenário de aversão ao risco no mercado global. Se a ata do Fed reforçar a possibilidade de novas altas, o dólar tende a se fortalecer, impactando mercados emergentes.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798668093.0128756,
+    "titulo": "Código de IA Gemini do Google foi roubado. Wall Street ainda não sabe o quão ruim é.",
+    "titulo_original": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is",
+    "fonte": "ForexLive",
+    "publicado": "30/12 16:39",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O roubo de código do Gemini do Google introduz uma nova fonte de incerteza no setor de IA. Se o incidente for mais grave do que o divulgado, pode afetar a confiança dos investidores em empresas de tecnologia e a competitividade de modelos de IA.",
     "is_stocks": true
   }
 ]
