@@ -1,96 +1,5 @@
 [
   {
-    "_timestamp": 1798630253.9371166,
-    "titulo": "Agenda do dia: Ata do Fed e Caged são destaques",
-    "titulo_original": "Agenda do dia: Ata do Fed e Caged são destaques",
-    "fonte": "Valor Economico",
-    "publicado": "30/12 08:11",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "atividade_emprego",
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A ata do Fed pode trazer novas sinalizações sobre a política monetária americana, influenciando as expectativas de juros globais. O Caged e a Nota de Política Fiscal fornecerão um panorama da atividade econômica e da situação fiscal brasileira no final do ano.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798630259.773525,
-    "titulo": "Manhã no mercado: Ata do Fed concentra atenções no último pregão do ano no Brasil",
-    "titulo_original": "Manhã no mercado: Ata do Fed concentra atenções no último pregão do ano no Brasil",
-    "fonte": "Valor Economico",
-    "publicado": "30/12 08:07",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A ata do Fed é o principal foco, com potencial para sinalizar futuros aumentos de juros nos EUA, o que pode impactar mercados globais. A cautela atual, com leve alta nos Treasuries e no índice DXY, sugere que o mercado está precificando um cenário de juros mais altos ou de maior aversão ao risco.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798630265.701097,
-    "titulo": "Inflação na Espanha diminui mais que o esperado em dezembro, mas pressões centrais persistem",
-    "titulo_original": "Spain inflation eases more than expected in December but core pressures persist",
-    "fonte": "ForexLive",
-    "publicado": "30/12 05:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "Embora a inflação geral na Espanha tenha cedido, a persistência da inflação subjacente sugere que as pressões de preços podem não ter diminuído de forma generalizada. Isso pode manter o Banco Central Europeu em alerta quanto à necessidade de manter políticas monetárias restritivas.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798630271.6703215,
-    "titulo": "Dólar tem o melhor ano desde 2024 e investidores apostam em mais ganhos à frente",
-    "titulo_original": "Dólar tem o melhor ano desde 2024 e investidores apostam em mais ganhos à frente - Bloomberg Línea Brasil",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/12 07:50",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "fluxo_capital"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O forte desempenho do dólar sugere um fluxo de capital robusto para a moeda americana, possivelmente refletindo um cenário de juros mais altos ou maior aversão ao risco global. A expectativa de mais ganhos indica que essa tendência pode se manter no curto prazo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798630278.1597004,
-    "titulo": "Caged e ata do Federal Reserve fecham semana antes do Ano Novo; Ibovespa em dólar sobe hoje (30)",
-    "titulo_original": "Caged e ata do Federal Reserve fecham semana antes do Ano Novo; Ibovespa em dólar sobe hoje (30)",
-    "fonte": "Money Times",
-    "publicado": "30/12 07:13",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego",
-      "decisao_fiscal_regulatoria",
-      "fluxo_capital",
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A combinação da ata do Fed com dados domésticos como Caged e fluxo cambial cria um cenário de atenção para os mercados. Se a ata do Fed indicar um aperto monetário mais forte, isso pode pressionar o Ibovespa e o câmbio, apesar da alta pontual observada.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798630278.1609898,
-    "titulo": "Bolsas da Europa avançam e devem registrar melhor mês desde abril; ata do Fed em foco",
-    "titulo_original": "Bolsas da Europa avançam e devem registrar melhor mês desde abril; ata do Fed em foco",
-    "fonte": "Valor Economico",
-    "publicado": "30/12 08:02",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "O avanço das bolsas europeias, apesar da expectativa pela ata do Fed, sugere um otimismo pontual ou uma rotação de portfólio. A divulgação da ata do Fed pode alterar esse cenário, especialmente se indicar um aperto monetário mais agressivo, impactando o fluxo de capital para a Europa.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798636547.4963784,
     "titulo": "Alta do dólar por risco local pesa mais sobre inflação, indica estudo - Valor Econômico",
     "titulo_original": "Alta do dólar por risco local pesa mais sobre inflação, indica estudo - Valor Econômico",
@@ -998,5 +907,93 @@
     "origem": "externa",
     "leitura_critica": "A imposição de tarifas sobre o cobre refinado pode aumentar os custos de produção para indústrias que utilizam o metal, potencialmente elevando os preços finais de bens manufaturados. Se essa tarifa for aplicada de forma ampla, pode gerar pressões inflacionárias em setores específicos e impactar o comércio internacional de commodities, afetando a competitividade de exportadores e importadores.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1798741847.878006,
+    "titulo": "Venezuela, Irã e Cuba: ataques militares dos EUA podem levar o mundo a uma ‘guerra generalizada’, alerta professor chinês",
+    "titulo_original": "Venezuela, Irã e Cuba: ataques militares dos EUA podem levar o mundo a uma ‘guerra generalizada’, alerta professor chinês - Brasil de Fato",
+    "fonte": "Google News Geopolitica",
+    "publicado": "31/12 12:48",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração de um professor chinês sobre o risco de uma 'guerra generalizada' devido a ataques militares dos EUA a Venezuela, Irã e Cuba eleva o nível de alerta geopolítico. Se essa retórica se intensificar ou for acompanhada por ações concretas, pode haver um impacto significativo nos mercados globais, especialmente em commodities e fluxos de capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798741853.7243044,
+    "titulo": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
+    "titulo_original": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza - G1",
+    "fonte": "Google News Geopolitica",
+    "publicado": "31/12 13:01",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A investigação de oficiais israelenses por uso de escudos humanos em Gaza adiciona uma camada de complexidade à situação humanitária e legal no conflito. Se as acusações forem comprovadas, isso pode gerar pressão internacional sobre Israel e impactar negociações diplomáticas na região.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798741859.3763297,
+    "titulo": "Israel convoca o Gabinete de Segurança em meio a novo risco de ataque do Irã",
+    "titulo_original": "Israel convoca o Gabinete de Segurança em meio a novo risco de ataque do Irã - Bloomberg Línea Brasil",
+    "fonte": "Google News Geopolitica",
+    "publicado": "31/12 11:24",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A convocação do Gabinete de Segurança de Israel em resposta a um novo risco de ataque do Irã sinaliza uma escalada de tensões na região. Se um ataque ocorrer, isso pode desestabilizar o mercado de petróleo e aumentar a aversão ao risco global, impactando mercados financeiros.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798741866.909284,
+    "titulo": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA",
+    "titulo_original": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA - Folha de S.Paulo",
+    "fonte": "Google News Geopolitica",
+    "publicado": "31/12 10:53",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração do Irã sobre sua prontidão para a guerra contra os EUA eleva o nível de alerta em relação a um possível conflito. Se essa retórica se traduzir em ações, o mercado de petróleo pode sofrer volatilidade significativa e a aversão ao risco global pode aumentar consideravelmente.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798741874.1266015,
+    "titulo": "Bolsas de NY caem com disparada do petróleo e temor de novos ataques dos EUA ao Irã",
+    "titulo_original": "Bolsas de NY caem com disparada do petróleo e temor de novos ataques dos EUA ao Irã",
+    "fonte": "Valor Economico",
+    "publicado": "31/12 12:03",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "fluxo_capital"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A escalada de tensões geopolíticas com o Irã tende a aumentar a aversão ao risco global, o que pode impactar fluxos de capital para mercados emergentes. Se os ataques se concretizarem e a oferta de petróleo for afetada, o preço do barril pode continuar subindo, gerando pressões inflacionárias globais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798741874.1283696,
+    "titulo": "Quanto vale para Lula a cabeça de Marina Silva?",
+    "titulo_original": "Quanto vale para Lula a cabeça de Marina Silva?",
+    "fonte": "Folha Mercado",
+    "publicado": "31/12 14:17",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão sobre a exploração de petróleo na Foz do Amazonas, mesmo com a presença de Marina Silva, indica um pragmatismo na gestão ambiental. Se a exploração avançar sem maiores contestações ambientais, isso pode sinalizar uma postura mais flexível do governo em relação a projetos de infraestrutura e recursos naturais.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798741874.129975,
+    "titulo": "Petrobras (PETR4) recebe R$ 14,8 bilhões de uma vez; entenda de onde vem o dinheiro",
+    "titulo_original": "Petrobras (PETR4) recebe R$ 14,8 bilhões de uma vez; entenda de onde vem o dinheiro - Suno - Investimentos Inteligentes",
+    "fonte": "Google News Acoes",
+    "publicado": "31/12 13:36",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "O recebimento de um montante significativo de recursos pela Petrobras pode indicar um fluxo de caixa robusto ou a conclusão de alguma operação financeira específica. A origem desse dinheiro é crucial para entender se ele representa dividendos, venda de ativos ou outra fonte de receita.",
+    "is_stocks": true
   }
 ]
