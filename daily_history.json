@@ -941,5 +941,62 @@
     "origem": "externa",
     "leitura_critica": "O aumento de ataques cibernéticos em instituições financeiras na Europa, com possível uso de IA, levanta preocupações sobre a segurança digital no setor. Se esses incidentes se intensificarem ou se espalharem para outras regiões, pode haver um impacto na confiança dos investidores e na estabilidade do sistema financeiro.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1798735542.9470875,
+    "titulo": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos",
+    "titulo_original": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos",
+    "fonte": "Valor Economico",
+    "publicado": "31/12 12:34",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A decisão da CVM sinaliza um aumento na fiscalização sobre fundos que operam com criptoativos, buscando coibir irregularidades e proteger investidores. Se a investigação confirmar o uso indevido de recursos, isso pode levar a um endurecimento regulatório mais amplo no setor de criptoativos no Brasil, impactando a forma como fundos podem operar e a confiança do mercado.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798735551.8009791,
+    "titulo": "Renda fixa atropela bolsa em 2026 e segue favorita para 2027",
+    "titulo_original": "Renda fixa atropela bolsa em 2026 e segue favorita para 2027",
+    "fonte": "InvestNews",
+    "publicado": "31/12 11:52",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A preferência pela renda fixa em detrimento da bolsa, em um cenário de juros altos e incertezas fiscais, sugere que o mercado busca segurança e retornos previsíveis. Se as incertezas fiscais persistirem ou se os juros permanecerem em patamares elevados por mais tempo, isso pode continuar a desestimular investimentos em renda variável, limitando o potencial de valorização das ações.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798735559.8392167,
+    "titulo": "Juro em dólar pode encerrar 2026 acima de 5% pela primeira vez em 25 anos",
+    "titulo_original": "Juro em dólar pode encerrar 2026 acima de 5% pela primeira vez em 25 anos",
+    "fonte": "InvestNews",
+    "publicado": "31/12 10:23",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A perspectiva de juros americanos em patamares elevados por um período prolongado pode impactar fluxos de capital globais, tornando ativos em dólar mais atrativos. Se essa expectativa se concretizar, pode haver uma pressão de valorização do dólar frente a outras moedas, incluindo o real, e um potencial desvio de investimentos de mercados emergentes para os EUA.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798735565.0925024,
+    "titulo": "Trump anuncia tarifa de 15% sobre o cobre refinado",
+    "titulo_original": "Trump anuncia tarifa de 15% sobre o cobre refinado - O GLOBO",
+    "fonte": "Google News Commodities",
+    "publicado": "31/12 09:22",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A imposição de tarifas sobre o cobre refinado pode aumentar os custos de produção para indústrias que utilizam o metal, potencialmente elevando os preços finais de bens manufaturados. Se essa tarifa for aplicada de forma ampla, pode gerar pressões inflacionárias em setores específicos e impactar o comércio internacional de commodities, afetando a competitividade de exportadores e importadores.",
+    "is_stocks": false
   }
 ]
