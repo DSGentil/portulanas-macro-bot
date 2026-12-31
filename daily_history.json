@@ -794,5 +794,86 @@
     "origem": "domestica",
     "leitura_critica": "A notícia detalha o desempenho de ações específicas na bolsa brasileira, destacando a diversificação de ganhos além de um setor específico. Sem conexão explícita com canais macroeconômicos, a leitura condicional se limita à análise setorial e de empresas.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798722953.3779242,
+    "titulo": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
+    "titulo_original": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
+    "fonte": "Valor Economico",
+    "publicado": "31/12 10:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A atratividade do real para o 'carry trade' está diretamente ligada à diferença de juros entre o Brasil e outros países. Se a política fiscal brasileira se deteriorar significativamente, o risco percebido pode aumentar, levando à saída de capital e desvalorização da moeda, mesmo com juros altos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798722962.218175,
+    "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
+    "titulo_original": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
+    "fonte": "Valor Economico",
+    "publicado": "31/12 09:16",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A prorrogação da desoneração de impostos sobre a gasolina, mesmo com redução, representa uma decisão fiscal que impacta a arrecadação. Se o preço do petróleo continuar subindo, a necessidade de novas desonerações ou subsídios pode pressionar ainda mais o fiscal, caso a decisão de hoje não seja suficiente para conter a inflação de combustíveis.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798722973.1315207,
+    "titulo": "Ouro sobe no último pregão do ano, mas caminha para pior desempenho anual desde 2013",
+    "titulo_original": "Ouro sobe no último pregão do ano, mas caminha para pior desempenho anual desde 2013",
+    "fonte": "Valor Economico",
+    "publicado": "31/12 10:01",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A demanda por ouro como ativo seguro pode aumentar em cenários de escalada geopolítica, mas a perspectiva de juros mais altos nos EUA tende a limitar sua atratividade. Se o Fed sinalizar um aperto monetário mais brando nas próximas reuniões, o ouro pode encontrar suporte adicional.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798722979.5751166,
+    "titulo": "EUA avaliam retomar ataques e Irã ameaça retaliar países do Oriente Médio",
+    "titulo_original": "EUA avaliam retomar ataques e Irã ameaça retaliar países do Oriente Médio",
+    "fonte": "Valor Economico",
+    "publicado": "31/12 09:45",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A escalada das tensões entre EUA e Irã pode impactar os preços do petróleo globalmente, o que, por sua vez, pode afetar a inflação e a atividade econômica em diversos países. Se o conflito se intensificar, o risco de interrupção do fornecimento de petróleo pode levar a um aumento significativo nos preços.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798722991.3598242,
+    "titulo": "Sessão europeia da investingLive: Petróleo dispara com tensões no Oriente Médio",
+    "titulo_original": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
+    "fonte": "ForexLive",
+    "publicado": "31/12 09:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A forte alta do petróleo devido a tensões geopolíticas no Oriente Médio pode gerar pressões inflacionárias globais, especialmente nos custos de energia. Se essa situação se prolongar, pode levar bancos centrais a manterem uma postura mais restritiva em relação aos juros para conter a inflação.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798722991.3611228,
+    "titulo": "BC autoriza SPC Grafeno e Quick Soft a atuarem como escrituradoras de duplicata escritural",
+    "titulo_original": "BC autoriza SPC Grafeno e Quick Soft a atuarem como escrituradoras de duplicata escritural",
+    "fonte": "Valor Economico",
+    "publicado": "31/12 08:30",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A autorização para novas escrituradoras de duplicatas escriturais visa modernizar o sistema de crédito e pagamentos no Brasil. Se a infraestrutura de cobrança e pagamento for efetivamente aprimorada, isso pode facilitar o acesso a crédito para empresas e reduzir custos de transação, impactando positivamente a atividade econômica.",
+    "is_stocks": true
   }
 ]
