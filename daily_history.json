@@ -1,33 +1,5 @@
 [
   {
-    "_timestamp": 1798636547.4963784,
-    "titulo": "Alta do dólar por risco local pesa mais sobre inflação, indica estudo - Valor Econômico",
-    "titulo_original": "Alta do dólar por risco local pesa mais sobre inflação, indica estudo - Valor Econômico",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "30/12 05:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A constatação de que o risco local e a consequente alta do dólar impactam mais a inflação do que outros fatores sugere que a estabilidade macroeconômica e a percepção de risco no Brasil são determinantes para o controle de preços. Se o risco local aumentar, a pressão inflacionária tende a se intensificar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798636555.4499469,
-    "titulo": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
-    "titulo_original": "investingLive European session wrap: Markets in a quiet mood as the year winds down",
-    "fonte": "ForexLive",
-    "publicado": "30/12 08:06",
-    "relevancia": "BAIXA",
-    "canais_afetados": [
-      "inflacao"
-    ],
-    "origem": "externa",
-    "leitura_critica": "A quietude nos mercados europeus no final do ano pode indicar uma pausa antes de movimentos mais significativos em 2027. A persistência das pressões inflacionárias centrais na Espanha, apesar da queda geral, sugere que o cenário de inflação pode continuar a ser um ponto de atenção.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798643755.5576074,
     "titulo": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
     "titulo_original": "Fim da escala 6x1 tem 'zero' relação com fechamento de vagas de trabalho em novembro, diz Marinho",
@@ -994,6 +966,35 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "O recebimento de um montante significativo de recursos pela Petrobras pode indicar um fluxo de caixa robusto ou a conclusão de alguma operação financeira específica. A origem desse dinheiro é crucial para entender se ele representa dividendos, venda de ativos ou outra fonte de receita.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798749035.1954403,
+    "titulo": "Rendimentos dos títulos dos EUA disparam em 2026, pois o Fed/Mercados se enganam",
+    "titulo_original": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+    "fonte": "ForexLive",
+    "publicado": "31/12 16:10",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "juros",
+      "inflacao"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A persistência de pressões inflacionárias, evidenciada pela alta do petróleo e pela resiliência do mercado de trabalho, sugere que o Federal Reserve pode precisar manter uma postura mais restritiva por mais tempo. Se os dados de inflação continuarem a surpreender para cima, o mercado pode ter que reavaliar suas expectativas de cortes de juros em 2027, pressionando ainda mais os rendimentos dos títulos.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798749040.8203108,
+    "titulo": "Juiz rejeita pedido de Google, Meta e TikTok para barrar lei da Califórnia contra vício de menores em redes",
+    "titulo_original": "Juiz rejeita pedido de Google, Meta e TikTok para barrar lei da Califórnia contra vício de menores em redes",
+    "fonte": "Valor Economico",
+    "publicado": "31/12 13:51",
+    "relevancia": "BAIXA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A decisão judicial representa um avanço na regulamentação de redes sociais em relação ao vício de menores. Se a Alphabet (Google) e a Meta decidirem recorrer e a decisão for revertida em instâncias superiores, isso poderia abrir um precedente para outras legislações semelhantes nos EUA e no mundo.",
     "is_stocks": true
   }
 ]
