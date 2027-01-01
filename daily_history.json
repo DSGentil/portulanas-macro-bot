@@ -1,71 +1,5 @@
 [
   {
-    "_timestamp": 1798730144.7645779,
-    "titulo": "BC divulga nova norma sobre open finance, que facilita adesão por empresas",
-    "titulo_original": "BC divulga nova norma sobre open finance, que facilita adesão por empresas",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 10:51",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A nova norma do Banco Central visa simplificar a adesão de empresas ao open finance, o que pode impulsionar a inovação e a concorrência no setor financeiro. Se os testes de produção forem bem-sucedidos, a expectativa é de maior oferta de serviços financeiros integrados para o público corporativo.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798730151.7399805,
-    "titulo": "Em discurso de Ano Novo, Xi diz que China atingiu meta econômica com expansão do PIB prevista em 4,6%",
-    "titulo_original": "Em discurso de Ano Novo, Xi diz que China atingiu meta econômica com expansão do PIB prevista em 4,6%",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 11:01",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O cumprimento da meta de crescimento econômico da China, mesmo em um cenário global desafiador, reforça a resiliência da sua economia. Se os dados de PIB confirmarem essa expansão, isso pode ter um impacto positivo nas commodities e no comércio global, beneficiando países exportadores.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798730158.7697754,
-    "titulo": "US initial jobless claims 188K vs 190K estimate",
-    "titulo_original": "US initial jobless claims 188K vs 190K estimate",
-    "fonte": "ForexLive",
-    "publicado": "31/12 10:30",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "atividade_emprego"
-    ],
-    "origem": "externa",
-    "leitura_critica": "O dado de pedidos de seguro-desemprego nos EUA, embora ligeiramente acima da expectativa, ainda aponta para um mercado de trabalho aquecido. Se a tendência de queda nos pedidos contínuos se mantiver, isso pode reforçar a visão de que a economia americana continua resiliente, o que pode influenciar as decisões futuras do Federal Reserve sobre juros.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798730168.345847,
-    "titulo": "Anthropic frustra invasões semelhantes às reveladas pelo Google e Amodei pede reforço na segurança",
-    "titulo_original": "Anthropic frustra invasões semelhantes às reveladas pelo Google e Amodei pede reforço na segurança",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 11:13",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A detecção de tentativas de invasão em larga escala sugere um aumento na sofisticação de ataques cibernéticos direcionados a empresas de IA. Se novas vulnerabilidades forem exploradas, isso pode levar a um aumento nos custos de segurança e a novas regulamentações.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798730174.3440104,
-    "titulo": "Bancos holandeses enfrentam aumento expressivo de incidentes cibernéticos",
-    "titulo_original": "Bancos holandeses enfrentam aumento expressivo de incidentes cibernéticos",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 10:11",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "O aumento de ataques cibernéticos em instituições financeiras na Europa, com possível uso de IA, levanta preocupações sobre a segurança digital no setor. Se esses incidentes se intensificarem ou se espalharem para outras regiões, pode haver um impacto na confiança dos investidores e na estabilidade do sistema financeiro.",
-    "is_stocks": false
-  },
-  {
     "_timestamp": 1798735542.9470875,
     "titulo": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos",
     "titulo_original": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos",
@@ -691,6 +625,20 @@
     "canais_afetados": [],
     "origem": "domestica",
     "leitura_critica": "A notícia reforça o anúncio da Petrobras sobre a redução do preço do QAV. Essa medida pode beneficiar o setor aéreo, diminuindo os custos operacionais das companhias. A continuidade dessa política de preços pode influenciar a competitividade do transporte aéreo no país.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798840847.7531772,
+    "titulo": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira",
+    "titulo_original": "LCIs e LCAs passam a pagar IR de 5% a partir desta sexta-feira",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 14:57",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A tributação de LCIs e LCAs representa uma mudança concreta na política de incentivos fiscais para esses produtos de renda fixa. Se a nova taxa de 5% for insuficiente para compensar a perda de isenção, pode haver uma migração de capital para outros ativos ou uma pressão por taxas de remuneração maiores nesses títulos. O impacto na arrecadação projetada de R$ 4 bilhões em 2027 será um indicador a ser acompanhado.",
     "is_stocks": true
   }
 ]
