@@ -1,86 +1,5 @@
 [
   {
-    "_timestamp": 1798722953.3779242,
-    "titulo": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
-    "titulo_original": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 10:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A atratividade do real para o 'carry trade' está diretamente ligada à diferença de juros entre o Brasil e outros países. Se a política fiscal brasileira se deteriorar significativamente, o risco percebido pode aumentar, levando à saída de capital e desvalorização da moeda, mesmo com juros altos.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798722962.218175,
-    "titulo": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
-    "titulo_original": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 09:16",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A prorrogação da desoneração de impostos sobre a gasolina, mesmo com redução, representa uma decisão fiscal que impacta a arrecadação. Se o preço do petróleo continuar subindo, a necessidade de novas desonerações ou subsídios pode pressionar ainda mais o fiscal, caso a decisão de hoje não seja suficiente para conter a inflação de combustíveis.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798722973.1315207,
-    "titulo": "Ouro sobe no último pregão do ano, mas caminha para pior desempenho anual desde 2013",
-    "titulo_original": "Ouro sobe no último pregão do ano, mas caminha para pior desempenho anual desde 2013",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 10:01",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "juros",
-      "inflacao"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A demanda por ouro como ativo seguro pode aumentar em cenários de escalada geopolítica, mas a perspectiva de juros mais altos nos EUA tende a limitar sua atratividade. Se o Fed sinalizar um aperto monetário mais brando nas próximas reuniões, o ouro pode encontrar suporte adicional.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798722979.5751166,
-    "titulo": "EUA avaliam retomar ataques e Irã ameaça retaliar países do Oriente Médio",
-    "titulo_original": "EUA avaliam retomar ataques e Irã ameaça retaliar países do Oriente Médio",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 09:45",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A escalada das tensões entre EUA e Irã pode impactar os preços do petróleo globalmente, o que, por sua vez, pode afetar a inflação e a atividade econômica em diversos países. Se o conflito se intensificar, o risco de interrupção do fornecimento de petróleo pode levar a um aumento significativo nos preços.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798722991.3598242,
-    "titulo": "Sessão europeia da investingLive: Petróleo dispara com tensões no Oriente Médio",
-    "titulo_original": "investingLive European session wrap: Oil surges as Middle East tensions flare up again",
-    "fonte": "ForexLive",
-    "publicado": "31/12 09:33",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "externa",
-    "leitura_critica": "A forte alta do petróleo devido a tensões geopolíticas no Oriente Médio pode gerar pressões inflacionárias globais, especialmente nos custos de energia. Se essa situação se prolongar, pode levar bancos centrais a manterem uma postura mais restritiva em relação aos juros para conter a inflação.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798722991.3611228,
-    "titulo": "BC autoriza SPC Grafeno e Quick Soft a atuarem como escrituradoras de duplicata escritural",
-    "titulo_original": "BC autoriza SPC Grafeno e Quick Soft a atuarem como escrituradoras de duplicata escritural",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 08:30",
-    "relevancia": "MEDIA",
-    "canais_afetados": [
-      "decisao_fiscal_regulatoria"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A autorização para novas escrituradoras de duplicatas escriturais visa modernizar o sistema de crédito e pagamentos no Brasil. Se a infraestrutura de cobrança e pagamento for efetivamente aprimorada, isso pode facilitar o acesso a crédito para empresas e reduzir custos de transação, impactando positivamente a atividade econômica.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798730144.7645779,
     "titulo": "BC divulga nova norma sobre open finance, que facilita adesão por empresas",
     "titulo_original": "BC divulga nova norma sobre open finance, que facilita adesão por empresas",
@@ -697,5 +616,81 @@
     "origem": "externa",
     "leitura_critica": "A potencial aprovação de restrições americanas à tecnologia de chips para a China pode intensificar as tensões comerciais. Se a lei for promulgada, isso pode levar a retaliações chinesas, afetando cadeias de suprimentos globais e o comércio de tecnologia, com potenciais reflexos na atividade econômica mundial.",
     "is_stocks": false
+  },
+  {
+    "_timestamp": 1798835442.8802404,
+    "titulo": "Lula veta regra do Orçamento que pouparia Congresso e Judiciário de cortes para cumprir meta fiscal",
+    "titulo_original": "Lula veta regra do Orçamento que pouparia Congresso e Judiciário de cortes para cumprir meta fiscal",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 15:40",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O veto presidencial a uma regra que poupava o Congresso e o Judiciário de cortes fiscais pode aumentar a pressão sobre o cumprimento da meta de superávit de R$ 73,2 bilhões em 2027. Se o Congresso derrubar o veto, a responsabilidade pelo ajuste fiscal recairá majoritariamente sobre o Executivo; caso o veto seja mantido, haverá maior probabilidade de cortes de despesas em todos os poderes.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798835449.592751,
+    "titulo": "ANP define metas preliminares de redução de emissões para distribuidoras de combustíveis em 2027",
+    "titulo_original": "ANP define metas preliminares redução de emissões para distribuidoras de combustíveis em 2027",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 17:01",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A definição das metas de redução de emissões pela ANP sinaliza um avanço na política ambiental do setor de combustíveis. Se as metas definitivas forem mais rigorosas do que o esperado, as distribuidoras podem precisar de investimentos adicionais em tecnologias limpas ou na aquisição de CBIOs, impactando seus custos operacionais.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798835456.5726702,
+    "titulo": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste",
+    "titulo_original": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 16:11",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A aprovação da oferta de blocos de petróleo e gás é um passo importante para a exploração energética no Nordeste. Caso a licitação ocorra conforme o planejado e haja interesse das empresas, isso pode impulsionar a produção nacional e gerar receita para o país; no entanto, o processo de licenciamento ambiental pelo Ibama ainda é um ponto de atenção.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798835464.1821854,
+    "titulo": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
+    "titulo_original": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 17:05",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A recusa da União em aceitar as ações como forma de pagamento da dívida de Minas Gerais pode indicar uma postura mais rigorosa na negociação de débitos estaduais. Se o governo de Minas Gerais não encontrar alternativas para a amortização antecipada, o programa de pagamento pode se tornar menos vantajoso, pressionando o fluxo de caixa do estado.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798835464.1835845,
+    "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+    "titulo_original": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+    "fonte": "Folha Mercado",
+    "publicado": "01/01 13:29",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A redução no preço do QAV pela Petrobras pode impactar os custos das companhias aéreas, potencialmente levando a uma diminuição nos preços das passagens. Se essa queda se mantiver, pode haver um estímulo ao setor de aviação e ao turismo no curto prazo.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798835464.184632,
+    "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje - InfoMoney",
+    "titulo_original": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje - InfoMoney",
+    "fonte": "Google News Acoes",
+    "publicado": "01/01 13:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A notícia reforça o anúncio da Petrobras sobre a redução do preço do QAV. Essa medida pode beneficiar o setor aéreo, diminuindo os custos operacionais das companhias. A continuidade dessa política de preços pode influenciar a competitividade do transporte aéreo no país.",
+    "is_stocks": true
   }
 ]
