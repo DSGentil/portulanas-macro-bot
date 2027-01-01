@@ -686,5 +686,69 @@
     "origem": "domestica",
     "leitura_critica": "A redução de 20,9% no preço do QAV pela Petrobras pode influenciar os custos das companhias aéreas e, consequentemente, os preços das passagens. Uma queda nos custos de transporte aéreo pode ter um efeito positivo sobre o consumo e a atividade econômica em setores que dependem de viagens, como turismo e comércio.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798821936.3720026,
+    "titulo": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+    "titulo_original": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 12:27",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "inflacao"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "O aumento do salário mínimo para R$ 1.743 pode ter um impacto inflacionário, especialmente em setores que dependem de mão de obra com remuneração próxima ao piso. Se esse aumento se traduzir em maior poder de compra para uma parcela significativa da população, isso pode impulsionar o consumo, mas também pressionar os preços de bens e serviços.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798821943.0797575,
+    "titulo": "El Niño ameaça safra de soja e pode impulsionar preços em 2027",
+    "titulo_original": "El Niño ameaça safra de soja e pode impulsionar preços em 2027 - Canal Rural",
+    "fonte": "Google News Commodities",
+    "publicado": "01/01 12:04",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A ameaça do El Niño à safra de soja em 2027 pode levar a uma redução na oferta do grão, resultando em aumento de preços. Se a safra for significativamente afetada, isso pode impactar os custos de produção de alimentos que utilizam soja como insumo, além de afetar a balança comercial brasileira.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798821949.4371061,
+    "titulo": "Trump anuncia tarifas de 35% sobre automóveis do Canadá",
+    "titulo_original": "Trump anuncia tarifas de 35% sobre automóveis do Canadá",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 12:33",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "ambas",
+    "leitura_critica": "A imposição de tarifas de 35% sobre automóveis e autopeças canadenses pode gerar retaliações por parte do Canadá, intensificando a guerra comercial. Se essa medida levar a um aumento significativo nos preços dos veículos para os consumidores americanos, isso pode impactar negativamente a atividade econômica doméstica.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798821955.7145107,
+    "titulo": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+    "titulo_original": "Petróleo disparou mais de 40% em 2026, impulsionado pela guerra no Oriente Médio",
+    "fonte": "Folha Mercado",
+    "publicado": "01/01 09:33",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A disparada de mais de 40% nos preços do petróleo em 2026, associada à escalada de tensões no Oriente Médio, pode gerar pressões inflacionárias globais. Se o conflito se intensificar, isso pode levar a um aumento ainda maior nos custos de energia, impactando cadeias produtivas e o poder de compra em diversas economias.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798821962.0146577,
+    "titulo": "Trump diz que não há ‘nada iminente’ sobre o Irã em meio a temores com novos ataques",
+    "titulo_original": "Trump diz que não há ‘nada iminente’ sobre o Irã em meio a temores com novos ataques - Bloomberg Línea Brasil",
+    "fonte": "Google News Geopolitica",
+    "publicado": "01/01 12:53",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A declaração de Donald Trump de que não há 'nada iminente' sobre o Irã, em meio a temores de novos ataques, pode trazer um alívio temporário às tensões geopolíticas. Se essa postura for mantida, isso pode reduzir a volatilidade nos mercados de commodities, especialmente no petróleo, e diminuir a percepção de risco global no curto prazo.",
+    "is_stocks": false
   }
 ]
