@@ -570,5 +570,83 @@
     "origem": "domestica",
     "leitura_critica": "A notícia se concentra em projeções de mercado para a bolsa brasileira, abordando o potencial de valorização do Ibovespa e a seleção de ações. Não há informações concretas sobre fatores macroeconômicos que impulsionariam ou freariam esse desempenho, apenas a perspectiva de analistas.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798809344.5290842,
+    "titulo": "Começam a valer as novas regras para licença-paternidade. Entenda",
+    "titulo_original": "Começam a valer as novas regras para licença-paternidade. Entenda",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 10:00",
+    "relevancia": "ALTA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A ampliação da licença-paternidade, com sua progressão e condicionamento a metas fiscais, representa uma mudança regulatória com potencial impacto nos custos trabalhistas e na folha de pagamento das empresas. Se a meta fiscal para 2029 não for atingida, a licença poderá não atingir os 20 dias previstos, alterando a expectativa de custo para as empresas no longo prazo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798809355.475358,
+    "titulo": "EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial",
+    "titulo_original": "EUA elevam tarifa sobre carros canadenses e intensificam guerra comercial",
+    "fonte": "Folha Mercado",
+    "publicado": "01/01 09:14",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "O aumento das tarifas entre EUA e Canadá pode gerar tensões comerciais e impactar cadeias produtivas automotivas. Se essa escalada tarifária se generalizar para outros setores ou países, o cenário de incerteza para o comércio global pode se intensificar, afetando o fluxo de capital e a atividade econômica de forma mais ampla.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798809364.8716576,
+    "titulo": "China promete retaliar lei dos EUA que proíbe carros chineses",
+    "titulo_original": "China promete retaliar lei dos EUA que proíbe carros chineses",
+    "fonte": "Folha Mercado",
+    "publicado": "01/01 08:54",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A promessa de retaliação da China à proibição de carros americanos no mercado chinês indica uma escalada na disputa comercial entre as duas potências. Se essa retaliação for efetivada e abranger outros setores, o conflito comercial pode se aprofundar, gerando volatilidade nos mercados globais e impactando o fluxo de capital.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798809373.2678664,
+    "titulo": "China divulga projeto de lei sobre IA e pede controles rígidos para conter ‘riscos extremos’",
+    "titulo_original": "China divulga projeto de lei sobre IA e pede controles rígidos para conter ‘riscos extremos’",
+    "fonte": "Money Times",
+    "publicado": "01/01 09:15",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "decisao_fiscal_regulatoria"
+    ],
+    "origem": "externa",
+    "leitura_critica": "A proposta de lei chinesa para regular a inteligência artificial sinaliza uma postura mais intervencionista do governo na área. Se a lei for aprovada com controles rígidos, isso pode impactar o ritmo de inovação e o desenvolvimento de empresas de IA globalmente, afetando investimentos e a dinâmica de mercado nesse setor.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798809381.629198,
+    "titulo": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
+    "titulo_original": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
+    "fonte": "Google News Cambio Juros",
+    "publicado": "01/01 09:03",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "Acompanhar a cotação do dólar em tempo real é fundamental para entender o comportamento do câmbio, que pode ser influenciado por diversos fatores macroeconômicos e de fluxo de capital. Se houver volatilidade significativa, isso pode indicar mudanças no apetite a risco ou na percepção de risco do país.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798809381.6302562,
+    "titulo": "Índices de ações em Wall Street encerram ano com menores ganhos desde 2022",
+    "titulo_original": "Índices de ações em Wall Street encerram ano com menores ganhos desde 2022",
+    "fonte": "Money Times",
+    "publicado": "01/01 08:49",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O encerramento do ano com menores ganhos em Wall Street, influenciado pela política monetária restritiva e rendimentos de títulos, sugere um ambiente de aversão ao risco. Se a política monetária nos EUA permanecer contracionista por mais tempo, isso pode continuar a pressionar os mercados acionários globais e impactar o fluxo de capital.",
+    "is_stocks": true
   }
 ]
