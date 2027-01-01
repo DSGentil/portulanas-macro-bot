@@ -1,96 +1,5 @@
 [
   {
-    "_timestamp": 1798716655.4139833,
-    "titulo": "Petróleo e energia lideram altas da Bolsa em 2026; varejo sofre com juros elevados",
-    "titulo_original": "Petróleo e energia lideram altas da Bolsa em 2026; varejo sofre com juros elevados",
-    "fonte": "Folha Mercado",
-    "publicado": "31/12 04:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A notícia conecta diretamente o desempenho do setor de varejo na Bolsa brasileira aos juros elevados, indicando um canal de impacto. Se a política de juros se mantiver contracionista, o setor de varejo pode continuar sob pressão; caso haja sinais de afrouxamento monetário, o setor pode se beneficiar.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798716662.6128755,
-    "titulo": "Renda fixa deixa dólar e Bolsa para trás e lidera ranking de aplicações em 2026",
-    "titulo_original": "Renda fixa deixa dólar e Bolsa para trás e lidera ranking de aplicações em 2026 - O GLOBO",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "31/12 04:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia destaca a performance superior da renda fixa em relação a outras classes de ativos em 2026. Se o cenário de juros altos se mantiver, a renda fixa pode continuar atraente; se houver expectativa de queda de juros, a Bolsa e o dólar podem recuperar terreno.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798716669.8727078,
-    "titulo": "Juro alto atrai estrangeiros à renda fixa brasileira na virada para 2027",
-    "titulo_original": "Juro alto atrai estrangeiros à renda fixa brasileira na virada para 2027",
-    "fonte": "Valor Economico",
-    "publicado": "31/12 07:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros",
-      "fluxo_capital"
-    ],
-    "origem": "domestica",
-    "leitura_critica": "A atração de investidores estrangeiros para a renda fixa brasileira, motivada por juros altos e expectativas de queda, indica um fluxo de capital positivo. Se as taxas de juros permanecerem atrativas ou se a queda esperada se concretizar de forma gradual, o fluxo de capital pode se manter; se houver surpresas na política monetária, esse fluxo pode se reverter.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798716677.1703959,
-    "titulo": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027",
-    "titulo_original": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027 - InfoMoney",
-    "fonte": "Google News Commodities",
-    "publicado": "31/12 05:00",
-    "relevancia": "ALTA",
-    "canais_afetados": [
-      "juros"
-    ],
-    "origem": "ambas",
-    "leitura_critica": "A notícia identifica juros, IA e petróleo como os grandes impulsionadores dos mercados em 2027. A política de juros, em particular, continuará sendo um fator determinante para a alocação de capital; se as taxas permanecerem elevadas, a renda fixa pode se beneficiar, enquanto um cenário de queda pode favorecer ativos de risco.",
-    "is_stocks": false
-  },
-  {
-    "_timestamp": 1798716685.6916933,
-    "titulo": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73",
-    "titulo_original": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73 - Poder360",
-    "fonte": "Google News Cambio Juros",
-    "publicado": "31/12 08:11",
-    "relevancia": "ALTA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia apresenta dados de fechamento do Ibovespa e do dólar no final de 2026. Embora sejam indicadores importantes, a notícia em si não detalha os fatores que levaram a esses resultados, limitando uma leitura condicional mais aprofundada sobre cenários futuros.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798716685.6928964,
-    "titulo": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
-    "titulo_original": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
-    "fonte": "Money Times",
-    "publicado": "31/12 07:00",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia descreve a performance de ações individuais na bolsa brasileira, sem conectar explicitamente a um canal macroeconômico específico como juros, inflação, atividade, decisão fiscal ou fluxo de capital. A relevância reside na informação de mercado, mas sem gatilhos diretos para os canais de análise.",
-    "is_stocks": true
-  },
-  {
-    "_timestamp": 1798716685.6939874,
-    "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 59% — e há uma 'surpresa' fora do radar do petróleo",
-    "titulo_original": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 59% — e há uma 'surpresa' fora do radar do petróleo - Seu Dinheiro",
-    "fonte": "Google News Acoes",
-    "publicado": "31/12 06:12",
-    "relevancia": "MEDIA",
-    "canais_afetados": [],
-    "origem": "domestica",
-    "leitura_critica": "A notícia detalha o desempenho de ações específicas na bolsa brasileira, destacando a diversificação de ganhos além de um setor específico. Sem conexão explícita com canais macroeconômicos, a leitura condicional se limita à análise setorial e de empresas.",
-    "is_stocks": true
-  },
-  {
     "_timestamp": 1798722953.3779242,
     "titulo": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
     "titulo_original": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
@@ -749,6 +658,44 @@
     "canais_afetados": [],
     "origem": "externa",
     "leitura_critica": "A declaração de Donald Trump de que não há 'nada iminente' sobre o Irã, em meio a temores de novos ataques, pode trazer um alívio temporário às tensões geopolíticas. Se essa postura for mantida, isso pode reduzir a volatilidade nos mercados de commodities, especialmente no petróleo, e diminuir a percepção de risco global no curto prazo.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798828239.8259625,
+    "titulo": "Indústria de eletrodomésticos projeta alta de até 10% em 2027, apesar dos juros",
+    "titulo_original": "Indústria de eletrodomésticos projeta alta de até 10% em 2027, apesar dos juros",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 14:00",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "juros"
+    ],
+    "origem": "domestica",
+    "leitura_critica": "A projeção de crescimento para a indústria de eletrodomésticos está condicionada à manutenção da demanda em um cenário de juros elevados. Se os juros permanecerem altos por mais tempo, a capacidade de consumo das famílias pode ser ainda mais afetada, limitando o crescimento projetado; se houver uma queda nos juros, o cenário para o setor pode se tornar mais favorável.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798828245.4015512,
+    "titulo": "China alerta que reagirá à lei dos EUA que proíbe carros chineses até 2042",
+    "titulo_original": "China alerta que reagirá à lei dos EUA que proíbe carros chineses até 2042",
+    "fonte": "Valor Economico",
+    "publicado": "01/01 14:28",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A disputa comercial entre China e EUA pode gerar incertezas sobre o comércio global. Se a China implementar contramedidas significativas, isso pode afetar cadeias de suprimentos e o fluxo de bens, impactando indiretamente a atividade econômica global, mas a notícia em si não especifica um canal macroeconômico direto.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798828253.1706913,
+    "titulo": "Restrições dos EUA a chips destinados à China devem virar lei, elevando risco de novas tensões comerciais",
+    "titulo_original": "Restrições dos EUA a chips destinados à China devem virar lei, elevando risco de novas tensões comerciais",
+    "fonte": "Folha Mercado",
+    "publicado": "01/01 12:18",
+    "relevancia": "ALTA",
+    "canais_afetados": [],
+    "origem": "externa",
+    "leitura_critica": "A potencial aprovação de restrições americanas à tecnologia de chips para a China pode intensificar as tensões comerciais. Se a lei for promulgada, isso pode levar a retaliações chinesas, afetando cadeias de suprimentos globais e o comércio de tecnologia, com potenciais reflexos na atividade econômica mundial.",
     "is_stocks": false
   }
 ]
