@@ -648,5 +648,43 @@
     "origem": "externa",
     "leitura_critica": "O encerramento do ano com menores ganhos em Wall Street, influenciado pela política monetária restritiva e rendimentos de títulos, sugere um ambiente de aversão ao risco. Se a política monetária nos EUA permanecer contracionista por mais tempo, isso pode continuar a pressionar os mercados acionários globais e impactar o fluxo de capital.",
     "is_stocks": true
+  },
+  {
+    "_timestamp": 1798816542.104289,
+    "titulo": "Excesso de bancários leva desemprego no setor a máxima histórica na Suíça",
+    "titulo_original": "Excesso de bancários leva desemprego no setor a máxima histórica na Suíça",
+    "fonte": "Folha Mercado",
+    "publicado": "01/01 11:36",
+    "relevancia": "MEDIA",
+    "canais_afetados": [
+      "atividade_emprego"
+    ],
+    "origem": "externa",
+    "leitura_critica": "O aumento do desemprego no setor bancário suíço reflete um cenário de reestruturação e automação no mercado financeiro global. Se essa tendência se intensificar e se espalhar para outros centros financeiros, pode indicar um aperto nas condições de emprego no setor, com potenciais reflexos em decisões de investimento e consumo em economias mais dependentes do setor financeiro.",
+    "is_stocks": false
+  },
+  {
+    "_timestamp": 1798816549.8549287,
+    "titulo": "Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras",
+    "titulo_original": "Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras",
+    "fonte": "Money Times",
+    "publicado": "01/01 11:32",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A redução no preço do QAV pela Petrobras pode impactar os custos operacionais das companhias aéreas, potencialmente levando a uma diminuição nos preços das passagens aéreas. Se essa redução se traduzir em maior demanda por viagens, pode haver um estímulo à atividade econômica no setor de turismo e serviços relacionados.",
+    "is_stocks": true
+  },
+  {
+    "_timestamp": 1798816549.856214,
+    "titulo": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta - Valor Econômico",
+    "titulo_original": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta - Valor Econômico",
+    "fonte": "Google News Acoes",
+    "publicado": "01/01 11:22",
+    "relevancia": "MEDIA",
+    "canais_afetados": [],
+    "origem": "domestica",
+    "leitura_critica": "A redução de 20,9% no preço do QAV pela Petrobras pode influenciar os custos das companhias aéreas e, consequentemente, os preços das passagens. Uma queda nos custos de transporte aéreo pode ter um efeito positivo sobre o consumo e a atividade econômica em setores que dependem de viagens, como turismo e comércio.",
+    "is_stocks": true
   }
 ]
